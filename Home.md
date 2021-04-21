@@ -24,6 +24,7 @@ Build tools to help cities better manage and operate their curb space, and suppo
 - Elias Khoury - City of San Jose
 - Marisa Mangan - SANDAG
 - Kenya Wheeler - San Francisco MTA
+- Tomas Carranza - LADOT
 
 **Private Sector**
 
