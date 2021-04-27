@@ -22,6 +22,8 @@ Meeting ID: 898 5980 7668
 Passcode: 320307
 One tap mobile: +13126266799,,89859807668#
 
+See [Meeting Agendas and Notes](https://github.com/openmobilityfoundation/curb-data-specification/wiki#meeting-notes) below.
+
 # OMF Public Calendar
 
 Subscribe to the OMF Public Calendar to keep up with the latest meeting invites and events.
