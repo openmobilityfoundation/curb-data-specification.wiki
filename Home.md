@@ -96,26 +96,18 @@ _For the larger OMF community and the public._
 
 Meeting notes will be posted for Implementation Phase meetings.
 
-- May 18 - Agenda and Meeting Notes TBD
+- 2021-05-18 - Agenda and Meeting Notes TBD
 
 ### Discovery Phase Meetings
 
 _For OMF member organizations and invited guests._
 
-2020-11-18 - Curb Kickoff Call
-
-2020-12-02 - SharedStreets: CurbLR deep dive
-
-2020-12-16 - Coord deep dive
-
-2021-01-06 - T4A and three member cities curb projects 
-
-2021-01-20 - APDS and three member cities curb projects 
-
-2021-02-03 - Curb ecosystem, Automotus monitoring API
-
-2021-02-17 - Linear referencing deep dive
-
-2021-03-17 - Implementation Phase - scope feedback
-
-2021-04-16 - Implementation Phase - final scope review
+- 2020-11-18 - Curb Kickoff Call
+- 2020-12-02 - SharedStreets: CurbLR deep dive
+- 2020-12-16 - Coord deep dive
+- 2021-01-06 - T4A and three member cities curb projects 
+- 2021-01-20 - APDS and three member cities curb projects 
+- 2021-02-03 - Curb ecosystem, Automotus monitoring API
+- 2021-02-17 - Linear referencing deep dive
+- 2021-03-17 - Implementation Phase - scope feedback
+- 2021-04-16 - Implementation Phase - final scope review
