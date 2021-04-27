@@ -1,10 +1,10 @@
 # Curb Working Group
 
-* Responsible for **[Curb Data Specification](https://github.com/openmobilityfoundation/curb-data-specification)** (CDS) related work
-* [Full Working Group Charter](https://github.com/openmobilityfoundation/governance/blob/main/documents/OMF-Working-Group-Charter-Curb-Management.pdf) ([PDF](https://github.com/openmobilityfoundation/governance/raw/main/documents/OMF-Working-Group-Charter-Curb-Management.pdf))
-* OMF Member Slack: #wg-curb
-* [Curb mailing list](https://groups.google.com/a/groups.openmobilityfoundation.org/forum/#!forum/wg-curb)
-* OMF [Blog Post Announcement](https://www.openmobilityfoundation.org/announcing-the-open-mobility-foundations-curb-management-working-group/)
+- Responsible for **[Curb Data Specification](https://github.com/openmobilityfoundation/curb-data-specification)** (CDS) related work
+- [Full Working Group Charter](https://github.com/openmobilityfoundation/governance/blob/main/documents/OMF-Working-Group-Charter-Curb-Management.pdf) ([PDF](https://github.com/openmobilityfoundation/governance/raw/main/documents/OMF-Working-Group-Charter-Curb-Management.pdf))
+- OMF Member Slack: #wg-curb
+- [Curb mailing list](https://groups.google.com/a/groups.openmobilityfoundation.org/forum/#!forum/wg-curb)
+- OMF [Blog Post Announcement](https://www.openmobilityfoundation.org/announcing-the-open-mobility-foundations-curb-management-working-group/)
 
 # Goal
 
@@ -14,13 +14,12 @@ Build tools to help cities better manage and operate their curb space, and suppo
 
 Meetings available for anyone to attend and participate in. Events are listed on the OMF Public Calendar.
 
-* Meetings: Bi-weekly starting May 18, 2021
-* Zoom Link: 
+- Meetings: Bi-weekly starting May 18, 2021
+- Zoom Link: 
 https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
-
-Meeting ID: 898 5980 7668
-Passcode: 320307
-One tap mobile: +13126266799,,89859807668#
+   - Meeting ID: 898 5980 7668 
+   - Passcode: 320307 
+   - One tap mobile: +13126266799,,89859807668# 
 
 See [Meeting Agendas and Notes](https://github.com/openmobilityfoundation/curb-data-specification/wiki#meeting-notes) below.
 
@@ -28,8 +27,8 @@ See [Meeting Agendas and Notes](https://github.com/openmobilityfoundation/curb-d
 
 Subscribe to the OMF Public Calendar to keep up with the latest meeting invites and events.
 
-* Add the OMF public calendar to your device: [ICS Calendar link](https://calendar.google.com/calendar/ical/openmobilityfoundation.org_g6gsaccjvijnmlhigfpj01ngp0%40group.calendar.google.com/public/basic.ics), [Google calendar help](https://support.google.com/calendar/answer/37100?hl).
-* [View the OMF public calendar online here](https://calendar.google.com/calendar/embed?src=openmobilityfoundation.org_g6gsaccjvijnmlhigfpj01ngp0%40group.calendar.google.com&ctz=America%2FLos_Angeles).
+- Add the OMF public calendar to your device: [ICS Calendar link](https://calendar.google.com/calendar/ical/openmobilityfoundation.org_g6gsaccjvijnmlhigfpj01ngp0%40group.calendar.google.com/public/basic.ics), [Google calendar help](https://support.google.com/calendar/answer/37100?hl).
+- [View the OMF public calendar online here](https://calendar.google.com/calendar/embed?src=openmobilityfoundation.org_g6gsaccjvijnmlhigfpj01ngp0%40group.calendar.google.com&ctz=America%2FLos_Angeles).
 
 # Steering Committee
 
