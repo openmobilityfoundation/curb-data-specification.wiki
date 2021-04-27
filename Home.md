@@ -12,8 +12,22 @@ Build tools to help cities better manage and operate their curb space, and suppo
 
 # Meeting Info
 
-* Meetings: TBD after Discovery Phase, during Implementation Phase, May 2021 - bi-weekly
-* Zoom: TBD 
+Meetings available for anyone to attend and participate in. Events are listed on the OMF Public Calendar.
+
+* Meetings: Bi-weekly starting May 18, 2021
+* Zoom Link: 
+https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
+
+Meeting ID: 898 5980 7668
+Passcode: 320307
+One tap mobile: +13126266799,,89859807668#
+
+# OMF Public Calendar
+
+Subscribe to the OMF Public Calendar to keep up with the latest meeting invites and events.
+
+* Add the OMF public calendar to your device: [ICS Calendar link](https://calendar.google.com/calendar/ical/openmobilityfoundation.org_g6gsaccjvijnmlhigfpj01ngp0%40group.calendar.google.com/public/basic.ics), [Google calendar help](https://support.google.com/calendar/answer/37100?hl).
+* [View the OMF public calendar online here](https://calendar.google.com/calendar/embed?src=openmobilityfoundation.org_g6gsaccjvijnmlhigfpj01ngp0%40group.calendar.google.com&ctz=America%2FLos_Angeles).
 
 # Steering Committee
 
@@ -76,6 +90,14 @@ policy approaches such as:
 
 # Meeting Notes
 
+### Implementation Phase Meetings
+
+_For the larger OMF community and the public._
+
+Meeting notes will be posted for Implementation Phase meetings.
+
+- May 18 - Agenda and Meeting Notes TBD
+
 ### Discovery Phase Meetings
 
 _For OMF member organizations and invited guests._
@@ -97,9 +119,3 @@ _For OMF member organizations and invited guests._
 2021-03-17 - Implementation Phase - scope feedback
 
 2021-04-16 - Implementation Phase - final scope review
-
-### Implementation Phase Meetings
-
-_For the larger OMF community and the public_
-
-Meeting notes will be posted for Implementation Phase meetings.
