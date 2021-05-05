@@ -25,7 +25,7 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 
 ## Meeting Agendas
 
-- 2021-05-18 - Introduction to Curb Data Specification - History, Scope of Work, Timeline, Getting Involved
+- [2021-05-18](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2021.05.18-Curb) - **Introduction to Curb Data Specification** - History, Scope of Work, Timeline, Getting Involved
 
 # OMF Public Calendar
 
