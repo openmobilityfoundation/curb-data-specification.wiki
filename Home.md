@@ -2,6 +2,7 @@
 
 - Responsible for **[Curb Data Specification](https://github.com/openmobilityfoundation/curb-data-specification)** (CDS) related work
 - Sign up for the [Curb mailing list](https://groups.google.com/a/openmobilityfoundation.org/g/wg-curb)
+- [Scope of Work](https://docs.google.com/document/d/1yY5pRiiei8seVxXOmcYiqCA7wx7DueeatJnjbZoV3hU/) document
 - [Full Working Group Charter](https://github.com/openmobilityfoundation/governance/blob/main/documents/OMF-Working-Group-Charter-Curb-Management.pdf) ([PDF](https://github.com/openmobilityfoundation/governance/raw/main/documents/OMF-Working-Group-Charter-Curb-Management.pdf))
 - OMF Member Slack: #wg-curb
 - OMF Blog [Announcement](https://www.openmobilityfoundation.org/announcing-the-open-mobility-foundations-curb-management-working-group/) and [Public Launch](https://www.openmobilityfoundation.org/open-mobility-foundation-curb-management-working-group-implementation/)
@@ -9,7 +10,7 @@
 
 # Goal
 
-Build tools to help cities better manage and operate their curb space, and support curb management policy experimentation, innovation, and scaling.
+Build tools to help cities better manage and operate their curb space, and support curb management policy experimentation, innovation, and scaling.  Read the [Scope of Work](https://docs.google.com/document/d/1yY5pRiiei8seVxXOmcYiqCA7wx7DueeatJnjbZoV3hU/) document for full details.
 
 # Meeting Info
 
