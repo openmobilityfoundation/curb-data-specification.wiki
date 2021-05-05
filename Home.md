@@ -1,10 +1,11 @@
 # Curb Working Group
 
 - Responsible for **[Curb Data Specification](https://github.com/openmobilityfoundation/curb-data-specification)** (CDS) related work
+- [Curb mailing list](https://groups.google.com/a/openmobilityfoundation.org/g/wg-curb)
 - [Full Working Group Charter](https://github.com/openmobilityfoundation/governance/blob/main/documents/OMF-Working-Group-Charter-Curb-Management.pdf) ([PDF](https://github.com/openmobilityfoundation/governance/raw/main/documents/OMF-Working-Group-Charter-Curb-Management.pdf))
 - OMF Member Slack: #wg-curb
-- [Curb mailing list](https://groups.google.com/a/openmobilityfoundation.org/g/wg-curb)
-- OMF [Blog Post Announcement](https://www.openmobilityfoundation.org/announcing-the-open-mobility-foundations-curb-management-working-group/)
+- OMF Blog [Announcement](https://www.openmobilityfoundation.org/announcing-the-open-mobility-foundations-curb-management-working-group/) and [Public Launch](https://www.openmobilityfoundation.org/open-mobility-foundation-curb-management-working-group-implementation/).
+- Meetings - see below
 
 # Goal
 
@@ -21,7 +22,9 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
    - Passcode: 320307 
    - One tap mobile: +13126266799,,89859807668# 
 
-See [Meeting Agendas and Notes](https://github.com/openmobilityfoundation/curb-data-specification/wiki#meeting-notes) below.
+## Meeting Agendas
+
+- 2021-05-18 - Introduction to Curb Data Specification - History, Scope of Work, Timeline, Getting Involved
 
 # OMF Public Calendar
 
@@ -89,19 +92,9 @@ policy approaches such as:
 - Pricing of curb access or parking on a static or demand-responsive basis
 - Dynamic or flexible curb use regulations that respond to changing use patterns
 
-# Meeting Notes
+## Discovery Phase Meetings
 
-### Implementation Phase Meetings
-
-_For the larger OMF community and the public._
-
-Meeting notes will be posted for Implementation Phase meetings.
-
-- 2021-05-18 - Agenda and Meeting Notes TBD
-
-### Discovery Phase Meetings
-
-_For OMF member organizations and invited guests._
+_Completed. For OMF member organizations and invited guests to the Curb WG._
 
 - 2020-11-18 - Curb Kickoff Call
 - 2020-12-02 - SharedStreets: CurbLR deep dive
