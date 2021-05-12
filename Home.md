@@ -16,7 +16,7 @@ Build tools to help cities better manage and operate their curb space, and suppo
 
 Meetings available for anyone to attend and participate in. Events are listed on the OMF Public Calendar.
 
-- Meetings: Bi-weekly starting May 18, 2021
+- Meetings: Every other Tuesday - 9am Pacific / 12pm Eastern / 6pm CET
 - Zoom Link: 
 https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
    - Meeting ID: 898 5980 7668 
