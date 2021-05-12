@@ -23,10 +23,10 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 
 ## **Organizers**
 
-- Host: [Full Name](https://github.com/link), Organization
-- Note Taker: [Full Name](https://github.com/link), Organization
-- Facilitator: [Full Name](https://github.com/link), Organization
-- Outreach: [Full Name](https://github.com/link), Organization
+- Host: Brian Hamlin, SDOT / [Michael Schnuerle](https://github.com/schnuerle), OMF / [Angela Giacchetti](https://github.com/agiacchetti), OMF
+- Note Taker: Marisa Mangan, SANDAG
+- Facilitator: [Michael Schnuerle](https://github.com/schnuerle), OMF
+- Outreach: [Angela Giacchetti](https://github.com/agiacchetti), OMF
 
 ## **Minutes**
 
