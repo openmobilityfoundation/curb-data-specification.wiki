@@ -60,6 +60,10 @@ Subscribe to the OMF Public Calendar to keep up with the latest meeting invites 
 
 1. **Discovery Phase** (OMF members + invited guests): Explore existing efforts in curb data and management practices (Nov 2020 - Apr 2021)
 2. **Implementation Phase** (public): Start work towards an technical release (May 2021 - Dec 2021)
+   - May to Sep 2021 - Spec work and pilot alignment feedback
+   - Oct and Nov 2021 - Release finalization
+   - Dec 2021 - CDS version 1.0 released
+   - Jan - Jun 2022 - Work on next release and feedback on 1.0 and pilot projects
 
 # Summary
 
