@@ -17,7 +17,7 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 
 1. Introduction to Curb Data Specification 
    - History - Brian Hamlin
-   - Scope of Work - 
+   - Scope of Work - Brian Hamlin
    - Timeline - Michael Schnuerle
    - Getting Involved - Angela Giacchetti
 
