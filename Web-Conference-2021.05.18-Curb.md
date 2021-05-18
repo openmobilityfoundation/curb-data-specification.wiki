@@ -31,6 +31,9 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 
 ## **Minutes**
 
-Recording and slides will be available here after the meeting.
+- [Recording](https://us02web.zoom.us/rec/share/ShPpK0dcEsmP7bBejF1YRm1bgoevKh7EZ9KU0T5goZCa-3pmr55B3qXstKnS2VfN.t-ZCU56gFZTQGifc) - Passcode: S9YK1&Xa
+- [Slide Deck](https://docs.google.com/presentation/d/11lc2TKmUSqLGT5355-bYtJNn3Y-LorhLrQwGP3cH7ks/edit?usp=sharing)
+
+Minutes forthcoming
 
 - ...
