@@ -16,6 +16,7 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 **Main Topics**
 
 1. Introduction to Curb Data Specification 
+   - OMF Curb Connection - Michael Schnuerle
    - History - Brian Hamlin
    - Scope of Work - Brian Hamlin
    - Timeline - Michael Schnuerle
@@ -23,11 +24,13 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 
 ## **Organizers**
 
-- Host: Brian Hamlin, SDOT / [Michael Schnuerle](https://github.com/schnuerle), OMF / [Angela Giacchetti](https://github.com/agiacchetti), OMF
+- Hosts: Brian Hamlin, SDOT / [Michael Schnuerle](https://github.com/schnuerle), OMF / [Angela Giacchetti](https://github.com/agiacchetti), OMF
 - Note Taker: Marisa Mangan, SANDAG
 - Facilitator: [Michael Schnuerle](https://github.com/schnuerle), OMF
 - Outreach: [Angela Giacchetti](https://github.com/agiacchetti), OMF
 
 ## **Minutes**
+
+Recording and slides will be available here after the meeting.
 
 - ...
