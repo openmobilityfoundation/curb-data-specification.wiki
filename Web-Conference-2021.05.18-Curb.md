@@ -42,7 +42,7 @@ OMF staff, Michael Schnuerle and Angela Giacchetti, and Curb WGSC Chair, Brian H
 
 - OMF connection to curb - vision for curb aligns with existing OMF objectives
 - Many diverse members that can contribute to curb work
-- Real word use cases are the focus
+- Real world use cases are the focus
 - MDS - APIs that connect local cities to mobility companies
 - Involvement - Required players
    - Cities implementing loading zone pilots/programs
@@ -64,7 +64,7 @@ Brian, E&A - How do you see this relating to MDS especially as policies or geogr
 
 Ellie, Waymo - how are cities socializing the work with colleagues across department as pilots will take multiple teams to implement successfully? Will everyone be aligned? Ellie works with SF AV team now; are they in the loop on this?
 
-- Kenya, SFMTA - He's been socializing it in the city. Larger effort to develop digitization for all sorts of assets and curb tangentially included. Hasn't yet socialized with AB team but will. Looking at OMF/CDS pilot as a part of a larger vision.
+- Kenya, SFMTA - He's been socializing it in the city. Larger effort to develop digitization for all sorts of assets and curb tangentially included. Hasn't yet socialized with AV team but will. Looking at OMF/CDS pilot as a part of a larger vision.
 
 - Elias, San Jose - not at a point to be ready to involve other depts. Maintain some level of independency from other dept like IT for now for better pilot control and flexibility.
 
