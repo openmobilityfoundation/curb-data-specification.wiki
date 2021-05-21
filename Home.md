@@ -43,15 +43,15 @@ Subscribe to the OMF Public Calendar to keep up with the latest meeting invites 
 **Public Sector**
 
 - Danielle Elkins - City of Minneapolis
-- Brian Hamlin - Seattle Department of Transportation (**chair**)
+- [Brian Hamlin](https://github.com/bhamlinSDOT) - Seattle Department of Transportation (**chair**)
 - Elias Khoury - City of San Jose
-- Marisa Mangan - SANDAG
+- [Marisa Mangan](https://github.com/marisamangan) - SANDAG
 - Kenya Wheeler - San Francisco MTA
 - Tomas Carranza - LADOT
 
 **Private Sector**
 
-- Jacob Baskin - Coord
+- [Jacob Baskin](https://github.com/jacobbaskin) - Coord
 - Aryan Davani - Automotus 
 - Mariko Davidson - Ford AV
 - Daniella Gutlansky - Waymo
