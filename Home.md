@@ -46,7 +46,7 @@ Subscribe to the OMF Public Calendar to keep up with the latest meeting invites 
 - [Brian Hamlin](https://github.com/bhamlinSDOT) - Seattle Department of Transportation (**chair**)
 - [Elias Khoury](https://github.com/alkhoury-elias) - City of San Jose
 - [Marisa Mangan](https://github.com/marisamangan) - SANDAG
-- Kenya Wheeler - San Francisco MTA
+- [Kenya Wheeler](https://github.com/kenyaw) - San Francisco MTA
 - Tomas Carranza - LADOT
 
 **Private Sector**
