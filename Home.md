@@ -47,7 +47,7 @@ Subscribe to the OMF Public Calendar to keep up with the latest meeting invites 
 - [Elias Khoury](https://github.com/alkhoury-elias) - City of San Jose
 - [Marisa Mangan](https://github.com/marisamangan) - SANDAG
 - [Kenya Wheeler](https://github.com/kenyaw) - San Francisco MTA
-- Tomas Carranza - LADOT
+- [Tomas Carranza](https://github.com/tomcarr178) - LADOT
 
 **Private Sector**
 
