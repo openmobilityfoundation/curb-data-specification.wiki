@@ -18,8 +18,8 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 1. Welcome and process - Michael Schnuerle, OMF
 1. City curb use case - Kenya Wheeler, SFMTA
 1. Regulation spec discussion - Jacob Baskin, Coord
-  - [Pre-meeting survey results](https://docs.google.com/forms/d/e/1FAIpQLSdoOIFx8L-KrIOY0_vQW0L0ybuzxA0n3994PZu7iMc6saVdtQ/viewform)
-  - "Location" starting point - bounding box, existing specs
+   - [Pre-meeting survey results](https://docs.google.com/forms/d/e/1FAIpQLSdoOIFx8L-KrIOY0_vQW0L0ybuzxA0n3994PZu7iMc6saVdtQ/viewform)
+   - "Location" starting point - bounding box, existing specs
 
 ## **Organizers**
 
