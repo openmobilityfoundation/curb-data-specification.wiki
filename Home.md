@@ -36,7 +36,7 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 Subscribe to the OMF Public Calendar to keep up with the latest meeting invites and events.
 
 - Add the OMF public calendar to your device: [ICS Calendar link](https://calendar.google.com/calendar/ical/openmobilityfoundation.org_g6gsaccjvijnmlhigfpj01ngp0%40group.calendar.google.com/public/basic.ics), [Google calendar help](https://support.google.com/calendar/answer/37100?hl).
-- [View the OMF public calendar online here](https://calendar.google.com/calendar/embed?src=openmobilityfoundation.org_g6gsaccjvijnmlhigfpj01ngp0%40group.calendar.google.com&ctz=America%2FLos_Angeles).
+- [View the OMF public calendar online here](https://calendar.google.com/calendar/u/0/embed?src=openmobilityfoundation.org_g6gsaccjvijnmlhigfpj01ngp0@group.calendar.google.com).
 
 # Steering Committee
 
