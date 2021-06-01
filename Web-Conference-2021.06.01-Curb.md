@@ -30,7 +30,7 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 ## **Minutes**
 
 - 34 Attendees 
-- Recording
+- [Recording](https://us02web.zoom.us/rec/share/m3e-pZ7SBibsfgApMkBF3oH56l-68GC1i3vZfgxEUofF5TV_vWA5xbgFBv0Qjsa_.q5_xvHh08bBzvG-n) Passcode: NzMpR2+3 
 - [Presentation Slide Deck](https://docs.google.com/presentation/d/1_GKyEKENbwWPc1_ONrVDVBniqDCzMTlmTRP637VHFq4/edit?usp=sharing)
 
 **Notes**
