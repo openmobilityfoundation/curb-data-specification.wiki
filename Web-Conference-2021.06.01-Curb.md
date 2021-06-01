@@ -22,7 +22,7 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 
 ## **Organizers**
 
-- Hosts: Jacob Baskin](https://github.com/jacobbaskin), Coord / [Brian Hamlin](https://github.com/bhamlinSDOT), SDOT / [Michael Schnuerle](https://github.com/schnuerle), OMF
+- Hosts: [Jacob Baskin](https://github.com/jacobbaskin), Coord / [Brian Hamlin](https://github.com/bhamlinSDOT), SDOT / [Michael Schnuerle](https://github.com/schnuerle), OMF
 - Note Taker: [Marisa Mangan](https://github.com/marisamangan), SANDAG
 - Facilitator: [Angela Giacchetti](https://github.com/agiacchetti), OMF
 - Outreach: [Michael Schnuerle](https://github.com/schnuerle), OMF
