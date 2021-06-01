@@ -29,9 +29,9 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 
 ## **Minutes**
 
-- # Attendees 
+- 34 Attendees 
 - Recording
-- Presentation Slide Deck
+- [Presentation Slide Deck](https://docs.google.com/presentation/d/1_GKyEKENbwWPc1_ONrVDVBniqDCzMTlmTRP637VHFq4/edit?usp=sharing)
 
 **Notes**
 
