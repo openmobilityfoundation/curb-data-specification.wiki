@@ -16,9 +16,8 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 **Main Topics**
 
 1. Welcome and process - Michael Schnuerle, OMF
-1. City curb use case - TBD
-1. Regulation spec discussion - Jacob Baskin, Coord
    - [Pre-meeting survey results](https://docs.google.com/forms/d/e/1FAIpQLSdoOIFx8L-KrIOY0_vQW0L0ybuzxA0n3994PZu7iMc6saVdtQ/viewform)
+1. Regulation spec discussion - Jacob Baskin, Coord
    - "Location" starting point - bounding box, existing specs
 
 ## **Organizers**
@@ -30,10 +29,10 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 
 ## **Minutes**
 
-- Attendees
+- # Attendees 
 - Recording
 - Presentation Slide Deck
 
-**Presentation Notes**
+**Notes**
 
 ...
