@@ -18,7 +18,10 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 1. Welcome and process (5 min) - Michael Schnuerle, OMF
 1. Curb policy use case (10 min) - Kenya Wheeler, SFMTA
 1. Regulation spec recap (5 min) - Michael Schnuerle, OMF
-1. Events spec discussion - ...
+1. Events spec discussion (40 min) - Automotus
+   - Data included in each event
+   - Data sources possible
+   - Pull vs Push API setup
 
 ## **Organizers**
 
