@@ -18,15 +18,15 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 1. Welcome and process (5 min) - Michael Schnuerle, OMF
 1. Curb policy use case (10 min) - Kenya Wheeler, SFMTA
 1. Regulation spec recap (5 min) - Michael Schnuerle, OMF
-   - polygon areas, linear referencing decisions, spec creation
-1. Events spec discussion (40 min) - Automotus
+   - [draft document](https://docs.google.com/document/d/1UgD2fHtVyIMwNG-qXJRv-gcY7nCdYxokbMsLTs32Em4/edit#): polygon areas, linear referencing decisions, spec creation
+1. Events spec discussion (40 min) - Harris Lummis, Automotus
    - Data included in each event
    - Data sources possible
    - Pull vs Push API setup
 
 ## **Organizers**
 
-- Hosts: [Kenya Wheeler](https://github.com/kenyaw), SFMTA / [Brian Hamlin](https://github.com/bhamlinSDOT), SDOT / [Michael Schnuerle](https://github.com/schnuerle), OMF
+- Hosts: [Kenya Wheeler](https://github.com/kenyaw), SFMTA / Harris Lummis, Automotus / [Michael Schnuerle](https://github.com/schnuerle), OMF
 - Note Taker: [Brian Hamlin](https://github.com/bhamlinSDOT)
 - Facilitator: [Angela Giacchetti](https://github.com/agiacchetti), OMF
 - Outreach: [Michael Schnuerle](https://github.com/schnuerle), OMF
