@@ -35,7 +35,7 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 
 - 41 Attendees 
 - [Recording](https://us02web.zoom.us/rec/share/uIb3rw1-g9sP92oN8xwOB0b18mGsR8JEkGGp_Hj6CVe2RsiRYDUhgC28OB6D-ps.1nEXKzmXNl4qD4Fc) - Passcode: OuH38y4?
-- [Presentation Slide Deck]()
+- [Presentation Slide Deck](https://docs.google.com/presentation/d/1HnkiKCkw6qQCX1QihkYGCypzWG8cXKGVEoaxUzwPNp4/edit?usp=sharing)
 
 **Notes**
 
