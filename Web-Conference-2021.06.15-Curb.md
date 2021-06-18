@@ -52,7 +52,7 @@ Curb Policy Use Case:  Kenya Wheeler (SFMTA, WGSC member) discussed how SFMTA is
 * New curb management strategy created an updated curb hierarchy which prioritizes active uses of the curb 
 * Shared Spaces Program allowed SF to test new prioritization model 
 * Would like to use CDS to help with SFMTA to develop a holistic curb asset data model 
-    -This will also include public facing tools and APIs to interact with curb data 
+   -This will also include public facing tools and APIs to interact with curb data 
 
 Regulations Spec Recap:  Michael Schnuerle (OMF) led the recap from last weeks Regulation Spec discussion 
 * CDS will be  starting out with a polygon definition of curb areas 
