@@ -58,8 +58,8 @@ Curb Policy Use Case presented by Mary Catherine Seattle DOT - Digital Curb Effo
 - A common data spec will be helpful since curb space is finite, agency strives to be data driven, and its essential to build climate friendly, equitable transportation
 - Updated curb priority policy -new policy guidelines in development
 - Urban goods delivery strategy in progress as well
--- Identify and provide building access needs as economy recovers from COVID
--- Striving to move 30% of all goods delivery to electric modes by 2030
--- Leverage design practices for more efficient loading 
--- Pricing the curb
+ - Identify and provide building access needs as economy recovers from COVID
+ - Striving to move 30% of all goods delivery to electric modes by 2030
+ - Leverage design practices for more efficient loading 
+ - Pricing the curb
 
