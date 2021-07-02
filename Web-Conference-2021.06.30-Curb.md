@@ -39,6 +39,9 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 - 39 Attendees 
 - [Recording and chat log](https://us02web.zoom.us/rec/share/AKTVyfDeFrJUWboJFYOmChdLV5U7BOsPSbGMg8F3RKxee7Ww1q8abj8MmhRBrySX.5z-7wCr9KnpNi0T-) - Passcode: x%1^0$xb
 - [Presentation Slide Deck](https://docs.google.com/presentation/d/19OVzTTCV2O2fYy7Ogf6-3D3ocQnZ2yNam3e4ULtQAsY/edit?usp=sharing)
+- [SDOT City Presentation Slides](https://drive.google.com/file/d/1bb18-kqghUJXEh_lTv2oofYGVWztqFLB/view?usp=sharing) - Mary Catherine Snyder
+Parking Strategic Advisor
+
 
 ## **Notes**
 
