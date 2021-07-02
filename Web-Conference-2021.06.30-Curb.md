@@ -81,3 +81,19 @@ Curb Policy Use Case presented by Mary Catherine Seattle DOT - Digital Curb Effo
 UW has a Common Microhub Pilot occurring 
 PNNLK project - dynamic curns in urban settings research including a curb simulation tool
 Understanding Urban Commercial Vehicle Driver Behaviors and Decision Making: https://journals.sagepub.com/doi/pdf/10.1177/03611981211003575
+
+Regulations and Events Recap
+- Regulations spec - Polygon definition of curb areas, Linear referencing system options, See slides for image
+- Events spec - event IDs, numerous event
+
+CDS Metrics Discussion
+- Question for the group - how do we calculate metrics like occupancy and dwell time?
+- Nick Jonas - turnover an important metric
+- Elias Khoury (City of San Jose)  - may need to define turnover more specifically (hourly)
+- Mary Catherine Snyder (Seattle DOT) - I think vehicle size or type of vehicles is helpful but harder to get
+- Henry Espinosa (City of Miami) - collect compliance info - dwelling longer than allowed or breaking an ordinance
+- Regina Clewlow - what info do I need to quantify and share with curb users. Monetary value of curb - how to calculate revenue change
+- Mary Catherine Snyder (Seattle DOT)- For me it's tied to what we're trying to accomplish - do we need more or less load zones, are we meeting climate-emission goals, are we reducing circling/queuing for drivers, reducing driver delivery costs?
+- Akshay Malik (City of Philadelphia) - bookings precede use of space. As use gets more complicated, need to determine use priority. Is the correct person actually using the curb space correctly. Who is booking  and using it properly. City of Philadelphia leverages a curb management checklist.
+- Brian Hamlin (Curb WGSC Chair, Seattle DOT) - asked Akshay to share the Philadelphia checklist
+
