@@ -64,18 +64,18 @@ Curb Policy Use Case presented by Mary Catherine Seattle DOT - Digital Curb Effo
  - Pricing the curb
 
 - Urban Freight Lab partnership
-Collaboration with senior management from retail and logistics, wholesale firms
-Pilots and research
-UW current research projects: https://depts.washington.edu/sctlctr/research-projects/current
+ - Collaboration with senior management from retail and logistics, wholesale firms
+ - Pilots and research
+ - UW current research projects: https://depts.washington.edu/sctlctr/research-projects/current
 	
 - Belltown Sensor Project
- USDOE funded effort
- Fybr/Lacuna sensors installed in 40 commercial, passenger zones
-Items learned: urban freight movement includes vehicles of all sizes
-Research on how load zone availability helps reduce search times. Fake deliveries testing is helping the research effort
-6 carrier ridealongs conducted with 4 carriers pre-pandemic - GPS and parking activity documented
-Slightly more than half the time, carriers parked in authorized zones
-Driver findings - Dwell times vary based on what's delivered; Avoiding unsafe maneuvers matters to drivers; when they cant find a safe place to stop - cruising, queuing, re-route (but this is dependent on carrier policy);
+  - USDOE funded effort
+  - Fybr/Lacuna sensors installed in 40 commercial, passenger zones
+  - Items learned: urban freight movement includes vehicles of all sizes
+  - Research on how load zone availability helps reduce search times. Fake deliveries testing is helping the research effort
+  - 6 carrier ridealongs conducted with 4 carriers pre-pandemic - GPS and parking activity documented
+  - Slightly more than half the time, carriers parked in authorized zones
+  - Driver findings - Dwell times vary based on what's delivered; Avoiding unsafe maneuvers matters to drivers; when they cant find a safe place to stop - cruising, queuing, re-route (but this is dependent on carrier policy);
  
 - Final thoughts
 UW has a Common Microhub Pilot occurring 
