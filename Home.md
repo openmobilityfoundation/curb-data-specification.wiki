@@ -15,7 +15,7 @@ Build tools to help cities better manage and operate their curb space, and suppo
 
 # Meeting Info
 
-Meetings available for anyone to attend and participate in. Events are listed on the OMF Public Calendar.
+Meetings available for anyone to attend and participate in. Events are listed on the OMF Public Calendar. if you are on the [Curb mailing list](https://groups.google.com/a/openmobilityfoundation.org/g/wg-curb) you will automatically be added to the Curb events.
 
 - Meetings: Every other Tuesday - 9am Pacific / 12pm Eastern / 6pm CET
 - Zoom Link: 
@@ -30,6 +30,8 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 - [2021-06-01](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2021.06.01-Curb) - **Regulations API** in CDS
 - [2021-06-15](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2021.06.15-Curb) - **Events API** in CDS
 - [2021-06-30](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2021.06.30-Curb) - **Metrics API** in CDS
+- 2021-07-13 - **Pilot Project Discussion and Setup** - how to sell, run, fund, approve
+- 2021-07-27 - ...
 - ...
 
 # OMF Public Calendar
@@ -38,6 +40,7 @@ Subscribe to the OMF Public Calendar to keep up with the latest meeting invites 
 
 - Add the OMF public calendar to your device: [ICS Calendar link](https://calendar.google.com/calendar/ical/openmobilityfoundation.org_g6gsaccjvijnmlhigfpj01ngp0%40group.calendar.google.com/public/basic.ics), [Google calendar help](https://support.google.com/calendar/answer/37100?hl).
 - [View the OMF public calendar online here](https://calendar.google.com/calendar/u/0/embed?src=openmobilityfoundation.org_g6gsaccjvijnmlhigfpj01ngp0@group.calendar.google.com).
+- If you are on the [Curb mailing list](https://groups.google.com/a/openmobilityfoundation.org/g/wg-curb) you will automatically be added to the Curb events.
 
 # Steering Committee
 
