@@ -29,16 +29,16 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 
 ## **Organizers**
 
-- Hosts: [Michael Schnuerle](https://github.com/schnuerle), OMF
-- Note Taker: [Brian Hamlin](https://github.com/bhamlinSDOT), SDOT
+- Hosts: [Jascha Franklin-Hodge](https://github.com/jfh), OMF
+- Note Taker: [Marisa Mangan](https://github.com/marisamangan), SANDAG
 - Facilitator: [Angela Giacchetti](https://github.com/agiacchetti), OMF
 - Outreach: [Michael Schnuerle](https://github.com/schnuerle), OMF
 
 ## **Minutes**
 
-- # Attendees 
-- Recording and chat log
-- Presentation Slide Deck
+- 39 Attendees 
+- [Recording and chat log](https://us02web.zoom.us/rec/share/AKTVyfDeFrJUWboJFYOmChdLV5U7BOsPSbGMg8F3RKxee7Ww1q8abj8MmhRBrySX.5z-7wCr9KnpNi0T-) - Passcode: x%1^0$xb
+- [Presentation Slide Deck](https://docs.google.com/presentation/d/19OVzTTCV2O2fYy7Ogf6-3D3ocQnZ2yNam3e4ULtQAsY/edit?usp=sharing)
 
 ## **Notes**
 
