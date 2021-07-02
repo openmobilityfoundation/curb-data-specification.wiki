@@ -97,3 +97,23 @@ CDS Metrics Discussion
 - Akshay Malik (City of Philadelphia) - bookings precede use of space. As use gets more complicated, need to determine use priority. Is the correct person actually using the curb space correctly. Who is booking  and using it properly. City of Philadelphia leverages a curb management checklist.
 - Brian Hamlin (Curb WGSC Chair, Seattle DOT) - asked Akshay to share the Philadelphia checklist
 
+	• Jascha Franklin-Hodge (OMF)
+		○ Encourage all WG members that have a list like Akshay to share with the rest of group
+		○ How do we structure Metrics in API form? It could be akin to SAE micromobility metrics - well defined calculation methodologies to generate useful outputs. It will help us define what does "occupancy" mean
+		○ Commercial loading pilots have a lot of different designs - some cities include a reservation component and others don’t for example
+	• Regina Clewlow (Populus) - These are the Mobility Metrics that Jascha is referring to.
+		○ The background: with micromobility (i.e. shared scooters) we found that there were a lot of different ways that cities (and operators) defined vehicles (e.g. deployed vehicle, operational/ non-operational, etc.) and there were no clear definitions. It became very challenging for cities to enforce compliance without clear definitions (and on the flip side for operators to follow the rules) https://www.sae.org/standards/content/mdc00002202004/
+	• Akshay Malik (City of Philadelphia) - physical availability of space is key. Philly has avoided sensors rendering physical availability harder to measure
+	• Jascha Franklin-Hodge (OMF) - curb WG is lacking commercial user participants in this group and discussion. Please share insight on what commercial users would find useful in terms of metrics
+	• Stephen Hanrahan (DDOT) Other than higher fines, I wonder what are the incentives that would encourage curb users to participate in discussions and collaborative efforts on curb management?
+	• James Graham (DDOT) will ask DC Freight planners for commercial user context
+	• Mary Catherine Snyder (Seattle DOT)  - occupancy may be hard to separate from turnover
+	• Jascha - parking pricing to reach 80% block face occupancy is used in the parking space so it's interesting to determine if a similar curb utilization goal is needed for curb loading
+	• Mary Catherine Snyder (Seattle Dot) - Amazon Flex may not be as aware of regulations like UPS that's been doing it for years. 
+	• Brian Hamlin (OMF Curb WGSC Chair, Seattle DOT) - may need metrics qualifier for what type of activity is happening - larger vehicle delivering groceries that needs longer dwell time, for example
+	• Kenya Wheeler (SFTMTA) - Do we need to consider different classes of commercial spaces?  Commercial users vary in their temporal usage of a zone, eg. a PUDO event vs. Freight Delivery. In SF, we have sort of solved for this by designating some commercial spaces for multi-axle vehicles to allocate spaces for larger vehicles that have longer occupancy stays.
+	• Henry Espinosa (City of Miami)  - may get messy to track different types of occupancy for different vehicles. Besides how much addressing how much should be charged at curb, we. 
+	• Stephen Hanrahan (DDOT) - is there info on how much curb users value commercial load zone space? 
+		○ Brian Hamlin (Seattle DOT) - Seattle has anecdotal info from the ride-alongs MC described but to Jascha's point we need to engage curb users in this discussion to ensure we set metrics and policy that benefits them
+	• Brian Hamlin (Seattle DOT- tricky part of taking all event generating sources into something that's tangible to answer some of our curb questions
+	• Jascha Franklin-Hodge (OMF) - this is tough stuff and we don’t aim to define exhaustive list of metrics but it's okay to start small for 1-2 key metrics for beta version of the specs. Please share what you think of Github 
