@@ -45,7 +45,7 @@ Parking Strategic Advisor
 
 ## **Notes**
 
-#Jascha Franklin-Hodge (OMF) summarized the working group process to date
+### ## # Jascha Franklin-Hodge (OMF) summarized the working group process to date
 - WG has entered the implementation phase
 - Draft CDS data spec to be drafted by end of the calendar year
 - Short-term vision to initially focus on commercial loading of people and goods
