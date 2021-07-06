@@ -19,7 +19,7 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 
 1. Welcome and process (5 min) - Jascha Franklin-Hodge, OMF
 1. Curb policy use case (10 min) - Mary Catherine Snyder, SDOT
-   - [Seattle Digital Curb Efforts]()
+   - [Seattle Digital Curb Efforts](https://drive.google.com/file/d/1bb18-kqghUJXEh_lTv2oofYGVWztqFLB/view)
    - [Urban Freight Lab affiliated research projects](https://depts.washington.edu/sctlctr/research-projects/current)
 1. Regulation/Event spec recap (5 min) - Jascha Franklin-Hodge, OMF
    - [draft document](https://docs.google.com/document/d/1UgD2fHtVyIMwNG-qXJRv-gcY7nCdYxokbMsLTs32Em4/edit#)
