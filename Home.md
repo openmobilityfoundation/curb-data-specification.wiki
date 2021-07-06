@@ -30,7 +30,7 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 - [2021-06-01](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2021.06.01-Curb) - **Regulations API** in CDS
 - [2021-06-15](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2021.06.15-Curb) - **Events API** in CDS
 - [2021-06-30](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2021.06.30-Curb) - **Metrics API** in CDS
-- 2021-07-13 - **Pilot Project Discussion and Setup** - how to sell, run, fund, approve
+- [2021-07-13](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2021.07.13-Curb) - **Pilot Project Discussion and Setup** - how to sell, run, fund, approve
 - 2021-07-27 - ...
 - ...
 
