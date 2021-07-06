@@ -13,16 +13,17 @@
 
 Build tools to help cities better manage and operate their curb space, and support curb management policy experimentation, innovation, and scaling.  Read the [Scope of Work](https://docs.google.com/document/d/1yY5pRiiei8seVxXOmcYiqCA7wx7DueeatJnjbZoV3hU/) document for full details.
 
-# Meeting Info
+# Timeline
 
-Meetings available for anyone to attend and participate in. Events are listed on the OMF Public Calendar. if you are on the [Curb mailing list](https://groups.google.com/a/openmobilityfoundation.org/g/wg-curb) you will automatically be added to the Curb events.
-
-- Meetings: Every other Tuesday - 9am Pacific / 12pm Eastern / 6pm CET
-- Zoom Link: 
-https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
-   - Meeting ID: 898 5980 7668 
-   - Passcode: 320307 
-   - One tap mobile: +13126266799,,89859807668# 
+1. **Discovery Phase** (OMF members + invited guests): Explore existing efforts in curb data and management practices (Nov 2020 - Apr 2021)
+2. **Implementation Phase** (public): Start work towards an technical release (May 2021 - Dec 2021)
+   - May to Sep 2021 - Spec work and pilot alignment feedback
+      - End of July for Reg spec, still in flux (alpha, first draft)
+      - End of August for Events
+      - End of Sept for Metrics
+   - Oct and Nov 2021 - Release finalization
+   - Dec 2021 - CDS version 1.0 released
+   - Jan - Jun 2022 - Work on next release and feedback on 1.0 and pilot projects
 
 # Meeting Agendas
 
@@ -35,6 +36,17 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 - 2021-08-10 - ...
 - 2021-08-24 - ...
 - ...
+
+# Meeting Info
+
+Meetings available for anyone to attend and participate in. Events are listed on the OMF Public Calendar. if you are on the [Curb mailing list](https://groups.google.com/a/openmobilityfoundation.org/g/wg-curb) you will automatically be added to the Curb events.
+
+- Meetings: Every other Tuesday - 9am Pacific / 12pm Eastern / 6pm CET
+- Zoom Link: 
+https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
+   - Meeting ID: 898 5980 7668 
+   - Passcode: 320307 
+   - One tap mobile: +13126266799,,89859807668# 
 
 # OMF Public Calendar
 
@@ -61,15 +73,6 @@ Subscribe to the OMF Public Calendar to keep up with the latest meeting invites 
 - Aryan Davani - Automotus 
 - Mariko Davidson - Ford AV
 - Daniella Gutlansky - Waymo
-
-# Timeline
-
-1. **Discovery Phase** (OMF members + invited guests): Explore existing efforts in curb data and management practices (Nov 2020 - Apr 2021)
-2. **Implementation Phase** (public): Start work towards an technical release (May 2021 - Dec 2021)
-   - May to Sep 2021 - Spec work and pilot alignment feedback
-   - Oct and Nov 2021 - Release finalization
-   - Dec 2021 - CDS version 1.0 released
-   - Jan - Jun 2022 - Work on next release and feedback on 1.0 and pilot projects
 
 # Summary
 
