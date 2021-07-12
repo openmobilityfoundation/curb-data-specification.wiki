@@ -20,7 +20,7 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 1. Regulation/Event/Metrics spec recap (5 min) - Jascha Franklin-Hodge, OMF
    - [draft document](https://docs.google.com/document/d/1UgD2fHtVyIMwNG-qXJRv-gcY7nCdYxokbMsLTs32Em4/edit#)
 1. Pilot Project Discussion and Setup (40 min) - Angela Giacchetti, OMF, Curb WGSC
-   - how to sell, run, fund, approve
+   - how to sell, run, fund, approve, and potential challenges
 
 ## **Organizers**
 
