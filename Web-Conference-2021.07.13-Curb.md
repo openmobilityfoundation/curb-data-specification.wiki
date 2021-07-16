@@ -25,7 +25,7 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 ## **Organizers**
 
 - Hosts: [Jascha Franklin-Hodge](https://github.com/jfh), OMF
-- Note Taker: ...
+- Note Taker: [Jascha Franklin-Hodge](https://github.com/jfh), OMF
 - Facilitator: [Angela Giacchetti](https://github.com/agiacchetti), OMF
 - Outreach: [Michael Schnuerle](https://github.com/schnuerle), OMF
 
@@ -33,6 +33,6 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 
 - Attendees 
 - Recording and chat log
-- Presentation Slide Deck
+- [Presentation Slide Deck](https://docs.google.com/presentation/d/14w5Fj0QStUi_Gpk15ee_gFXaK9mg6xPgDY4oSq5wkXE/edit#slide=id.g502fa6f16e_1_534)
 
 ## **Notes**
