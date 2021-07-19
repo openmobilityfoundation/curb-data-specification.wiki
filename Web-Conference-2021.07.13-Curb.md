@@ -33,7 +33,7 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 
 - 38 Attendees 
 - [Recording and chat log](https://us02web.zoom.us/rec/share/zPXFceaewJ2MDGd-FSngPLVvvfsKJNmquIL42_JwgNUHn_t_Gs0-BwSpYPcBZR2X.Zii5WA8A-CNjXuO6) - Passcode: #c7A2#rl
-- [Presentation Slide Deck](https://docs.google.com/presentation/d/14w5Fj0QStUi_Gpk15ee_gFXaK9mg6xPgDY4oSq5wkXE/edit#slide=id.g502fa6f16e_1_534)
+- [Main Presentation Slide Deck](https://docs.google.com/presentation/d/14w5Fj0QStUi_Gpk15ee_gFXaK9mg6xPgDY4oSq5wkXE/edit#slide=id.g502fa6f16e_1_534) / [San Jose Presentation Slide Deck](https://drive.google.com/file/d/1Bh803YrEV1ARWaq8oxC8Aci_8G38itSZ/view?usp=sharing)
 
 ## **Notes**
 **Elias Khoury spoke about San Jose's work to digitize the curb**
