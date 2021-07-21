@@ -60,19 +60,18 @@ Subscribe to the OMF Public Calendar to keep up with the latest meeting invites 
 
 **Public Sector**
 
-- [Danielle Elkins](https://github.com/delkinsmpls) - City of Minneapolis
-- [Brian Hamlin](https://github.com/bhamlinSDOT) - Seattle Department of Transportation (**chair**)
-- [Elias Khoury](https://github.com/alkhoury-elias) - City of San Jose
-- [Marisa Mangan](https://github.com/marisamangan) - SANDAG
-- [Kenya Wheeler](https://github.com/kenyaw) - San Francisco MTA
-- [Tomas Carranza](https://github.com/tomcarr178) - LADOT
-
-**Private Sector**
-
-- [Jacob Baskin](https://github.com/jacobbaskin) - Coord
-- Aryan Davani - Automotus 
-- Mariko Davidson - Ford AV
-- Daniella Gutlansky - Waymo
+| Name | Organization | Sector | Role | Elected Date |
+|---|---|---|---|---|
+| [Jacob Baskin](https://github.com/jacobbaskin) | Coord | Private | Member | Oct 2020 |
+| [Tomas Carranza](https://github.com/tomcarr178) | LADOT | _Public_ | Member | Oct 2020 |
+| Aryan Davani | Automotus | Private | Member | Oct 2020 |
+| Mariko Davidson | Ford AV | Private | Member | Oct 2020 |
+| [Danielle Elkins](https://github.com/delkinsmpls) | City of Minneapolis | _Public_ | Member | Oct 2020 |
+| Daniella Gutlansky | Waymo | Private | Member | Oct 2020 |
+| [Brian Hamlin](https://github.com/bhamlinSDOT) | Seattle Department of Transportation | _Public_ | **Chair** | Oct 2020 |
+| [Elias Khoury](https://github.com/alkhoury-elias) | City of San Jose | _Public_ | Member | Oct 2020 |
+| [Marisa Mangan](https://github.com/marisamangan) | SANDAG | _Public_ | Member | Oct 2020 |
+| [Kenya Wheeler](https://github.com/kenyaw) | San Francisco MTA | _Public_ | Member | Oct 2020 |
 
 # Summary
 
