@@ -58,8 +58,6 @@ Subscribe to the OMF Public Calendar to keep up with the latest meeting invites 
 
 # Steering Committee
 
-**Public Sector**
-
 | Name | Organization | Sector | Role | Elected Date |
 |---|---|---|---|---|
 | [Jacob Baskin](https://github.com/jacobbaskin) | Coord | Private | Member | Oct 2020 |
