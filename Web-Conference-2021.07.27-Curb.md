@@ -15,16 +15,18 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 
 **Main Topics**
 
-1. Welcome and process (5 min) - Jascha Franklin-Hodge, OMF
-1. Curb policy use case (10 min) - ...
-1. Regulation/Event/Metrics spec recap (5 min) - Jascha Franklin-Hodge, OMF
+1. Welcome and process (5 min) - Michael Schnuerle, OMF
+1. Regulation/Event/Metrics spec recap (5 min) - Michael Schnuerle, OMF
+1. CDS Regulations API Disucussion (40 min) - Review first draft of Regulations API
+   - It includes regulations, location reference, curb zones, curb areas, and curb spaces.
+   - This will be a more technical meeting, so bring your tech/product people into the room for discussions.
+   - Other CDS APIs (Events, Metrics) will be reviewed in future meetings.
    - [draft document](https://docs.google.com/document/d/1UgD2fHtVyIMwNG-qXJRv-gcY7nCdYxokbMsLTs32Em4/edit#)
-1. API Disucussion (40 min) - ...
 
 ## **Organizers**
 
-- Hosts: [Jascha Franklin-Hodge](https://github.com/jfh), OMF
-- Note Taker: [Jascha Franklin-Hodge](https://github.com/jfh), OMF
+- Hosts: Brian Hamlin, Jacob Baskin, OMF
+- Note Taker: Brian Hamlin, OMF
 - Facilitator: [Angela Giacchetti](https://github.com/agiacchetti), OMF
 - Outreach: [Michael Schnuerle](https://github.com/schnuerle), OMF
 
