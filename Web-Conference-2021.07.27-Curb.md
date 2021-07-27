@@ -17,7 +17,7 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 
 1. Welcome and process (5 min) - Michael Schnuerle, OMF
 1. Regulation/Event/Metrics spec recap (5 min) - Michael Schnuerle, OMF
-1. CDS Regulations API Disucussion (40 min) - Review first draft of Regulations API
+1. CDS Regulations API Discussion (40 min) - Review first draft of Regulations API
    - It includes regulations, location reference, curb zones, curb areas, and curb spaces.
    - This will be a more technical meeting, so bring your tech/product people into the room for discussions.
    - Other CDS APIs (Events, Metrics) will be reviewed in future meetings.
