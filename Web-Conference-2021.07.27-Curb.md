@@ -38,7 +38,7 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 
 ## **Notes**
 
-Michael Schnuerle (OMF) led a recap on the Curb, Events, and Metrics APIs 
+** Michael Schnuerle (OMF) led a recap on the Curb, Events, and Metrics APIs 
 * Curb API has been changed from Regulations API to Curb API. There is a lot more than regulations 
 * Lots of open questions in the Event and Metrics API on the shared Google doc. Please provide comments there if you can 
 Michael Schnuerle (OMF) and Jacob Baskin (COORD) led discussion on CDS Curb API Review 
@@ -68,10 +68,35 @@ Michael Schnuerle (OMF) and Jacob Baskin (COORD) led discussion on CDS Curb API 
 * Space 
   * Length, width, space number, availability 
 * Curb API doc has plenty of open discussion questions that we would really like feedback/comments on 
-Discussion of Curb API
+**Discussion of Curb API
 * Henry (Miami): Why cant a zone span multiple blocks? 
   * Jacob (COORD): Some fields wouldn’t work if it spans multiple blocks, what do you do with intersections 
   * Henry (Miami): What do you do when there are entire multi-block policies? 
   * JB(COORD): CDS is meant to be a data exchange format and not define a system architecture for how cities manage their curbs. CDS should be very easy for people to build tools to read spec and connect between cities and provides/users. Standard does not need to be the same between cities. Agnostic to how to build it. 
-
+  * Jacob (Curb IQ): Give regulations a unique ID 
+    * Jacob (COORD): As a consumer you might not need this implementation detail 
+      * We might be open to changing the spec if there is enough interest but it was not the use case we were building for. 
+  * MS (OMF): Built for cities to share out publically and users where the curbspace is and regulations at space. Not meant for cities to store data in this format internally 
+  * Eric (Lacuna): Likes the idea of a separate policy endpoint. Policies will change frequently and geographies will be rarely.   
+  * Jacob (COORD): Geometry lives with the regulated area in some way 
+  * MS (OMF): This is going to be a queryable API dynamic with end points 
+    * Can pass in a bounding box. Person hosting (city) can process and send back what is relevant to that 
+    * Better to put on data producer side. Query against the database. Puts pressure on the hosting entity. MDS has a policy flat file that might not work for CDS 
+  * Jacob (Curb IQ): Common policy ID would make it easier for cities to update the data on their end.  
+    * JB (COORD): Let’s try to have regulations as curb policy object with ID that is queryable by ID, Zone ID, policy ID 
+      * Should be inlined with zones (option to turn off) 
+  * MS (OMF): Somethings might be added in the future 
+  * Manzel (SFMTA): Just add an additional field to the current model would be sufficient. We would like to be able to pull up an entire parade route or street cleaning as an example 
+  * JM (CurbIQ): Overlapping curb zones and common regulation. Paid parking/no stopping during rush hour/loading zone 
+    * JB (COORD): Some curb zones will be very very small, it could be smaller than a vehicle. There will be oodles and oodles of curb zones 
+    * JM (CurbIQ): Every space could technically be it’s own zone if demarcated 
+  * Jean (Populus): Uncomfortable of having the spec be a closed ecosystem. If working to help cities. Need to take a stronger stance on how this incorporates with their workflow 
+    * MS (OMF): During discovery phase, this is not part of the initial thought 
+      * How cities store is not in scope, it’s just how we publish 
+      * Pretty sure we cut out internal storage, did not want to define everything (parking etc) Commercial use is much smaller 
+    * JB (COORD): The spec will play well with how cities store their data 
+      * Really trying to make spec compatible with a wide variety of how cities store data in the real world. Curb zone meta data fields. It will not be hard to convert 
+      * Danielle (Minn):  Very sophisticated asset management software that many cities are using already and are following local/state laws. CDS will be the interface with how we externally communicate 
+      * MS: There is a way to reference these things but it is separate 
+  * Angel Diaz: For the curb we just need to be flexible. Some blocks may be space specific or some blocks will be face specific. 
 
