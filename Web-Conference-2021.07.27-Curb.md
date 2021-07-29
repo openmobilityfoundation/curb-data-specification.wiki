@@ -68,6 +68,7 @@ Michael Schnuerle (OMF) and Jacob Baskin (COORD) led discussion on CDS Curb API 
 * Space 
   * Length, width, space number, availability 
 * Curb API doc has plenty of open discussion questions that we would really like feedback/comments on 
+
 **Discussion of Curb API**
 * Henry (Miami): Why cant a zone span multiple blocks? 
   * Jacob (COORD): Some fields wouldn’t work if it spans multiple blocks, what do you do with intersections 
@@ -99,4 +100,14 @@ Michael Schnuerle (OMF) and Jacob Baskin (COORD) led discussion on CDS Curb API 
       * Danielle (Minn):  Very sophisticated asset management software that many cities are using already and are following local/state laws. CDS will be the interface with how we externally communicate 
       * MS: There is a way to reference these things but it is separate 
   * Angel Diaz: For the curb we just need to be flexible. Some blocks may be space specific or some blocks will be face specific. 
-
+  * Akshay (Philly): Concern of operations side. Talks with local operators (including UPS), wide variety of people using the curb. How will this be applied to diversity of systems? 
+    * MS (OMF): Cities publish out, events can send data back to cities, or sensors. Events endpoint would be optional unless there is a specific pilot. Choice to city if they want to use or not. 
+    * Akshay (Philly): Wants a standard way for how they engage with UPS. Standard way to interface. Is willing to share document 
+  * JFH (OMF):  One of the big things that is undefined, question on translation layer, how will it exist? Complex regulatory scheme to an individual layer. 
+    * Add a section that explicitly says how we expect data to be created and consumed. Big companies, small user. Technology platform will likely be required. Give people a chance to challenge that assumption if this doesn’t work. 
+      * Akshay (Philly): That would make a lot of sense for someone like UPS, they need to know what the cities role is and what their role is 
+      * MS (OMF): Special doc for roles of the specific entities 
+        * Will be complex for everybody 
+  * JFH (OMF): Can me move some to GitHub discussion? 
+    * Might create a discussion for bigger comments? 
+    * Keep the google doc cleaner by moving longer threads to GitHib discussion 
