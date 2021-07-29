@@ -38,7 +38,7 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 
 ## **Notes**
 
-** Michael Schnuerle (OMF) led a recap on the Curb, Events, and Metrics APIs 
+**Michael Schnuerle (OMF) led a recap on the Curb, Events, and Metrics APIs** 
 * Curb API has been changed from Regulations API to Curb API. There is a lot more than regulations 
 * Lots of open questions in the Event and Metrics API on the shared Google doc. Please provide comments there if you can 
 Michael Schnuerle (OMF) and Jacob Baskin (COORD) led discussion on CDS Curb API Review 
@@ -68,7 +68,7 @@ Michael Schnuerle (OMF) and Jacob Baskin (COORD) led discussion on CDS Curb API 
 * Space 
   * Length, width, space number, availability 
 * Curb API doc has plenty of open discussion questions that we would really like feedback/comments on 
-**Discussion of Curb API
+**Discussion of Curb API**
 * Henry (Miami): Why cant a zone span multiple blocks? 
   * Jacob (COORD): Some fields wouldn’t work if it spans multiple blocks, what do you do with intersections 
   * Henry (Miami): What do you do when there are entire multi-block policies? 
