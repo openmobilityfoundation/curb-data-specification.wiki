@@ -40,6 +40,7 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 **Action Items** 
 * Provide targeted feedback on the 6 discussions topics outlined on GitHub 
 * Look into creating a separate policy endpoint
+
 **Michael Schnuerle (OMF) led a recap on the Curb, Events, and Metrics APIs** 
 * Curb API has been changed from Regulations API to Curb API. There is a lot more than regulations 
 * Lots of open questions in the Event and Metrics API on the shared Google doc. Please provide comments there if you can 
