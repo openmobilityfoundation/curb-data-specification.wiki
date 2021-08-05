@@ -17,7 +17,7 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 
 1. Welcome and process (5 min) - Michael Schnuerle, OMF
 1. Regulation/Event/Metrics spec recap (5 min) - Michael Schnuerle, OMF
-1. CDS Regulations API Discussion (40 min) - Discuss big open questions
+1. CDS Regulations API Discussion (40 min) - Discuss larger open questions
    - [Endpoint Structure: GeoJSON or JSON](https://github.com/openmobilityfoundation/curb-data-specification/discussions/11)
    - [CDS Units - Feet, Meters, Both](https://github.com/openmobilityfoundation/curb-data-specification/discussions/15)
    - [Regulations external to or within curb Zones](https://github.com/openmobilityfoundation/curb-data-specification/discussions/16)
