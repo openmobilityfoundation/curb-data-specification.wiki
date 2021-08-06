@@ -31,15 +31,16 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 
 ## **Minutes**
 
-- # Attendees 
+- ... Attendees 
 - Recording and chat log
 - Main Presentation Slide Deck
 
 ## **Notes**
 
 **Action Items** 
-* ...
+
+- ...
 
 **Minutes**
 
-...
+- ...
