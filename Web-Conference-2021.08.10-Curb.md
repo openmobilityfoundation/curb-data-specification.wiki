@@ -15,9 +15,9 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 
 **Main Topics**
 
-1. Welcome and process (5 min) - Brian Hamlin, SDOT
-1. Curb policy use case (8 min) - Tomas Carranza, LADOT
+1. Welcome and process (5 min) - Brian Hamlin, SDOT 
 1. Regulation/Event/Metrics spec recap (5 min) - Michael Schnuerle, OMF
+1. Curb policy use case (8 min) - Tomas Carranza, LADOT
 1. CDS Curb API Discussion (40 min) - Discuss larger open questions
    - [Endpoint Structure: GeoJSON or JSON](https://github.com/openmobilityfoundation/curb-data-specification/discussions/11)
    - [CDS Units - Feet, Meters, Both](https://github.com/openmobilityfoundation/curb-data-specification/discussions/15)
