@@ -46,4 +46,30 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 
 **Minutes**
 
-- ...
+Curb policy use case presentation by LADOT
+* Developing a digital map of curbside access
+* Focus on 3 main goals:        
+   * Augment staff with external resources
+   * Pursue outside grants
+   * Test and pilot
+* Rogelio Pardo, Urban Movement Labs
+   * Helping to refine business models and regulatory structures
+      * Facilitated workshops
+      * Working with Local agencies and schools on workforce challenges
+      * Pilots
+         * Pilot with IBI and CurbIQ
+* Jacob Malleau, Curbside specialist at IBI Group
+   * CurbIQ developed in house at IBI
+      * Set of tools and APIs to help cities collect, manage, and disseminate curbside data
+   * Pilot Overview
+      * Project Goals: 
+         * Demonstrate and compare 2 different curbside data collection processes for visualization and analysis in LA for UML
+         * Generate curb data in open data std
+         * Using CurbLR for now – hoping to migrate to CDS
+         * Provide access to CurbIQ tools to visualize, collect, manage, and disseminate curbside data
+      * Collection Methods
+         * Vehicle based mobile mapping, surveying by foot
+         * Addressing challenges with collection methods: Poor GPS accuracy
+      * Progress – completing mapping
+      * Next Steps – Compare data collection methods, share data/takeaways with UML partners, and provide template for best overall methodology to collect curbside data for the whole City
+Discussion of CDS Curb API
