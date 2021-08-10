@@ -32,15 +32,17 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 
 ## **Minutes**
 
-- ... Attendees 
-- Recording and chat log
-- Main Presentation Slide Deck
+- 39 Attendees 
+- [Recording and chat log](https://us02web.zoom.us/rec/share/XIGsSqZ_YNAKt4smqYlfM49THYWn1nSFE-r0F0QrQbzc_DKLE3v5Y-JWVFJZJg.MJJi7-bSHMSPaEPT) - Password: fadg9^kc
+- [Main Presentation Slide Deck](https://docs.google.com/presentation/d/1c_2DR1u8XunJSyEE3TVVnnFuwy4GREt1zNOWnDp4GWk/edit?usp=sharing)
 
 ## **Notes**
 
 **Action Items** 
 
-- ...
+- Feedback on potential metrics
+- Feedback on GeoJSON vs JSON
+- Feedback on data storage – concerns over file sizes – is MDS an issue currently? 100s of MB an issue?
 
 **Minutes**
 
