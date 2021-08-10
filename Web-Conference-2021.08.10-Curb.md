@@ -26,7 +26,7 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 ## **Organizers**
 
 - Hosts: Brian Hamlin (SDOT), Jacob Baskin (Coord), Michael Schnuerle (OMF)
-- Note Taker: Brian Hamlin
+- Note Taker: Danielle Elkins
 - Facilitator: [Angela Giacchetti](https://github.com/agiacchetti) (OMF)
 - Outreach: Brian Hamlin
 
