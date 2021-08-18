@@ -2,27 +2,69 @@ As the [Curb Working Group](https://github.com/openmobilityfoundation/curb-data-
 
 This is a point-in-time document to explain some of the key decision points and why they were made.
 
-## Policy endpoint
-Separating policy details from zone definitions allows for cross-referencing objects, a more modular design, alignment with MDS, accessing only the data you need, easier bulk changes, and smaller file sizes.
+## Basic principles and Properties
+
+### Linear Referencing Optional
+
+Some cities keep their data in sync with citywide linear referencing systems; however, others may want to use CDS for ad-hoc pilots without overhauling their city's data systems. While CDS does allow and encourage linear referencing, it should be possible to use CDS without a linear referencing system if necessary.
+
+### Human-Readable
+
+Data formats used in CDS should be text-based and the information within them should be intelligible to human readers with moderate levels of technical and domain knowledge.
+
+### MDS-Compatible
+
+While CDS is a different spec than MDS, it should be possible and convenient to use the two in tandem when their use cases intersect.
+
+### Extensible to City Scale
+
+Even though the initial use cases under consideration are related to smaller-scale pilots, the API should be designed in such a way that it
+can scale to cover all of the curb data in a city. This means that, for instance, it should be possible to define any curb policy within the API, not just those related to loading, and that it should be possible to query large data sets in a relatively efficient way. While not all kinds of curb policies and geometries may be equally elegant to define, all of them should be expressible.
+
+### CurbLR Translation Possible
+
+One widely-used curb data format is [CurbLR](https://www.curblr.org/). While we have decided not to strive for compatibility with CurbLR, we want it to be possible to translate existing CurbLR data for use in the Curb API easily and mechanically.
+
+## Consumer Use Cases
+
+These are the reasons someone might call CDS APIs that we are keeping foremost in our minds during the design process.
+
+  * Determine the regulation of the curb immediately adjacent to a vehicle (e.g., to determine if the vehicle is parked legally)
+  * Find a nearby curb that can be used for a particular purpose, in order to direct a vehicle there in real time
+  * Analyze the policies of curbs within an area (e.g., how many loading zone spaces are there in this neighborhood?)
+  * Monitor the performance of a loading zone using sensor- or fleet-provided data
+
+## Technical Decisions
+
+These are some of the more-debated technical decisions that we made in the API design process
+
+### Separate Policy and Zone Objects
+Separating policy details from zone definitions allows for cross-referencing objects, a more modular design, alignment with MDS, accessing only the data you need, easier bulk changes, and smaller response sizes.
 
 - see [discussion](https://github.com/openmobilityfoundation/curb-data-specification/discussions/16)
 
-## JSON format
-JSON is the format of all endpoints, for maximum flexibility and alignment with MDS. Endpoints with geographic elements will contain a GeoJSON object that can be manually or programmatically extracted. A converter may be made to swap the geographic object to a higher level in a GeoJSON file and move the JSON into properties, allowing easy geographic visualizations. We will look to usage of CDS in the real world to see if there is a demand for a native GeoJSON option.
+### JSON format
+JSON is the format of all endpoints, for maximum flexibility and alignment with MDS. While GeoJSON is a standard JSON-based schema for expressing geographical data, CDS objects will not be GeoJSON Features or FeatureCollections. Rather, endpoints with geographic elements will contain GeoJSON geometries that can be manually or programmatically extracted. A converter may be made to transform objects within CDS into GeoJSON features, allowing easy geographic visualizations. We will look to usage of CDS in the real world to see if there is a demand for a native GeoJSON option.
 
 - see [discussion](https://github.com/openmobilityfoundation/curb-data-specification/discussions/11)
 
-## Static and dynamic endpoints
-Dynamic endpoints will be required for this release, but more advanced and complex querying will be left out to make it easier to implement. The need for more dynamic querying, or completely static files, will be evaluated during pilots for the next release.
+### Dynamic Endpoints required
+Dynamic endpoints will be required for this release (that is, it will not be possible to produce a CDS-compliant API simply by serving static files at particular URLs), but more advanced and complex querying will be left out to make it easier to implement. The need for more dynamic querying, or completely static files, will be evaluated during pilots for the next release.
 
 - see [discussion](https://github.com/openmobilityfoundation/curb-data-specification/discussions/13)
 
-## Unique IDs
+### Unique IDs
 Each zone, policy, area, and space are given their own unique UUID, just like in MDS. This allows items to be easily cross referenced and UUIDs are unique, easy to generate, and widely supported. 
+
+UUIDs should be conserved across API invocations but new UUIDs should be generated when the properties of an object change; in particular, the geography and policies of a Curb Zone object with a given UUID are immutable (though they may be adjusted to correct errors or increase accuracy). Splitting a zone in two or changing its policies must result in new UUIDs being assigned.
+
+This also implies that a Curb Zone has the same lifetime as the set of policies it implements. While the particular curb policies applied on a street network change more often than the locations of curbs, our choice to not require linear referencing (see above) means that we don't have a good way to talk about "the same section of curb" being assigned different regulations, especially since new regulations may be positioned to start/end at slightly different points along the curb due to sign or paint placement.
+
+To mitigate the performance implications to re-fetching full Curb Zone information on each API call, we will build functionality into the API to avoid fetching the largest and most complex data fields; callers worried about performance can cache each zone's full data and only fetch new versions of that data when they see a brand new ID.
 
 - See [discussion](https://github.com/openmobilityfoundation/curb-data-specification/discussions/2)
 
-## Alignment to MDS
+### Alignment to MDS
 Per the scope for the first release of CDS, it is designed to stand alone and not reference MDS directly. Using parts of MDS now during pilot projects could add unnecessary complexity for implementors, and MDS was too far into its 1.2 release to add feature needed for the curb. However, we are aligning where possible now and in future releases. Here is what we are considering, in order of complexity:
 
 1. Name coherence (this release) - using the same endpoints, field names and data types where possible. Eg, policy endpoint, end_date, UUIDs
@@ -32,15 +74,8 @@ Per the scope for the first release of CDS, it is designed to stand alone and no
 
 Part of MDS 2.0 will include a re-evaluation of the Policy API, and since it will be a major release, support for CDS needs can be added at that time.
 
-## Centimeter Units
+### Centimeter Units
 The use of centimeter units allows integer (non-decimal) values for all measurements, clearer conversion from meters or feet, and alignment with MDS design principles to use the smallest reasonable integer units possible for fields (eg, milliseconds, cents, etc).
 
 - see [discussion](https://github.com/openmobilityfoundation/curb-data-specification/discussions/15)
-
-## Immutable geographies
-...
-
-## Immutable zones
-...
-
 
