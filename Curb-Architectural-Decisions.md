@@ -1,4 +1,4 @@
-As the Curb Working Group creates and refines the first draft of the Curb Data Specification (CDS), many architectural decisions are made along the way by the Working Group Steering Committee based on community discussions.  
+As the [Curb Working Group](https://github.com/openmobilityfoundation/curb-data-specification/wiki) creates and refines the first draft of the [Curb Data Specification](https://github.com/openmobilityfoundation/curb-data-specification) (CDS), many architectural decisions are made along the way by the [Working Group Steering Committee](https://github.com/openmobilityfoundation/curb-data-specification/wiki#steering-committee) based on community discussions.  
 
 This is a point-in-time document to explain some of the key decision points and why they were made.
 
