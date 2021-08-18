@@ -32,6 +32,11 @@ Per the scope for the first release of CDS, it is designed to stand alone and no
 
 Part of MDS 2.0 will include a re-evaluation of the Policy API, and since it will be a major release, support for CDS needs can be added at that time.
 
+## Centimeter Units
+The use of centimeter units allows integer (non-decimal) values for all measurements, clearer conversion from meters or feet, and alignment with MDS design principles to use the smallest reasonable integer units possible for fields (eg, milliseconds, cents, etc).
+
+- see [discussion](https://github.com/openmobilityfoundation/curb-data-specification/discussions/15)
+
 ## Immutable geographies
 ...
 
