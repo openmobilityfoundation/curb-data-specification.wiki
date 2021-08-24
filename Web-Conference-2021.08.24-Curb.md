@@ -38,7 +38,22 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 
 **Action Items** 
 
-...
+1. New Discussion Areas
+   - event_type and vehicle_states - what to add, how to structure
+   - Endpoints for GET /events (list of events by recency, therefore RT and historic) and GET /status (current state of curb usage)
+   - How are provider IDs handled? Globally unique like MDS in a file? Locally unique and managed by each agency as fleet registration happens? Does every company get 1 ID, or could company divisions (Freight, Ground, etc) have their own IDs?
+   - What types of vehicle IDs are possible? License place number, unique UUID provided by provider like MDS, VINs, registration number, etc. 
+   - Add vehicle properties - what properties need to be added? Permit number (optional and sent only in company feed)? Already have length.
+1. Add examples in doc for data sources (sensors, company feed, cam, etc) to show how optional fields can be used.
+1. Clarify that policies are not active or enforced except between the start/end times listed in the policy.
+
+** Decisions **
+
+May need to add this to the [Architectural Decisions doc](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Curb-Architectural-Decisions).
+
+- Curb Areas can overlap. Add language, make array in Events
+- Endpoint Push is too hard for this version, so everything needs to be Pull
+- Sensor status should come through in this feed to make it easy for consumers (no cross checking needed) to know sensor operational status
 
 **Minutes**
 
