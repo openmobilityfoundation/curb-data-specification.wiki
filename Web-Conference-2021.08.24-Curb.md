@@ -17,8 +17,7 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 
 1. Welcome and process (5 min) - Brian Hamlin, SDOT 
 1. Regulation/Event/Metrics spec recap (5 min) - Michael Schnuerle, OMF
-1. Curb policy use case (8 min) - TBD
-1. CDS Events API Discussion (40 min) - Harris Lummis (Automotus)
+1. CDS Events API Discussion (50 min) - Harris Lummis (Automotus)
    - [Review work done so far in draft spec](https://docs.google.com/document/d/1UgD2fHtVyIMwNG-qXJRv-gcY7nCdYxokbMsLTs32Em4/edit#heading=h.iuwkn44h54ou)
 
 ## **Organizers**
