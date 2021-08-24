@@ -46,7 +46,7 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 1. Add examples in doc for data sources (sensors, company feed, cam, etc) to show how optional fields can be used.
 1. Clarify that policies are not active or enforced except between the start/end times listed in the policy.
 
-** Decisions **
+**Decisions**
 
 May need to add this to the [Architectural Decisions doc](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Curb-Architectural-Decisions).
 
