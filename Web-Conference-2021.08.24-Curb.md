@@ -38,7 +38,7 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 **Action Items** 
 
 1. New Discussion Areas
-   - event_type and vehicle_states - what to add, how to structure
+   - event_type and vehicle_states - what to add, how to structure - what can you measure +, what do you want to measure
    - Endpoints for GET /events (list of events by recency, therefore RT and historic) and GET /status (current state of curb usage)
    - How are provider IDs handled? Globally unique like MDS in a file? Locally unique and managed by each agency as fleet registration happens? Does every company get 1 ID, or could company divisions (Freight, Ground, etc) have their own IDs?
    - What types of vehicle IDs are possible? License place number, unique UUID provided by provider like MDS, VINs, registration number, etc. 
