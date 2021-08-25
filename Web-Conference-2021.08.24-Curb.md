@@ -42,7 +42,7 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
    - Endpoints for GET /events (list of events by recency, therefore RT and historic) and GET /status (current state of curb usage)
    - How are provider IDs handled? Globally unique like MDS in a file? Locally unique and managed by each agency as fleet registration happens? Does every company get 1 ID, or could company divisions (Freight, Ground, etc) have their own IDs?
    - What types of vehicle IDs are possible? License place number, unique UUID provided by provider like MDS, VINs, registration number, etc. Could be an ID that is agreed upon by city and operator.
-   - Add vehicle properties - what properties need to be added? Permit number (optional and sent only in company feed)? Already have length.
+   - Add vehicle properties - what properties need to be added? Permit number (optional and sent only in company feed)? Already have length. Class. Loading side. Back ramp. Drones deployable.
 1. Add examples in doc for data sources (sensors, company feed, cam, etc) to show how optional fields can be used.
 1. Clarify that policies are not active or enforced except between the start/end times listed in the policy.
 
@@ -53,6 +53,7 @@ May need to add this to the [Architectural Decisions doc](https://github.com/ope
 - Curb Areas can overlap. Add language, make array in Events
 - Endpoint Push is too hard for this version, so everything needs to be Pull
 - Sensor status should come through in this feed to make it easy for consumers (no cross checking needed) to know sensor operational status
+- Mimic MDS/GBFS structure for vehicle_type and propulsion_type, starting with what's in MDS/GBFS, but defining values here in CDS, then aligning them more directly with the future MDS 2.0
 
 **Minutes**
 
