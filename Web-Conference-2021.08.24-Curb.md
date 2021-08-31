@@ -38,11 +38,11 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 **Action Items** 
 
 1. New Discussion Areas
-   - event_type and vehicle_states - what to add, how to structure - what can you measure + what do you want to measure
-   - Endpoints for GET /events (list of events by recency, therefore RT and historic) and GET /status (current state of curb usage)
-   - How are provider IDs handled? Globally unique like MDS in a file? Locally unique and managed by each agency as fleet registration happens? Does every company get 1 ID, or could company divisions (Freight, Ground, etc) have their own IDs?
-   - What types of vehicle IDs are possible? License place number, unique UUID provided by provider like MDS, VINs, registration number, etc. Could be an ID that is agreed upon by city and operator.
-   - Add vehicle properties - what properties need to be added? Permit number (optional and sent only in company feed)? Already have length. Class. Loading side. Back ramp. Drones deployable.
+   - [Event Types and Vehicle States](https://github.com/openmobilityfoundation/curb-data-specification/discussions/22) - event_type and vehicle_states - what to add, how to structure - what can you measure + what do you want to measure
+   - [Endpoints: Events and Status](https://github.com/openmobilityfoundation/curb-data-specification/discussions/23) - Endpoints for GET /events (list of events by recency, therefore RT and historic) and GET /status (current state of curb usage)
+   - [Provider IDs - global like MDS, or per city?](https://github.com/openmobilityfoundation/curb-data-specification/discussions/24) - How are provider IDs handled? Globally unique like MDS in a file? Locally unique and managed by each agency as fleet registration happens? Does every company get 1 ID, or could company divisions (Freight, Ground, etc) have their own IDs?
+   - [Vehicle IDs possible](https://github.com/openmobilityfoundation/curb-data-specification/discussions/25) - What types of vehicle IDs are possible? License place number, unique UUID provided by provider like MDS, VINs, registration number, etc. Could be an ID that is agreed upon by city and operator.
+   - [Vehicle Properties](https://github.com/openmobilityfoundation/curb-data-specification/discussions/26) - Add vehicle properties - what properties need to be added? Permit number (optional and sent only in company feed)? Already have length. Class. Loading side. Back ramp. Drones deployable.
 1. Add examples in doc for data sources (sensors, company feed, cam, etc) to show how optional fields can be used.
 1. Clarify that policies are not active or enforced except between the start/end times listed in the policy.
 
