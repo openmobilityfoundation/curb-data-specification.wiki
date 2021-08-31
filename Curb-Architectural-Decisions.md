@@ -79,3 +79,14 @@ The use of centimeter units allows integer (non-decimal) values for all measurem
 
 - see [discussion](https://github.com/openmobilityfoundation/curb-data-specification/discussions/15)
 
+### Push vs Pull 
+
+For CDS APIs, the decision has been made for them all to be Pull for ease of implementation. This means an entity checks the endpoint on some regular basis, and sees what's new since their last check. The opposite of this is Push, which means things get sent as they happen to a consumer of the data, eg a city receiving events as they happen.
+
+Pull is easier to implement in general. You can check as often as needed (eg 1/5/15/60 minutes) and can get old data up to a certain point in the past (eg 1/5/30 days). The downside is potentially lots of unchanging data returned each check, and you must hit and manage multiple sources, but these are not too difficult to manage.
+
+Push is more complex since if your receiving system goes offline, you may miss data and then a Pull mechanism is needed any way to catch up. You have less endpoint hits/checks, less data, less credentials to manage, and its more real-time capable. But the downsides are if an endpoint goes offline, it could miss data, and sources will need success confirmation and resend data upon failures.
+
+### MDS and GBFS Alignment
+
+For the first CDS release, we are going to mimic MDS/GBFS structure for `vehicle_type` and `propulsion_type`, starting with what's in MDS/GBFS, but defining values as needed here in CDS. Later, we will align them more directly with the future MDS 2.0 release and next CDS release. This allows CDS to be flexible for pilots and bring the results back to MDS's next major release, which is focused on "modes" and could impact these values.
