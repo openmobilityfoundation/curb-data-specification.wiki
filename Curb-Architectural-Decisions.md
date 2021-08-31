@@ -2,6 +2,12 @@ As the [Curb Working Group](https://github.com/openmobilityfoundation/curb-data-
 
 This is a point-in-time document to explain some of the key decision points and why they were made.
 
+### Table of Contents
+
+- [Basic principles and Properties](#basic-principles-and-properties)
+- [Consumer Use Cases](#consumer-use-cases)
+- [Technical Decisions](#technical-decisions)
+
 ## Basic principles and Properties
 
 ### Linear Referencing Optional
