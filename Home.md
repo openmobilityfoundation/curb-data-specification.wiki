@@ -14,7 +14,7 @@ Build tools to help cities better manage and operate their curb space, and suppo
 
 # Work Products
 
-- [Spec draft on GitHub](https://github.com/openmobilityfoundation/curb-data-specification)
+- [Spec draft on GitHub](https://github.com/openmobilityfoundation/curb-data-specification/tree/feature-curbs)
 - [Working Draft](https://docs.google.com/document/d/1UgD2fHtVyIMwNG-qXJRv-gcY7nCdYxokbMsLTs32Em4/edit?ts=60d207a5#) document in progress
 - [Architectural Decisions](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Curb-Architectural-Decisions)
 - [Curbs Use Cases](https://github.com/openmobilityfoundation/curb-data-specification/wiki/CDS-Curbs-Use-Cases)
