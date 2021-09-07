@@ -17,7 +17,6 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 
 1. Welcome and process (5 min) - Brian Hamlin, SDOT 
 1. Regulation/Event/Metrics status (5 min) - Michael Schnuerle, OMF
-1. City Presentation (10 mins)
 1. CDS Metrics API Discussion (40 min) - Populus
    - [Review work done so far in draft spec](https://docs.google.com/document/d/1UgD2fHtVyIMwNG-qXJRv-gcY7nCdYxokbMsLTs32Em4/edit#heading=h.gsqrmtuugncm)
 
