@@ -30,7 +30,7 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 ## **Minutes**
 
 - 38 Attendees 
-- Recording and chat log](https://us02web.zoom.us/rec/share/9h0mh7flYRSkkKDVcxuw3GvchqeSiZTjbt7aNLhCFiKjzMAPq3axjPolkWNJuAYZ.GaI2HOl0ZyKOsyy5) - Password: *E5X9a*.
+- [Recording and chat log](https://us02web.zoom.us/rec/share/9h0mh7flYRSkkKDVcxuw3GvchqeSiZTjbt7aNLhCFiKjzMAPq3axjPolkWNJuAYZ.GaI2HOl0ZyKOsyy5) - Password: *E5X9a*.
 - [Main Presentation Slide Deck](https://docs.google.com/presentation/d/183FrIV7K5z9tIzs4h63auUszYHnwS_loYqV96796TUA/edit?usp=sharing)
 
 ## **Notes**
