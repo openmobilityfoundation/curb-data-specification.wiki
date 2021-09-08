@@ -23,15 +23,15 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 ## **Organizers**
 
 - Hosts: Brian Hamlin (SDOT), Populus, Michael Schnuerle (OMF)
-- Note Taker: ...
+- Note Taker: Brian Hamlin
 - Facilitator: [Angela Giacchetti](https://github.com/agiacchetti) (OMF)
 - Outreach: Brian Hamlin
 
 ## **Minutes**
 
-- X Attendees 
-- Recording and chat log
-- Main Presentation Slide Deck
+- 38 Attendees 
+- Recording and chat log](https://us02web.zoom.us/rec/share/9h0mh7flYRSkkKDVcxuw3GvchqeSiZTjbt7aNLhCFiKjzMAPq3axjPolkWNJuAYZ.GaI2HOl0ZyKOsyy5) - Password: *E5X9a*.
+- [Main Presentation Slide Deck](https://docs.google.com/presentation/d/183FrIV7K5z9tIzs4h63auUszYHnwS_loYqV96796TUA/edit?usp=sharing)
 
 ## **Notes**
 
