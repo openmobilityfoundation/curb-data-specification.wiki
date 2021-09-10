@@ -60,3 +60,16 @@ Curbs, Events, Metrics API Status (Michael Schnuerle)
 * Metrics API 
   * Some listed in comments will not be possible to be included in API 
   * Plan to have more discussion topics after today’s meeting 
+
+CDS Metrics API Discussion (Jean Kao, Populus)
+* Jean led the discussion on how Populus measures success at the curb. Put together ideas on what common metrics consistently pop up during conversations. 
+* Many different types of curb uses and curb use case areas. Land use and location of the curb. 
+  * 1st version will be access for people and access for goods.  
+  * Different based on curb location. No one metric can capture everything. 
+  * Successful curbs are based on how the city prioritizes that curb and if it is being used the way it is prioritized 
+  * Key Metrics 
+    * Total Events: total events that happen over a specific time period. (many cities don’t actually have this data) 
+    * Turnover: how many events are happening per hour 
+    * Average Dwell time: average amount of time a vehicle is spending at the curb. Great metric to know if the curbspace is being used as intended 
+    * Occupancy percent: amount of dwell time divided by the duration. Cities want to make sure the zones are well used but they are still available when needed 
+    * Curb productivity index: Interest in measuring curb productivity. Based on Fehr & Peer’s study. Measuring the number of passengers being served at the curb. Challenging to use for other types of loading because there are so many variables. Took the idea and normalized based on length and dwell time. Occupancy as a function of both time and space. Initial proposal to start the discussion. 
