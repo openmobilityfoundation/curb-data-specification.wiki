@@ -37,4 +37,24 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 
 **Action Items** 
 
-- ...
+1. New Discussion Areas
+   - Soon
+
+**Minutes**
+Working Group Process (Brian Hamlin)
+* Brian welcomed the attendees and provided the group with background and an update on the Curb Working Group. 
+* The CWG has moved into the implementation phase which includes the expected release of the beta version of the new Curb Data Specification (CDS) at the end of the calendar year. 
+* CDS outputs will include 3 main focus areas - curbs, events, and metrics. Today’s focus is on events. 
+* The next CDS meeting is scheduled for Sept 22 (Wednesday) and the topic is TBD. 
+Curbs, Events, Metrics API Status (Michael Schnuerle)
+* Michael provided an overview of the CDS API outputs and how they are connected. 
+* Update on CDS. Architectural decisions, curbs use case document. Lists common use cases for CDS and how to implement those use cases using CDS 
+* We now have a first draft of the Curbs API. It is now in GitHub and ready for everyone to review 
+* 6 high level discussions about the design of Curb API, we’ve reached a consensus and these have been included in the Architectural Decisions document 
+* Events API  
+  * The decisions that have been made are included in arch doc 
+  * 5 discussion topics need more feedback 
+  * WGSC needs to create endpoints and examples in the Spec Draft document 
+* Metrics API 
+  * Some listed in comments will not be possible to be included in API 
+  * Plan to have more discussion topics after today’s meeting 
