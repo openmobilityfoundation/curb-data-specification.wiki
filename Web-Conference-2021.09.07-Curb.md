@@ -73,3 +73,23 @@ CDS Metrics API Discussion (Jean Kao, Populus)
     * Average Dwell time: average amount of time a vehicle is spending at the curb. Great metric to know if the curbspace is being used as intended 
     * Occupancy percent: amount of dwell time divided by the duration. Cities want to make sure the zones are well used but they are still available when needed 
     * Curb productivity index: Interest in measuring curb productivity. Based on Fehr & Peer’s study. Measuring the number of passengers being served at the curb. Challenging to use for other types of loading because there are so many variables. Took the idea and normalized based on length and dwell time. Occupancy as a function of both time and space. Initial proposal to start the discussion. 
+* Michael: Should the Metrics be served up in a machine readable way and an endpoint (3a) or just provide methodology and publish static data reports in a spreadsheet format (3b)? 
+* Sarah Abel (ITE): Should go queryable API. Shoutout for ITE curbside management tool which is manual. Need to move towards highest and best use. We are missing land use. 
+* Sarah: Types of uses adjacent to the curb depend on the demand at the curb. Dynamic curb management is highest and best use of the curb space. Some building have VERY high demand while other buildings have NO demand for the curb. One way to capture this could be FAR for the different types of buildings. DC example of shared loading docks/areas. Could be a model for how to do this. 
+* Jacob (CurbIQ): How will static data allow for more granular data? You would need access to everything if you wanted. 
+* Michael: Option 3b would possibly need to provide all of the raw data. People could get different results with the same data if the metrics are not pre-canned 
+* Akshay (Philly): Prefers 3a. Dynamic aspect of Curb Management is a fairly new concept. Hard to pin down what we actually need. Would like a slide rule to measure specific areas and not others. Need to be able to capture a lot of contextual issues (nearby construction, closures, etc). 3a would be needed in order to capture and filter these issues out to be able to present accurate data 
+* Kenya (SFMTA): Dynamic endpoint makes the data more accessible to other groups. (researchers, consultants, etc.) Need to think about how we capture throughput in the future  
+* Sarah (ITE): Trip generation manual, shifting from vehicle to person trips. (to measure site development) Could reference this new document coming out in September. There is a consistent metric for cars. More consistent then less is recommended. Other countries measure all modes consistently. We could look towards that. Shift from person trips to vehicle trips. 
+* Michael: Is anyone doing counts of people and/or goods? Are there sensors that can capture this? 
+* Regina (Populus): Pilots around e-cargo bikes. Measuring mode is very important. How to incentivize more efficient deliveries? Lower pricing, better hours, etc. If a delivery company is using a certain type of vehicle.  
+* Elias (San Jose): Program that provides free parking at a meter if you are using a clean air vehicle. Program likely going away soon because so many trips are now being done with clean air vehicles. 
+* Tom (LADOT): Zero emission delivery zone pilot. 1k zones worth of data collected to find the most used load zones and then seeing how these zones line up with communities with poor air quality. Plans to scale it up with lessons learned from the pilot. 
+* Michael: Curb productivity index, any feedback? 
+* Akshay: Events metric, is it like bundling up bookings, cancellations? Will those be able to be parsed out? 
+* Brian: If you have access to the events you should be able to pull the bookings and cancellation data 
+* Michael: Out of 4-5 metrics shown, is there a big metric that anyone feels is missing? 
+* Elias (San Jose): Likes it because it is a unique and new concept 
+* Kenya (SFMTA): would also be very useful. You could take it a step further by including the land use information into the calculations because your productivity will vary greatly depending on where you are. 
+* John Good (Ford): Very valid contextually information of land use. We need to be context aware. Would the land use data be included in the Curb API 
+* Brian (SDOT): We would likely include land use info within the Curb API/endpoint 
