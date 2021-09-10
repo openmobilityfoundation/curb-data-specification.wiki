@@ -43,6 +43,7 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 - What part of CDS would land use data be included (if included at all)? 
 
 **Minutes**
+
 Working Group Process (Brian Hamlin)
 * Brian welcomed the attendees and provided the group with background and an update on the Curb Working Group. 
 * The CWG has moved into the implementation phase which includes the expected release of the beta version of the new Curb Data Specification (CDS) at the end of the calendar year. 
