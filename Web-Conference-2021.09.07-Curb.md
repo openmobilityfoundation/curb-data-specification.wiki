@@ -37,8 +37,10 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 
 **Action Items** 
 
-1. New Discussion Areas
-   - Soon
+- Review GitHub Curbs API document
+- Provide feedback or comment on 5 Events discussion topics 
+- Thoughts on curb productivity index? 
+- What part of CDS would land use data be included (if included at all)? 
 
 **Minutes**
 Working Group Process (Brian Hamlin)
