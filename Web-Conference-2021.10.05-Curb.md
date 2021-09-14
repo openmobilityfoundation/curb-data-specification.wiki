@@ -23,7 +23,7 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 ## **Organizers**
 
 - Hosts: Brian Hamlin (SDOT), Michael Schnuerle (OMF)
-- Note Taker: ...
+- Note Taker: John Good (Ford AV)
 - Facilitator: Angela Giacchetti (OMF)
 - Outreach: Brian Hamlin
 
