@@ -16,14 +16,16 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 **Main Topics**
 
 1. Welcome and process (5 min) - Brian Hamlin, SDOT 
-1. Regulation/Event/Metrics status (5 min) - Michael Schnuerle, OMF
-1. ... (40 min) - ...
+1. Curbs/Events/Metrics status (5 min) - Michael Schnuerle, OMF
+1. Putting CDS All Together (40 min) 
+   - Conceptual CDS flowchart with use cases
+   - Pilot Project guide
 
 ## **Organizers**
 
 - Hosts: Brian Hamlin (SDOT), Michael Schnuerle (OMF)
-- Note Taker: Brian Hamlin
-- Facilitator: [Angela Giacchetti](https://github.com/agiacchetti) (OMF)
+- Note Taker: Kenya Wheeler (SFMTA)
+- Facilitator: Angela Giacchetti (OMF)
 - Outreach: Brian Hamlin
 
 ## **Minutes**
