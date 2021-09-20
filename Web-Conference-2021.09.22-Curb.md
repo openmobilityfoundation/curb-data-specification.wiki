@@ -17,7 +17,7 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 
 1. Welcome and process (5 min) - Brian Hamlin, SDOT 
 1. Curbs/Events/Metrics status (5 min) - Michael Schnuerle, OMF
-1. Use Case Presentation (5 min) - ...
+1. Use Case Presentation (5 min) - Robert Ferrin, Columbus Ohio
 1. Putting CDS All Together (40 min) 
    - Conceptual CDS flowchart with use cases
    - Pilot Project guide
