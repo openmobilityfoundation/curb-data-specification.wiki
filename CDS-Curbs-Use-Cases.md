@@ -51,8 +51,9 @@ Look back on your curb usage over time and analyze the data for insights includi
     * Inform broad pricing strategies and feed into dynamic pricing schemes
     * Determine new or different uses of curb space -- provision of parking spots, provision of loading zones, time-based designations, allocation to other uses (shared mobility parking, parklets, etc.)
     * Revenue planning and program evaluation
+
         1. Regulatory approaches (e.g. curb space designations)
-        2. Physical planning evaluation (parking and delivery effects of new bulb outs, parklet construction, etc.)
+        1. Physical planning evaluation (parking and delivery effects of new bulb outs, parklet construction, etc.)
 
 **How to Use CDS:** After setting up your Curbs and Events APIs to define curb spaces and track usage, use the Metrics API data to look back on your program over time and gain answers and insights for reporting and planning.
 
@@ -66,15 +67,20 @@ Get the information you need to take action on prohibited curb use and improve c
 * Enables cities to respond in near real-time to prohibited uses of curb based on current regulations that may be in place
     * Regulations/permissions of given curb space
     * Communication of violation
-        3. Alert fleet managers of areas of frequent/chronic violation and potential enforcement burden
-        4. Provide real-time information on specific violations ahead of enforcement action
+
+        1. Alert fleet managers of areas of frequent/chronic violation and potential enforcement burden
+        1. Provide real-time information on specific violations ahead of enforcement action
+
 * Improve curb regulation and enforcement policies and practices 
     * Assessment of curb violations -- double parking, non-permitted uses, over-long parking stays, etc.
     * Inform and direct enforcement staff in real time
     * Strategize broader enforcement approaches -- staffing levels, spatial areas of focus, infraction types of focus, incentive and penalty schemes
-        5. Inform wayfinding/public communication strategies
+
+        1. Inform wayfinding/public communication strategies
+
     * Communication strategies
-        6. Effects of new enforcement approaches
+
+        1. Effects of new enforcement approaches
 
 **How to Use CDS:** Use the Events API data that shows who and what accessed the curb when, and look for violations in real time or historically. Ensure the data you are collecting allows you to identify the companies using the curb space so you can contact them.
 
