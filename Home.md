@@ -51,11 +51,8 @@ Build tools to help cities better manage and operate their curb space, and suppo
 Meetings available for anyone to attend and participate in. Events are listed on the OMF Public Calendar. if you are on the [Curb mailing list](https://groups.google.com/a/openmobilityfoundation.org/g/wg-curb) you will automatically be added to the Curb events.
 
 - Meetings: Every other Tuesday - 9am Pacific / 12pm Eastern / 6pm CET
-- Zoom Link: 
-https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
-   - Meeting ID: 898 5980 7668 
-   - Passcode: 320307 
-   - One tap mobile: +13126266799,,89859807668# 
+- Zoom Registration Link: 
+https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 
 # OMF Public Calendar
 
