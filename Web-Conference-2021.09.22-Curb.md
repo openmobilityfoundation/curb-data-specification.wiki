@@ -20,7 +20,8 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 1. Use Case Presentation (5 min) - Robert Ferrin, Columbus Ohio
 1. Putting CDS All Together (40 min) 
    - Conceptual CDS flowchart with use cases
-   - Pilot Project guide
+   - [Pilot Project guide](https://docs.google.com/document/d/1Mb1wpy4AFJ1MLvDpSIJsii4_1j2JC16NxNUVPI5BMNM/edit?usp=sharing)
+   - [CDS Use Cases](https://github.com/openmobilityfoundation/curb-data-specification/wiki/CDS-Curbs-Use-Cases)
 
 ## **Organizers**
 
@@ -39,4 +40,6 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 
 **Action Items** 
 
+- [Pilot Project guide](https://docs.google.com/document/d/1Mb1wpy4AFJ1MLvDpSIJsii4_1j2JC16NxNUVPI5BMNM/edit?usp=sharing)
+- [CDS Use Cases](https://github.com/openmobilityfoundation/curb-data-specification/wiki/CDS-Curbs-Use-Cases)
 - 
