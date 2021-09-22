@@ -31,9 +31,9 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 
 ## **Minutes**
 
-- X Attendees 
-- Recording and chat log
-- Main Presentation Slide Deck
+- 55 Attendees 
+- [Recording and chat log](https://us02web.zoom.us/rec/share/8dAj6Cl1YWe1h-EBHd3Ga3_dNRnPBvMTybomqdD131WBLbL-AP7N50oBK90Edqx8.7fIPz-HF-6HzCj8g) - Password: `#*w1L$+O`
+- [Main Presentation Slide Deck](https://docs.google.com/presentation/d/18MZEEGsJ87b7pR9aEpjIfNypn-q-EV9s_UUkaZ4jHoM/edit?usp=sharing)
 
 ## **Notes**
 
