@@ -13,7 +13,7 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 
 1. Welcome and process (5 min) - Brian Hamlin, SDOT 
 1. Curbs/Events/Metrics status (5 min) - Michael Schnuerle, OMF
-1. Use Case Presentation (5 min) - ITE
+1. Use Case Presentation (10 min) - ITE, Sarah Abel
 1. Discuss open Events API Questions (40 min) 
 
 ## **Organizers**
