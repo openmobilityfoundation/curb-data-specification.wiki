@@ -45,7 +45,8 @@ Build tools to help cities better manage and operate their curb space, and suppo
 - [2021-09-07](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2021.09.07-Curb) - **CDS Metrics API**
 - [2021-09-22](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2021.09.22-Curb) - **CDS: Putting It All Together**
 - [2021-10-05](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2021.10.05-Curb) - **Discuss open questions** about CDS Events API. ITE presentation.
-- [2021-10-19](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2021.10.19-Curb) - **TBD** - maybe draft spec review
+- [2021-10-19](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2021.10.19-Curb) - **TBD** - maybe Metrics discussion
+- [2021-11-02](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2021.11.02-Curb) - **TBD** - maybe CDS spec tech review
 - ...
 
 # Meeting Info
