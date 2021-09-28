@@ -68,10 +68,10 @@ Subscribe to the OMF Public Calendar to keep up with the latest meeting invites 
 
 | Name | Organization | Sector | Role | Elected Date |
 |---|---|---|---|---|
-| [Jacob Baskin](https://github.com/jacobbaskin) | Coord | Private | Member | 2020-10-28 |
+| [Jacob Baskin](https://github.com/jacobbaskin) | Coord | Private | Member | 2020-12-08 |
 | [Tomas Carranza](https://github.com/tomcarr178) | LADOT | _Public_ | Member | 2020-10-28 |
-| Aryan Davani | Automotus | Private | Member | 2020-10-28 |
-| Mariko Davidson | Ford AV | Private | Member | 2020-10-28 |
+| Aryan Davani | Automotus | Private | Member | 2020-12-08 |
+| Mariko Davidson | Ford AV | Private | Member | 2020-12-08 |
 | [Danielle Elkins](https://github.com/delkinsmpls) | City of Minneapolis | _Public_ | Member | 2020-10-28 |
 | Daniella Gutlansky | Waymo | Private | Member | 2020-10-28 |
 | [Brian Hamlin](https://github.com/bhamlinSDOT) | Seattle Department of Transportation | _Public_ | **Chair** | 2020-10-28 |
