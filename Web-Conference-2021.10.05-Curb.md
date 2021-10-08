@@ -28,7 +28,7 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 - 43 Attendees 
 - [Recording and chat log](https://us02web.zoom.us/rec/share/J9sy0YsBYemd7xHX3nsckPXySPmfWxEG9U5okudQL8dbthsErFLpjlS8w9E2v0LT.YO0yvbhy0hmvx3o6) - Password `T%.FG4^^`
 - [Main Presentation Slide Deck](https://docs.google.com/presentation/d/1hxGQapVfhQQmTCUQd2f3kXQbPE7q5DsNBz6pL4CeS1A/edit?usp=sharing)
-- [ITS Presentation Slides](https://insttranseng-my.sharepoint.com/:p:/g/personal/sabel_ite_org/ETszNhYAlBNEo1rsi24vdzoBdE37-nSoL-Cyet87MBR0kA?e=nPPhMs)
+- [ITE Presentation Slides](https://insttranseng-my.sharepoint.com/:p:/g/personal/sabel_ite_org/ETszNhYAlBNEo1rsi24vdzoBdE37-nSoL-Cyet87MBR0kA?e=nPPhMs)
 
 ## **Notes**
 
