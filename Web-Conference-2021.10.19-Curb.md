@@ -24,7 +24,7 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 ## **Organizers**
 
 - Hosts: Brian Hamlin (SDOT), Jascha Franklin-Hodge (OMF)
-- Note Taker: ...
+- Note Taker: Marisa Mangan (SANDAG)
 - Facilitator: Michael Schnuerle (OMF)
 - Outreach: Brian Hamlin
 
