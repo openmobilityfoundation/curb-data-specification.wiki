@@ -154,8 +154,7 @@ Vehicle_id – currently in the spec – what about this?
 
 - Michael: Each individual city and the relevant operators, it would be up to them
 
-Kenya (SFMTA):
-- Some of the commercial operators use private cars (like couriers), in that situation we would definitely have privacy concerns 
+- Kenya (SFMTA): Some of the commercial operators use private cars (like couriers), in that situation we would definitely have privacy concerns 
 - That has definitely been an issue, especially if there is a specific city privacy ordinance that regulates how much data we can collect
 - We would be careful about how this API might propagate certain expectations/standards for Doordash or Grubhub, etc.
 
@@ -222,5 +221,3 @@ Kenya (SFMTA):
 - Per discussions, it seems like Status would be good to get the status of sensors
 - What sorts of Events Types and States should be tracked for vehicles?
 - For next steps, we will try to synthesize things and move forward, **keep leaving comments on the Github discussions**
-
-- 
