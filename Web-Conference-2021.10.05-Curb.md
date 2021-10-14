@@ -72,11 +72,11 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 - How this is allocated, based on field names/descriptions
 - This is an ongoing discussion I know
 
-- Question from Michael: on Slide 4, you explain how something like SharedStreets would fit in 
+Question from Michael: on Slide 4, you explain how something like SharedStreets would fit in 
 - I’m trying to think about how CDS would fit in, as we are not intending for CDS to be a complete replacement 
 - CDS sits on top of SharedStreets or any other LR system. We mostly relied on CurbLR, but we offered agencies a way to manually input data.
 - Do you have how a thought about how other tools could be integrated?
-- Response from Sarah: we would need a conversation to see how CDS could best fit in to our process
+Response from Sarah: we would need a conversation to see how CDS could best fit in to our process
 - We do not have funding to host and maintain the tool
 - CDS could fit in as an option under Tool Component 0
 - We ran our tool against CurbIQ as a way to compare it
@@ -84,23 +84,17 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 - We want to have this process be able to be leveraged in case some of the data formats go away
 
 - Question from Danielle: much of our actual decisions, realistically, are more coarse/broad. We would actually allocate an entire block to one use, because logistically that is all that is possible. How would the tool work to recommended uses to be allocated at this scale?
-- Response from Sarah: you can run the tool at a larger scale, so it’s not a block-by-block analysis per se
-- Vancouver example – a corridor-scale level, which may be more realistic
-- If you are really looking more at just analysis of current events, then you can stop it without having finished all steps
+- Response from Sarah: you can run the tool at a larger scale, so it’s not a block-by-block analysis per se. Vancouver example – a corridor-scale level, which may be more realistic. If you are really looking more at just analysis of current events, then you can stop it without having finished all steps
 
 - Question from Matt Davis, Populus: does this incorporate any other data rather than agency sourced curb usage data? For example, would it incorporate vehicle movement data on the street?
 - Response from Sarah: no, it would be primarily focused on agency-provided data
-- Matt: how would the tool make decisions? Is there a training set of data?
-- Given street geometry, this would be an optimal set of policies?
-- For example, you entered bike ridership data, so therefore you should consider a bike lane, etc.
+- Matt: how would the tool make decisions? Is there a training set of data? Given street geometry, this would be an optimal set of policies? For example, you entered bike ridership data, so therefore you should consider a bike lane, etc.
 - Sarah: It would not recommend parking/storage if you don’t provide relevant vehicle parking data
 
 - Question from Brian (Seattle DOT): So the policy recommendations, how are they inputted? Through a table?
-- Response from Sarah – so the tool would have generate Curbside Inventory Report + Practitioner Guide
-- This analysis is not customizable based on agency policies/objectives
+- Response from Sarah – so the tool would have generate Curbside Inventory Report + Practitioner Guide. This analysis is not customizable based on agency policies/objectives
 
-- Question from Kenya (SFMTA): so you don’t have the ability to customize if possible based on available agency policies?
-- You mentioned that this is built for ArcGIS, is there any talk about a fork to qGIS or other open-source spatial tools?
+- Question from Kenya (SFMTA): so you don’t have the ability to customize if possible based on available agency policies? You mentioned that this is built for ArcGIS, is there any talk about a fork to qGIS or other open-source spatial tools?
 - Response from Sarah – unfortunately, we do not have funding to integrate with other tools beyond what was done in this project. We hope to upgrade it in the future to be able to integrate it with this evolving field, one of the reasons we are keeping tabs on the evolution of CDS
 
 ### **CDS Events API Discussion**
