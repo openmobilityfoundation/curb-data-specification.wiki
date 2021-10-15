@@ -17,7 +17,7 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 
 1. Welcome and process (2 min) - Brian Hamlin, SDOT 
 1. Regulation/Event/Metrics status (2 min) - Michael Schnuerle, OMF
-1. City Use Case (10 mins)
+1. City Use Case (10 mins) - Kim Lucas, Pittsburgh
 1. CDS Metrics Discussion (40 min) - Brian Hamlin
    - [Discussion Items](https://github.com/openmobilityfoundation/curb-data-specification/discussions?discussions_q=label%3A%22Metrics+API%22)
 
