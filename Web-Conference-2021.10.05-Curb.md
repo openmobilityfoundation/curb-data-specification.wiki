@@ -33,16 +33,18 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 ## **Notes**
 
 ### Overview of Meeting, provided by Michael Schnuerle (OMF)
-- Meeting to focus on the Events API today
+- Meeting to focus on the Events API (today)
+- Next meeting Oct 19 will be on Metrics
 - Next target date: November 2 - review state of APIs on Github
 - Need to review all the potential use cases, and the modular nature of CDS to apply to each (see structure diagram in slides)
 - Also, introducing a pilot project guide; on the technical side of things, quite useful to describe how you can do something with CDS in your city
 - Documenting our architectural decisions for CDS, why we came to our decision (some technical, some in/out of scope decisions)
 - For Curbs API: A number of discussions we have already reached consensus on. Within the next week, we will merge that to the main branch
 - For Events API: we have already have had some discussions on key topics, e.g. data sources. A lot of the remaining 5 discussions – we will fill in additional information at the end of today’s discussion
-- For Metrics API: a big open question - how dynamic should it be? Should it facilitate all combinations of location/type, etc? Or should it be a more static file where end-users could combine data on their own?
+- For Metrics API: a big open question - how dynamic should it be? Should it facilitate all combinations of location/type, etc? Or should it be a more static file where end-users could combine data on their own? Next meeting.
 
 ### **Guest Presentation: Sarah Abel, ITE** (a presentation on ITE's own curb work)
+
 - ITE Curbside Management Tool: A lot of what we are trying to 
 - ITE + FHWA = open-source and free tool / a GIS plugin tool that you can find in Github 
 - You can find the tool on the ITE website, search curbside management (https://www.ite.org/technical-resources/topics/complete-streets/curbside-management-resources/)
@@ -98,11 +100,13 @@ Response from Sarah: we would need a conversation to see how CDS could best fit 
 - Response from Sarah – unfortunately, we do not have funding to integrate with other tools beyond what was done in this project. We hope to upgrade it in the future to be able to integrate it with this evolving field, one of the reasons we are keeping tabs on the evolution of CDS
 
 ### **CDS Events API Discussion**
+
 - Primary Speaker/Facilitator: Harris Lumus, Automotus, Co-Founder/CTO 
 - (Harris introduces himself and the focus of Automotus: Curb management company that uses computer vision to monitor/operate the curb)
 - We want to focus today’s discussion on five open questions:
 
 *Question 1: What sort of Vehicle IDs be sent?*
+
 - License plate number?
 - Unique UUID provided by operators, like MDS?
 - VINs (not likely)?
@@ -198,7 +202,8 @@ Vehicle_id – currently in the spec – what about this?
 - Enumerate a license plate, it could be flexible ID, etc.
 - it could be a permit number issued by the city, and then given back to the city when requested
 
-- *Question 2 – which vehicle properties are essential to know about?*
+*Question 2 – which vehicle properties are essential to know about?*
+
 - Harris – length, class of vehicle, type of vehicle (e.g. freight/pickup truck), propulsion of the powertrain - What do we need?
 
 - Michael (OMF): how flexible do we make this?
@@ -212,10 +217,9 @@ Vehicle_id – currently in the spec – what about this?
 - Conditional depending on the capabilities of the event data source
 - Right now, it is an array, with the ability to contribute the data that might be required
 
-
 **Action Items** 
 
-- Michael – each of these remaining questions is a specific discussion item on Github:
+- Michael – each of these remaining questions is a specific [discussion item on Github](https://github.com/openmobilityfoundation/curb-data-specification/discussions?discussions_q=label%3A%22Events+API%22). Leave your feedback there.
 - Are Provider IDs universal?
 - Status endpoint in addition to Events?
 - Per discussions, it seems like Status would be good to get the status of sensors
