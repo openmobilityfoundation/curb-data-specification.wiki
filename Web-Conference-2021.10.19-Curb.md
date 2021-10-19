@@ -46,7 +46,7 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 * CDS development purpose and timeline reviewed with beta spec by end of the calendar year
 * CDS use cases for CDS curbs developed to help explain what the CDS can do to benefit public agencies
 * CCS in pilot projects reviews some best practices in pilot design
-* CDS visual chart conveying spec structure and how all 3 APIs relate to one another. Past meeting on XX/XX/2021 includes a step by step overview of this structure by Michael Schnuerle, OMF
+* CDS visual chart conveying spec structure and how all 3 APIs relate to one another. Past meeting recording and slides includes a step by step overview of this structure by Michael Schnuerle, OMF
 
 
 **Curb Policy Use Case - Kimberly Lucas, City of Pittsburgh Dept of Mobility and Infrastructure**
