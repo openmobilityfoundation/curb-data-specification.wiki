@@ -30,17 +30,13 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 
 ## **Minutes**
 
-- 44 Attendees 
-- Recording and chat log
-- Main Presentation Slide Deck
+- 48 Attendees 
+- [Recording and chat log](https://us02web.zoom.us/rec/share/sMbCMC-Sh1nN92uHtXnoJEb8Lv_Dcd0Dc1VkqT7hX3Cy8S5UebgjSMB04GNqbYX8.wK72Ql4ak2RWtsag) - Password `5G6heq&2`
+- [Main Presentation Slide Deck](https://docs.google.com/presentation/d/1ut9YKKILD-yvwEclhOMNqNK2SURuQS7jukIX2-LeXZ4/edit#slide=id.gf30c82f0fe_0_4)
 
 ## **Notes**
 
-Slides
-https://docs.google.com/presentation/d/1ut9YKKILD-yvwEclhOMNqNK2SURuQS7jukIX2-LeXZ4/edit#slide=id.gf30c82f0fe_0_4
-
-Github Open Discussion
-https://github.com/openmobilityfoundation/curb-data-specification/discussions?discussions_q=label%3A%22Metrics+API%22
+[Github Open Discussion](https://github.com/openmobilityfoundation/curb-data-specification/discussions?discussions_q=label%3A%22Metrics+API%22)
  
 **CDS Overview**
 * CDS development purpose and timeline reviewed with beta spec by end of the calendar year
