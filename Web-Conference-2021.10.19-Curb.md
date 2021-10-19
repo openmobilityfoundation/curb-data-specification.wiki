@@ -36,6 +36,10 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 
 ## **Notes**
 
+**Action Items** 
+
+- ...
+
 [Github Open Discussion](https://github.com/openmobilityfoundation/curb-data-specification/discussions?discussions_q=label%3A%22Metrics+API%22)
  
 **CDS Overview**
@@ -61,18 +65,21 @@ Questions
 * Brian Hamlin - do you charge for any loading zones currently? Kim - Not currently
 	
 **CDS Metrics API Discussion** - 5 open questions. Some responses added to Github threads
-1. Use cases for curb metrics - what are your data use cases for your curb management program? What are you trying to measure and use the data for?
+
+**1. Use cases for curb metrics - what are your data use cases for your curb management program? What are you trying to measure and use the data for?**
 * Brian Hamlin, SDOT - cities try to accommodate various uses allowed in same curb area. If we can collect the activity over the course of the day, it can help inform changes to permitted uses for certain hours. Cities can adjust regulations based on metrics data that indicates curb events and performance
 * Michael S, OMF  - double parking can be defined in the curb zones. Can you get the data for these activities to ensure the metrics are meaningful?
 
-2. Producers and consumers of metrics - who will be collecting the event data? Cities will be consuming data potentially with the help of a 3rd party or use of IT dept. Do any non-cities think they will consume the data?
+**2. Producers and consumers of metrics - who will be collecting the event data? Cities will be consuming data potentially with the help of a 3rd party or use of IT dept. Do any non-cities think they will consume the data?**
 * Sarah Abel, ITE  - data from other departments within an agency is critical and a good test. For ex, police enforcing the curb and monitor safety at intersections but other departments may not be thinking about curbside management
 * Stephen Hanrahan, DDOT - What would incentivize a curb user to consume events data?  What incentivizes good curb behavior of deliveries aside from parking enforcement? An incentive may be to legally park/load given rules in place
 * Jascha Franklin-Hodge, OMF - How many cities see themselves producing metrics directly by analyzing event data vs. working with a 3rd party company to do the analysis? Second, For cities consuming metrics data, is an API the right form to get the data v. other ways the data can be transmitted?
   - Elias Khoury, San Jose DOT - it depends...often we do not have the tools internally to do that ourselves...sometimes it would be a mixture of both
   - Ken Husting, LA - LA may be a mixture of both.
   - Kenya Wheeler, SFMTA - In SF we would likely produce metrics in house, possibly after having a 3rd party assist with setup.
-* Michael S, OMF - seeking to keep the conversion simple while relying on a representative sample of the data. Curb SC us thinking of adding this caveat to the spec. May b
+
+**3. Methodology to calculate raw Metrics numbers**
+* Michael S, OMF - seeking to keep the conversion simple while relying on a representative sample of the data. Curb SC us thinking of adding this caveat to the spec. 
   - Sarah Abel, ITE - I think you have to allow it to be as opened ended input data as possible maybe with common units, but premature for metrics?
 * Jason Baskin, Coord - is this the right time to do metrics?
   - Michael S, OMF - it might be early but there is some value in having an initial set
@@ -94,21 +101,13 @@ Questions
   - Jacob Baskin, Coord  - especially if cities hire more than one vendor
 * Regina Clewlow, Populus - I think that the key challenge most cities face is that there is a dearth of data, so we are attempting to define metrics for data that is (in many cases) “to be collected” not already in hand. I do think that it is useful to start this conversation now, as many cities embark on pilots, and as new data sources (as in with Populus) are being collected so that we are converging on a common way to measure the curb
 
-4. Can Metrics be a flat data file or must it be dynamic? Flat file example in github discussion - for every defined areas, there's a lot of events. WG seems to be leaning to flat file. Is there any reason a city would want to filter on the fly instead of accessing data all at once?
+**4. Can Metrics be a flat data file or must it be dynamic? Flat file example in github discussion - for every defined areas, there's a lot of events. WG seems to be leaning to flat file. Is there any reason a city would want to filter on the fly instead of accessing data all at once?**
 * Brian - setting up a dynamic API is not a trivial thing and cities would need to rely heavily on 3rd party vendors to do this. Also, don’t want flat files to sit on a shelf
 * Michael - flat file can be loaded into powerbi or tableau
 	
-5. Are real-time calculated metrics needed? WG is leaning toward not being real time by default and leave it up to agency return data a soon as desired 
+**5. Are real-time calculated metrics needed? WG is leaning toward not being real time by default and leave it up to agency return data a soon as desired**
 * Sarah Abel, ITE - Leave update to city based on resources
 * Brandon Patocka, City of Omaha - We have been speaking internally that companies should be billed based on the total number of trips/deliveries per (day/week/month) falling within a timeframe, i.e. (short 30 mins or less, long 30 mins or more) vs a charge by length/duration since not all areas will be suited to fit all vehicles.  Also, the amount of time needed per vehicle will vary. Working with Populus - vehicles taking up same amount of space but not same amount of time. How to treat them differently 
 * Michael S, OMF - can determine duration and vehicle length. Do you need it to come through in a metric or instead, calculate it from the events data you ingest as opposed to having it in metrics
   - Sarah Abel, ITE thinks it should be a metric
 
-**Action Items** 
-
-- ...
-
-**Minutes**
-
-...
-***
