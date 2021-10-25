@@ -51,7 +51,7 @@ Build tools to help cities better manage and operate their curb space, and suppo
 
 # Meeting Info
 
-Meetings available for anyone to attend and participate in. Events are listed on the OMF Public Calendar. if you are on the [Curb mailing list](https://groups.google.com/a/openmobilityfoundation.org/g/wg-curb) you will automatically be added to the Curb events.
+Meetings available for anyone to attend and participate in. Events are listed on the OMF Public Calendar. If you are on the [Curb mailing list](https://groups.google.com/a/openmobilityfoundation.org/g/wg-curb) you will automatically be added to the Curb events.
 
 - Meetings: Every other Tuesday - 9am Pacific / 12pm Eastern / 6pm CET
 - Zoom Registration Link: 
