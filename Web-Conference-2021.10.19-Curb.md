@@ -38,9 +38,11 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 
 **Action Items** 
 
-- ...
-
-[Github Open Discussion](https://github.com/openmobilityfoundation/curb-data-specification/discussions?discussions_q=label%3A%22Metrics+API%22)
+- Need to determine common/standard units of measurements which will help define metrics (Sarah (ITE)/Jacob (COORD)/Jacob (CurbIQ)/Regina (Populus)) like we do with MDS. Things like: Time unit, Occupancy per car/non-car/linear feet
+  - Defining how to go from Events to Metrics is needed
+- A flat file seems to be agreed on being needed, maybe option for dynamic API if a city wants/needs it. Flat file still allows export/tooling/maps/dashboards.
+- Comment period for Metrics in document/discussions - propose to SC w/ deadlines: 3 weeks for Metrics
+- Leave feedback at [Github Open Discussion](https://github.com/openmobilityfoundation/curb-data-specification/discussions?discussions_q=label%3A%22Metrics+API%22)
  
 **CDS Overview**
 * CDS development purpose and timeline reviewed with beta spec by end of the calendar year
@@ -105,7 +107,7 @@ Questions
 * Brian - setting up a dynamic API is not a trivial thing and cities would need to rely heavily on 3rd party vendors to do this. Also, don’t want flat files to sit on a shelf
 * Michael - flat file can be loaded into powerbi or tableau
 	
-**5. Are real-time calculated metrics needed? WG is leaning toward not being real time by default and leave it up to agency return data a soon as desired**
+**5. Are real-time calculated metrics needed? WG is leaning toward not being real time by default and leave it up to agency to return data a soon as desired**
 * Sarah Abel, ITE - Leave update to city based on resources
 * Brandon Patocka, City of Omaha - We have been speaking internally that companies should be billed based on the total number of trips/deliveries per (day/week/month) falling within a timeframe, i.e. (short 30 mins or less, long 30 mins or more) vs a charge by length/duration since not all areas will be suited to fit all vehicles.  Also, the amount of time needed per vehicle will vary. Working with Populus - vehicles taking up same amount of space but not same amount of time. How to treat them differently 
 * Michael S, OMF - can determine duration and vehicle length. Do you need it to come through in a metric or instead, calculate it from the events data you ingest as opposed to having it in metrics
