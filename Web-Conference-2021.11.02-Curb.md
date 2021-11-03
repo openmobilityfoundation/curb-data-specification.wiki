@@ -93,7 +93,7 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
     - Data sharing guidelines, library of permits and data sharing language of best practices  
     - Supporting policies to make CDS more effective 
 - MS - OMF is working with a designer to develop a logo and images to help describe what is going on. Not sure on schedule. 
-- Voting on steering committee in mid-november 
+- Voting on steering committee in mid-November 
 - MS - Feedback on something in spec 
   - Akshay: How are payments included into this framework, especially with third party provider? 
     - MS: V1 is not at all. Scope of first version was to leave payments out but could be include in the future. Rules and fees about curb usage. Digitally specify “every ride is an extra quarter”.  Would not include transaction side. 
