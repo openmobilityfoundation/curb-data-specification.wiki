@@ -92,3 +92,19 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
     - Populus is willing to share examples of language 
     - Data sharing guidelines, library of permits and data sharing language of best practices  
     - Supporting policies to make CDS more effective 
+- MS - OMF is working with a designer to develop a logo and images to help describe what is going on. Not sure on schedule. 
+- Voting on steering committee in mid-november 
+- MS - Feedback on something in spec 
+  - Akshay: How are payments included into this framework, especially with third party provider? 
+    - MS: V1 is not at all. Scope of first version was to leave payments out but could be include in the future. Rules and fees about curb usage. Digitally specify “every ride is an extra quarter”.  Would not include transaction side. 
+    - What’s the total that gets netted at the end? 
+      - MS: As long as you get the data, you can get that information. 
+        - Third party would be storing those events in CDS format. You would work to develop processes with third party to calculate outside of CDS 
+        - Many things in events are optional, you can chose which field you want to us to answer your questions. Designed to be flexible 
+  - Akshay: Another layer that needs to be added that matches output to regulation operational side of things. How do we define what a vendor should do in the contract. 
+    - Jacob: 
+      - Mapping to have a regulations specified in the API and whatever operational things there are? 
+      - Produce a spreadsheet that has left side with space id zones of CDS curbs API, 2nd column has IPS meter ID. (or whatever system it is) Spreadsheet shows mapping. Putting it into.  Show that the ID’s are long lived. You need the ID to hook other data to it. 
+  - Matt Davis (Populus): Maybe a future version of CDS will have an equivalent of MDS policy for storing that fee information?   
+    - MS: rates are included within rates section of Curbs API 
+  - MS: You should star the repository that you want to follow to start getting emails when updates happen 
