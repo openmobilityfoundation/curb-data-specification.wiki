@@ -40,9 +40,9 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 
 **Action Items** 
 
-- The working group needs to review the main branches for Curb Zones, Events and Metrics 
+- The working group needs to review the main branches for [Curb Zones](https://github.com/openmobilityfoundation/curb-data-specification/tree/main/curbs), [Events](https://github.com/openmobilityfoundation/curb-data-specification/tree/main/events) and [Metrics](https://github.com/openmobilityfoundation/curb-data-specification/tree/main/metrics)
 - The Metrics endpoint names need review. 
-- Open discussion questions need more feedback 
+- [Open discussion questions](https://github.com/openmobilityfoundation/curb-data-specification/discussions) need more feedback 
 - Pilot projects guide needs to be updated to include a section on how to reference CDS if you want to use it as an agency. Reference policy language guidance document 
 - WGSC schedule base line info session with vendors and consultants (before end of year) 
 - Populus to share library of permits and data sharing agreements and best practices 
