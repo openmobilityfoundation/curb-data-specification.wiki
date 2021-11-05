@@ -46,6 +46,9 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 - Pilot projects guide needs to be updated to include a section on how to reference CDS if you want to use it as an agency. Reference policy language guidance document 
 - WGSC schedule base line info session with vendors and consultants (before end of year) 
 - Populus to share library of permits and data sharing agreements and best practices 
+- Work is no longer happening in the Spec Draft Google Doc. Instead you can use discussions, issues, or pull requests
+  - Consolidated work is happening on the ['feature-release-work-1'](https://github.com/openmobilityfoundation/curb-data-specification/tree/feature-release-work-1) in this [Pull Request](https://github.com/openmobilityfoundation/curb-data-specification/pull/35).
+  - For your own pull request, you can make your own spec suggestions in a PR and point to the 'dev' or 'feature-release-work-1' branch
 
 **CDS Spec Review Discussion**
 
