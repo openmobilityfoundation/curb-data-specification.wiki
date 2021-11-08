@@ -48,7 +48,8 @@ Build tools to help cities better manage and operate their curb space, and suppo
 - [2021-10-19](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2021.10.19-Curb) - **CDS Metrics**
 - [2021-11-02](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2021.11.02-Curb) - **CDS spec tech review**
 - [2021-11-16](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2021.11.16-Curb) - **TBD** 
-- ...
+- [2021-11-30](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2021.11.30-Curb) - **TBD** 
+- [2021-12-14](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2021.12.14-Curb) - **TBD** 
 
 # Meeting Info
 
