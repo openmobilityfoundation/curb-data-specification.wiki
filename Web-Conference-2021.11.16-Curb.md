@@ -16,12 +16,12 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 **Main Topics**
 
 1. Welcome and process (5 min) - Brian Hamlin, SDOT 
-1. TBD (45 min) - TBD
-
+1. City Use Case (10 min) - Prithvi Deore, Southern California Association of Governments (SCAG) 
+1.  CDS Open Questions and "Final" Decisions (45 min) - Michael Schnuerle (OMF)
 ## **Organizers**
 
 - Hosts: Brian Hamlin (SDOT), Michael Schnuerle (OMF)
-- Note Taker: Brian Hamlin (SDOT)
+- Note Taker: Tomas Carranza (LADOT)
 - Facilitator: Michael Schnuerle (OMF)
 - Outreach: Brian Hamlin
 
