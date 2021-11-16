@@ -27,8 +27,8 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 
 ## **Minutes**
 
-- X Attendees 
-- Recording and chat log
+- 34 Attendees 
+- [Recording and chat log](https://us02web.zoom.us/rec/share/4UkR_elLSanoMbdvRQWpWrIOn8zIf0amvFQWWXFzugGM1uONP4LMGXZTBFhtz7Rm.g_xjE2nGTRLZvrmE) - Password `ZLCt8+RA`
 - [Main Presentation Slide Deck](https://docs.google.com/presentation/d/1Kvs4wizFUJAvW6YDkDXwp0exUvz47K4LEn-P-thcMXA/edit?usp=sharing)
 
 ## **Notes**
