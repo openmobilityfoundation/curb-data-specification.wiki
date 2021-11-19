@@ -61,13 +61,13 @@ Michael facilitated a discussion to address the following key open questions rel
 
 **Discussion 1** 
 
-- **Vehicle types** - the Steering Committee recommended moving forward with the vehicle types included in MDS (bikes, cargo bikes, scooters, moped, trucks, vans, freight, etc.). The meeting attendees were asked if anything is missing from this list.  Comments included adding motorcycles.
+- **Vehicle types** - the Steering Committee recommended moving forward with the vehicle types included in MDS (bikes, cargo bikes, scooters, moped, trucks, vans, freight, etc.). The meeting attendees were asked if anything is missing from this list.  Comments included adding motorcycles, agreed this should be added.
 
-- **Activity types** - this expresses the reason for the curb activity by a vehicle, and types include passenger transport, food delivery, parcel delivery, construction, waste management, etc. Recommendations from the attendees included adding activities related to emergency vehicles, special events, utilities, public services, and maintenance of mobility service devices.
+- **Activity types** - this expresses the reason for the curb activity by a vehicle, and types include passenger transport, food delivery, parcel delivery, construction, waste management, etc. Recommendations from the attendees included adding activities related to emergency vehicles, special events, utilities, public services, and maintenance of mobility service devices. We will use the discussion area to determine what to add.
 
 **Discussion 2**
 
-- **Lane types** - this expresses where an activity is happening during curb events. Automotus offered the starting point for lane types and included traffic lane, turn lane, bike lane, bus lane, and unspecified. No specific comments were offered on this item but attendees were encouraged to submit comments and suggestions via Github. 
+- **Lane types** - this expresses where an activity is happening during curb events. Automotus offered the starting point for lane types and included traffic lane, turn lane, bike lane, bus lane, and unspecified. No specific comments were offered on this item but attendees were encouraged to submit comments and suggestions via Github. Discussion online about aligning to WZDx.
  
 **Discussion 3**
 
@@ -77,9 +77,9 @@ Michael facilitated a discussion to address the following key open questions rel
 
 - **Methodology** - Different methods can be used to collect data, including company data feeds, camera, and in-ground and above-ground sensors. The data collected can include vehicle characteristics, dwell times, curb activity type, & event types.
 
-Developing a methodology to measure occupancy is a challenge. So the Steering Committee is considering a third endpoint or replacement for Activity called Session that is a conceptual level between Activity & Aggregate.  This Session will use Event data to calculate a vehicle's usage of the curb, and would include start and end times of a defined session.  We need to develop this metric methodology to determine occupancy and dwell time at curb places for our Metrics calculations.
+Developing a methodology to measure occupancy is a challenge. So the Steering Committee is considering a third endpoint or replacement for Activity called Session that is a conceptual level between Activity & Aggregate.  This Session will use Event data to calculate a vehicle's usage of the curb, and would include start and end times (and thus duration) of a defined session.  We need to develop this metric methodology to determine occupancy and dwell time at curb places for our Metrics calculations.
  
-Jacob Malleau suggested taking events and breaking them down into 2 sessions - they can be linked by their common ID. Events would come in through CDS as a start then as an end but without any connection. So it would be great to find a way to connect these events by figuring out from the raw data if this is one connected event.  If the session format does not exist to connect them, then it creates lots of work and calculations on the backend. WGSC will take these comments & discuss
+Jacob Malleau suggested taking events and breaking them down into 2 sessions in Events - they can be linked by a new common ID. Events would come in through CDS as a start then as an end but with a connection to the start via ID. Could add new field called session_id. So it would be great to find a way to connect these events by figuring out from the raw data if this is one connected event.  If the session format does not exist to connect them, then it creates lots of work and calculations on the backend. WGSC will take these comments & discuss.
 
 **Discussion 5**
 
