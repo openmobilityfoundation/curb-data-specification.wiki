@@ -17,7 +17,8 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 
 1. Welcome and process (5 min) - Brian Hamlin, SDOT 
 1. City Use Case (10 min) - Prithvi Deore, Southern California Association of Governments (SCAG) 
-1.  CDS Open Questions and "Final" Decisions (45 min) - Michael Schnuerle (OMF)
+1.  CDS [Open Questions](https://github.com/openmobilityfoundation/curb-data-specification/discussions?discussions_q=label%3A%22feedback+needed%22) and "Final" Decisions (45 min) - Michael Schnuerle (OMF)
+
 ## **Organizers**
 
 - Hosts: Brian Hamlin (SDOT), Michael Schnuerle (OMF)
@@ -35,7 +36,7 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 
 **Action Items** 
 
-- The Working Group should continue to review the [five open discussion items](https://github.com/openmobilityfoundation/curb-data-specification/discussions) on Github and offer comments, recommendations, or preferences.  
+- The Working Group should continue to review the [five help wanted items](https://github.com/openmobilityfoundation/curb-data-specification/discussions?discussions_q=label%3A%22feedback+needed%22) and any [open discussion items](https://github.com/openmobilityfoundation/curb-data-specification/discussions) on Github and offer comments, recommendations, or preferences.  
 
 **Minutes**
 
