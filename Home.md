@@ -71,16 +71,20 @@ Subscribe to the OMF Public Calendar to keep up with the latest meeting invites 
 
 | Name | Organization | Sector | Role | Elected Date |
 |---|---|---|---|---|
-| [Jacob Baskin](https://github.com/jacobbaskin) | Coord | Private | Member | 2020-12-08 |
-| [Tomas Carranza](https://github.com/tomcarr178) | LADOT | _Public_ | Member | 2020-10-28 |
-| Aryan Davani | Automotus | Private | Member | 2020-12-08 |
-| Mariko Davidson | Ford AV | Private | Member | 2020-12-08 |
-| [Danielle Elkins](https://github.com/delkinsmpls) | City of Minneapolis | _Public_ | Member | 2020-10-28 |
-| Daniella Gutlansky | Waymo | Private | Member | 2020-10-28 |
-| [Brian Hamlin](https://github.com/bhamlinSDOT) | Seattle Department of Transportation | _Public_ | **Chair** | 2020-10-28 |
-| [Elias Khoury](https://github.com/alkhoury-elias) | City of San Jose | _Public_ | Member | 2020-10-28 |
-| [Marisa Mangan](https://github.com/marisamangan) | SANDAG | _Public_ | Member | 2020-10-28 |
-| [Kenya Wheeler](https://github.com/kenyaw) | San Francisco MTA | _Public_ | Member | 2020-10-28 |
+| [Tomas Carranza](https://github.com/tomcarr178) | LADOT | _Public_ | Member | 2021-11-18 |
+| Henry Espinosa | Miami Parking Authority | _Public_ | Member | 2021-11-18 |
+| Marcus Flores  | Passport Labs, Inc | Private | Member | 2021-11-18 |
+| John Good | Ford AV | Private | Member | 2021-11-18 |
+| Daniella Gutlansky | Waymo | Private | Member | 2021-11-18 |
+| [Brian Hamlin](https://github.com/bhamlinSDOT) | Seattle Department of Transportation | _Public_ | **Chair** | 2021-11-18 |
+| [Elias Khoury](https://github.com/alkhoury-elias) | City of San Jose | _Public_ | Member | 2021-11-18 |
+| Jacob Larson | City of Omaha, Parking and Mobility | _Public_ | Member | 2021-11-18 |
+| Harris Lummis | Automotus | Private | Member | 2021-11-18 |
+| Eric Mai | Lacuna Technologies | Private | Member | 2021-11-18 |
+| [Marisa Mangan](https://github.com/marisamangan) | SANDAG | _Public_ | Member | 2021-11-18 |
+| Eliot Mueting | Populus | Private | Member | 2021-11-18 |
+| Brynn Shepherd  | Coord | Private | Member | 2021-11-18 |
+| [Kenya Wheeler](https://github.com/kenyaw) | San Francisco MTA | _Public_ | Member | 2021-11-18 |
 
 # Summary
 
