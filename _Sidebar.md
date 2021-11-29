@@ -1,4 +1,4 @@
-* [Wiki Home](https://github.com/openmobilityfoundation/curb-data-specification/wiki)
+* [Curb Wiki Home](https://github.com/openmobilityfoundation/curb-data-specification/wiki)
 * [Curb Data Specification](https://github.com/openmobilityfoundation/curb-data-specification) (CDS)
 * [Scope of Work](https://docs.google.com/document/d/1yY5pRiiei8seVxXOmcYiqCA7wx7DueeatJnjbZoV3hU/) document
 * [Curb mailing list](https://groups.google.com/a/openmobilityfoundation.org/g/wg-curb)
