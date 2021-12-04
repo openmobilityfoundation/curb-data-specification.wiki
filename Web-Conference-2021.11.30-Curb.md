@@ -51,3 +51,18 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 - Akshay Malik (Philly) introduced Philly’s new Smart Loading Zone Pilot project RFP that was just posted.  [https://philawx.phila.gov/econtract/](https://philawx.phila.gov/econtract/)(Opportunity number 21211116142501) The RFP does not specifically include CDS language but their intention is to include CDS requirements once V1 of beta spec is released. 
 
 **CDS Open Discussions** (Michael, OMF)
+Michael facilitated a discussion to address the following key open questions related to the CDS structure: 
+
+**Discussion 1**
+- **User Classes in Curbs** – Expanded the list of possible values about 2 dozen now. List of well know recommended values. Nothing particularly new just expanded upon. 
+  - Heny E (Miami) - Can you publish a policy that is vendor specific? 
+
+MS – Need to make a user class with vendor’s name which is not elegant 
+
+Action Item – Can be a discussion item in GitHub. 
+
+KW – Possibly add user class field 
+**Discussion 2**
+**Discussion 3**
+**Discussion 4**
+**Discussion 5**
