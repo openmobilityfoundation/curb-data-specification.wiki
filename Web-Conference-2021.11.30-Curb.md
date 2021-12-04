@@ -36,8 +36,18 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 
 **Action Items** 
 
-- ... 
+- Should vendor specific names be included in user class or should it be incorporated somewhere else within the spec? 
+- Need more discussion on Curb ID Stability. Use [Eric’s discussion thread.] (https://github.com/openmobilityfoundation/curb-data-specification/discussions/45) 
+- Create a new discussion for adding curb event source data descriptions 
+- Please add any source types to [open discussion topic](https://github.com/openmobilityfoundation/curb-data-specification/discussions/42#discussioncomment-1718010) for this release 
+- Provide feedback on [open discussion](https://github.com/openmobilityfoundation/curb-data-specification/discussions/24) Are Provider ID’s global like MDS, or per city? 
+
 
 **Minutes**
+**Welcome and Overview** (Brian Hamlin, SDOT)
 
-...
+- Brian provided background on the draft work products completed to date by the Curb Working Group, and gave a high-level overview of the proposed CDS structure (curbs API, events API, and Metrics API). The goal of this meeting is to address key open questions related to the specification. 
+- Brian also introduced the new Steering Committee members. He mentioned that the OMF board recently voted to approve the new members and they were approved. The committee now has 7 public and 7 private members. 
+- Akshay Malik (Philly) introduced Philly’s new Smart Loading Zone Pilot project RFP that was just posted.  [https://philawx.phila.gov/econtract/](https://philawx.phila.gov/econtract/)(Opportunity number 21211116142501) The RFP does not specifically include CDS language but their intention is to include CDS requirements once V1 of beta spec is released. 
+
+**CDS Open Discussions** (Michael, OMF)
