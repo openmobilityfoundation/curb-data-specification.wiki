@@ -73,7 +73,7 @@ Subscribe to the OMF Public Calendar to keep up with the latest meeting invites 
 | Name | Organization | Sector | Role | Elected Date |
 |---|---|---|---|---|
 | [Tomas Carranza](https://github.com/tomcarr178) | LADOT | _Public_ | Member | 2021-11-18 |
-| Henry Espinosa | Miami Parking Authority | _Public_ | Member | 2021-11-18 |
+| [Henry Espinosa](https://github.com/henryespinosa) | Miami Parking Authority | _Public_ | Member | 2021-11-18 |
 | Marcus Flores  | Passport Labs, Inc | Private | Member | 2021-11-18 |
 | John Good | Ford AV | Private | Member | 2021-11-18 |
 | Daniella Gutlansky | Waymo | Private | Member | 2021-11-18 |
