@@ -38,9 +38,10 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 
 1. Should vendor specific names be included in user class or should it be incorporated somewhere else within the spec? [See discussion](https://github.com/openmobilityfoundation/curb-data-specification/discussions/48)
 1. Need more discussion on Curb ID Stability. Use [Eric’s discussion thread.](https://github.com/openmobilityfoundation/curb-data-specification/discussions/45) 
-1. Create a new discussion for adding curb event source data descriptions 
+1. [New discussion](https://github.com/openmobilityfoundation/curb-data-specification/discussions/49) for adding curb event source data descriptions 
 1. Please add any source types to [open discussion topic](https://github.com/openmobilityfoundation/curb-data-specification/discussions/42#discussioncomment-1718010) for this release 
-1. Provide feedback on [open discussion](https://github.com/openmobilityfoundation/curb-data-specification/discussions/24) Are Provider ID’s global like MDS, or per city? 
+1. Provide feedback on open discussion [Are Provider ID’s global like MDS, or per city](https://github.com/openmobilityfoundation/curb-data-specification/discussions/24)? 
+1. Review and leave thoughts on [feedback needed](https://github.com/openmobilityfoundation/curb-data-specification/discussions?discussions_q=label%3A%22feedback+needed%22) discussion items!
 
 **Minutes**
 **Welcome and Overview** (Brian Hamlin, SDOT)
