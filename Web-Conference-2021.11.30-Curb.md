@@ -36,7 +36,7 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 
 **Action Items** 
 
-1. Should vendor specific names be included in user class or should it be incorporated somewhere else within the spec? 
+1. Should vendor specific names be included in user class or should it be incorporated somewhere else within the spec? [See discussion](https://github.com/openmobilityfoundation/curb-data-specification/discussions/48)
 1. Need more discussion on Curb ID Stability. Use [Eric’s discussion thread.](https://github.com/openmobilityfoundation/curb-data-specification/discussions/45) 
 1. Create a new discussion for adding curb event source data descriptions 
 1. Please add any source types to [open discussion topic](https://github.com/openmobilityfoundation/curb-data-specification/discussions/42#discussioncomment-1718010) for this release 
