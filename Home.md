@@ -79,7 +79,7 @@ Subscribe to the OMF Public Calendar to keep up with the latest meeting invites 
 | Daniella Gutlansky | Waymo | Private | Member | 2021-11-18 |
 | [Brian Hamlin](https://github.com/bhamlinSDOT) | Seattle Department of Transportation | _Public_ | **Chair** | 2021-11-18 |
 | [Elias Khoury](https://github.com/alkhoury-elias) | City of San Jose | _Public_ | Member | 2021-11-18 |
-| Jacob Larson | City of Omaha, Parking and Mobility | _Public_ | Member | 2021-11-18 |
+| [Jacob Larson](https://github.com/jlarsonOmahaNE) | City of Omaha, Parking and Mobility | _Public_ | Member | 2021-11-18 |
 | Harris Lummis | Automotus | Private | Member | 2021-11-18 |
 | Eric Mai | Lacuna Technologies | Private | Member | 2021-11-18 |
 | [Marisa Mangan](https://github.com/marisamangan) | SANDAG | _Public_ | Member | 2021-11-18 |
