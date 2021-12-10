@@ -81,7 +81,7 @@ Subscribe to the OMF Public Calendar to keep up with the latest meeting invites 
 | [Elias Khoury](https://github.com/alkhoury-elias) | City of San Jose | _Public_ | Member | 2021-11-18 |
 | [Jacob Larson](https://github.com/jlarsonOmahaNE) | City of Omaha, Parking and Mobility | _Public_ | Member | 2021-11-18 |
 | Harris Lummis | Automotus | Private | Member | 2021-11-18 |
-| Eric Mai | Lacuna Technologies | Private | Member | 2021-11-18 |
+| [Eric Mai](https://github.com/BigIdeas) | Lacuna Technologies | Private | Member | 2021-11-18 |
 | [Marisa Mangan](https://github.com/marisamangan) | SANDAG | _Public_ | Member | 2021-11-18 |
 | Eliot Mueting | Populus | Private | Member | 2021-11-18 |
 | Brynn Shepherd  | Coord | Private | Member | 2021-11-18 |
