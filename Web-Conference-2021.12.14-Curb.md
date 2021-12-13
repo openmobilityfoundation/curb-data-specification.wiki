@@ -29,7 +29,7 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 
 - X Attendees 
 - Recording and chat log - Password ``
-- Main Presentation Slide Deck
+- [Main Presentation Slide Deck](https://docs.google.com/presentation/d/1C3U2msh1UQzKkr2jMDjweNpgR7iiDZCqwgOciUfWr7A/edit?usp=sharing)
 
 ## **Notes**
 
