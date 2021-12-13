@@ -16,7 +16,7 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 **Main Topics**
 
 1. Welcome and process (5 min) - Brian Hamlin, SDOT 
-1. CDS [Final Review](https://github.com/openmobilityfoundation/curb-data-specification/discussions?discussions_q=label%3A%22feedback+needed%22) (45 min) - Michael Schnuerle (OMF)
+1. CDS [Final Review](https://github.com/openmobilityfoundation/curb-data-specification/discussions?discussions_q=label%3A%22feedback+needed%22) for v1.0 CDS release (45 min) - Michael Schnuerle (OMF)
 
 ## **Organizers**
 
