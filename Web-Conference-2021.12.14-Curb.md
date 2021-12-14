@@ -16,6 +16,7 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 **Main Topics**
 
 1. Welcome and process (5 min) - Brian Hamlin, SDOT 
+1. CDS Launch Plan (5 min) - Angela Giacchetti, OMF
 1. CDS [Final Review](https://github.com/openmobilityfoundation/curb-data-specification/discussions?discussions_q=label%3A%22feedback+needed%22) for v1.0 CDS release (45 min) - Michael Schnuerle (OMF)
 
 ## **Organizers**
@@ -27,15 +28,17 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 
 ## **Recap**
 
-- X Attendees 
-- Recording and chat log - Password ``
+- 38 Attendees 
+- [Recording and chat log](https://us02web.zoom.us/rec/share/AIEiUny1Vcmp-cqOwQN3ZtJLBvgXXNrtHwJCfpuX11fk7gCqYjkpYG5jpLDKQMOZ.A_kT0UHjhne6cPPo) - Password `?&71S=MY`
 - [Main Presentation Slide Deck](https://docs.google.com/presentation/d/1C3U2msh1UQzKkr2jMDjweNpgR7iiDZCqwgOciUfWr7A/edit?usp=sharing)
 
 ## **Notes**
 
 **Action Items** 
 
-1. 
+1. Use CDS
+1. Write blog posts about CDS
+1. Participate in OMF launch of CDS
 
 **Minutes**
 
