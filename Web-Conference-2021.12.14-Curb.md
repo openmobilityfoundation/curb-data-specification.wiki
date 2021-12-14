@@ -21,7 +21,7 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 ## **Organizers**
 
 - Hosts: Brian Hamlin (SDOT)
-- Note Taker: TBD
+- Note Taker: Elias Khoury, City of San Jose
 - Facilitator: Michael Schnuerle (OMF)
 - Outreach: ...
 
