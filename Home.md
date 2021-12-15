@@ -51,6 +51,8 @@ Build tools to help cities better manage and operate their curb space, and suppo
 - [2021-11-30](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2021.11.30-Curb) - **Open Questions** 
 - [2021-12-01](https://www.eventbrite.com/e/curb-data-specification-info-session-tickets-208805712507) - **Info Session** for Consultants 
 - [2021-12-14](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2021.12.14-Curb) - **CDS v1.0 Review** 
+- 2021-12-28 - Cancelled for Holidays
+- 2022-01-11- TBD
 
 # Meeting Info
 
