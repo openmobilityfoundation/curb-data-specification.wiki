@@ -52,7 +52,7 @@ Build tools to help cities better manage and operate their curb space, and suppo
 - [2021-12-01](https://www.eventbrite.com/e/curb-data-specification-info-session-tickets-208805712507) - **Info Session** for Consultants 
 - [2021-12-14](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2021.12.14-Curb) - **CDS v1.0 Review** 
 - 2021-12-28 - Cancelled for Holidays
-- 2022-01-11- TBD
+- 2022-01-11 - TBD, CDS Launch Resources
 
 # Meeting Info
 
@@ -76,7 +76,7 @@ Subscribe to the OMF Public Calendar to keep up with the latest meeting invites 
 |---|---|---|---|---|
 | [Tomas Carranza](https://github.com/tomcarr178) | LADOT | _Public_ | Member | 2021-11-18 |
 | [Henry Espinosa](https://github.com/henryespinosa) | Miami Parking Authority | _Public_ | Member | 2021-11-18 |
-| Marcus Flores  | Passport Labs, Inc | Private | Member | 2021-11-18 |
+| Marcus Flores | Passport Labs, Inc | Private | Member | 2021-11-18 |
 | John Good | Ford AV | Private | Member | 2021-11-18 |
 | Daniella Gutlansky | Waymo | Private | Member | 2021-11-18 |
 | [Brian Hamlin](https://github.com/bhamlinSDOT) | Seattle Department of Transportation | _Public_ | Member | 2021-11-18 |
@@ -86,7 +86,7 @@ Subscribe to the OMF Public Calendar to keep up with the latest meeting invites 
 | [Eric Mai](https://github.com/BigIdeas) | Lacuna Technologies | Private | Member | 2021-11-18 |
 | [Marisa Mangan](https://github.com/marisamangan) | SANDAG | _Public_ | **Chair** | 2021-11-18 |
 | Eliot Mueting | Populus | Private | Member | 2021-11-18 |
-| Brynn Shepherd  | Coord | Private | Member | 2021-11-18 |
+| Brynn Shepherd | Coord | Private | Member | 2021-11-18 |
 | [Kenya Wheeler](https://github.com/kenyaw) | San Francisco MTA | _Public_ | Member | 2021-11-18 |
 
 # Summary
