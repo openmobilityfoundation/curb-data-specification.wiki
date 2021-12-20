@@ -14,4 +14,3 @@
 
 **1.0.0 Release**
 * [Release 1.0.0 Plan](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Release-1.0.0)
-* [Planning Meetings](https://github.com/openmobilityfoundation/curb-data-specification/wiki/)
