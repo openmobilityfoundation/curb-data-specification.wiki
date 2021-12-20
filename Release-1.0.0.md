@@ -29,34 +29,29 @@ Full details are in the [Working Group Meetings](https://github.com/openmobility
 
 | | Date | Name |
 |---|---|---|
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | Aug   | Official Release Published |
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | Jul / Aug   | Board Review and Approval |
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | Jul / Aug   | Start next release work |
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | Jul   | Technology Council Recommend to Board |
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | Jul   | Technology Council Review |
+| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | Mar  | Start next release work |
+| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | Feb   | Official Release Approved |
+| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | Jan - Feb   | Board Review and Approval |
+| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | Jan   | Technology Council Recommend to Board |
+| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | Jan   | Technology Council Review |
 
 ### Development
 
 | | Date | Name |
 |---|---|---|
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | Jun  | Release Candidate ready |
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | Jun   | RC Finalization |
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | May   | **Checkpoint 4 - Review** - WGSC |
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | May  | Decisions and Consensus |
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | Mar   | **Checkpoint 3 - Consensus** - WGSC |
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | Feb  | **Checkpoint 2 - Midway** - WGSC |
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | Dec - Apr 2021  | Implementation and Coding |
+| ![#yellow](https://placeholder.pics/svg/15x15/c5c555-c5c555/aaaa55/yellow) | Jan 2021  | Release Candidate ready |
+| ![#yellow](https://placeholder.pics/svg/15x15/c5c555-c5c555/aaaa55/yellow) | Dec   | RC Finalization |
+| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | Nov  | Decisions and Consensus |
+| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | Jul - Oct  | Implementation and Coding |
 
 ### Planning
 
 | | Date | Name |
 |---|---|---|
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | Nov      | Feature Proposals |
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | Nov      | **Checkpoint 1 - Plan** - WGSC |
-| ![#yellow](https://placeholder.pics/svg/15x15/c5c555-c5c555/aaaa55/yellow) | Oct - Nov    | Set Goals |
-| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | 2021-11-04 | [MDS 1.2.0 Released](https://github.com/openmobilityfoundation/governance/wiki/Release-1.2.0) |
-| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | 2021-10-28     | [Release start](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2021.10.28-(MDS-Working-Group)) |
-| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | October 2021 | Release preparation |
+| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | May - Jun      | Feature Proposals |
+| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | Nov - Apr 2021    | Set Goals |
+| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | 2020-11-18     | [Release start](https://github.com/openmobilityfoundation/curb-data-specification/wiki#discovery-phase-meetings) |
+| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | October 2020 | Release preparation |
 
 _Status Key:_ 
 
