@@ -87,10 +87,10 @@ Per the scope for the first release of CDS, it is designed to stand alone and no
 1. Update MDS (next release) - change MDS to match what is needed in CDS. Eg, with policy rate, geographies, etc
 1. Reference MDS (next release) - directly reference parts of MDS. Eg, Policy, Geography, or Jurisdiction APIs
 
-Part of MDS 2.0 will include a re-evaluation of the Policy API, and since it will be a major release, support for CDS needs can be added at that time.
+Part of MDS 2.0 will include a re-evaluation of the Policy API, and since it will be a major release, support for CDS needs can be added at that time. See the [discussion here](https://github.com/openmobilityfoundation/curb-data-specification/discussions/15) and [Issue](https://github.com/openmobilityfoundation/curb-data-specification/issues/17) to track this in detail for the next release.
 
 ### Centimeter Units
-The use of centimeter units allows integer (non-decimal) values for all measurements, clearer conversion from meters or feet, and alignment with MDS design principles to use the smallest reasonable integer units possible for fields (eg, milliseconds, cents, etc). See the [discussion her](https://github.com/openmobilityfoundation/curb-data-specification/discussions/15) and [Issue](https://github.com/openmobilityfoundation/curb-data-specification/issues/17) to track this in detail for the next release.
+The use of centimeter units allows integer (non-decimal) values for all measurements, clearer conversion from meters or feet, and alignment with MDS design principles to use the smallest reasonable integer units possible for fields (eg, milliseconds, cents, etc). 
 
 ### Push vs Pull 
 
