@@ -51,7 +51,7 @@ Full details are in the [Working Group Meetings](https://github.com/openmobility
 | ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | May - Jun      | Feature Proposals |
 | ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | 2021-05-18 | [Implementation Phase start](https://github.com/openmobilityfoundation/curb-data-specification/wiki#meeting-agendas) | 
 | ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | Nov - Apr 2021    | Set Goals |
-| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | 2020-11-18     | [Discover Phase start](https://github.com/openmobilityfoundation/curb-data-specification/wiki#discovery-phase-meetings) |
+| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | 2020-11-18     | [Discovery Phase start](https://github.com/openmobilityfoundation/curb-data-specification/wiki#discovery-phase-meetings) |
 | ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | October 2020 | Release preparation |
 
 _Status Key:_ 
