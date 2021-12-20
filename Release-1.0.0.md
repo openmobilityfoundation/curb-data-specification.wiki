@@ -17,7 +17,7 @@ The 1.0.0 major release may include the following features.
 
 Initial Version of CDS
 
-- 
+- CDS helps cities manage and companies use dynamic curb zones that optimize loading activities of people and goods, and measure the impact of these programs.
 
 ## Meetings
 
