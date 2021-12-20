@@ -33,6 +33,12 @@ Build tools to help cities better manage and operate their curb space, and suppo
    - Dec 2021 - CDS version 1.0 released
    - Jan - Jun 2022 - Work on next release and feedback on 1.0 and pilot projects
 
+# CDS Releases
+
+The OMF and community contributors regularly update CDS with new features and additions.  Releases are tracked here on the CDS Releases page and more information can be found here:
+
+- [Github Releases page](https://github.com/openmobilityfoundation/curb-data-specification/releases) - The list of approved and published CDS releases can be viewed on this official Github page.
+
 # Meeting Agendas
 
 - [2021-05-18](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2021.05.18-Curb) - **Introduction to Curb Data Specification** - History, Scope of Work, Timeline, Getting Involved
