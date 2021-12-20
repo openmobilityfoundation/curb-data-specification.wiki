@@ -2,7 +2,7 @@ As the [Curb Working Group](https://github.com/openmobilityfoundation/curb-data-
 
 This is a point-in-time document to explain some of the key decision points and why they were made.
 
-Many decisions have been made by bringing up to our public Working Group, and then discussing and tracking in detail in the official [Discussions area](https://github.com/openmobilityfoundation/curb-data-specification/discussions).  Please review these discussions for even more decisions than what are documented here.
+**Many decisions have been made by bringing up to our public Working Group, and then discussing and tracking in detail in the official [Discussions area](https://github.com/openmobilityfoundation/curb-data-specification/discussions).  Please review these discussions for even more decisions than what are documented here.**
 
 ### Table of Contents
 
