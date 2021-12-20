@@ -19,6 +19,7 @@ Build tools to help cities better manage and operate their curb space, and suppo
 - [Architectural Decisions](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Curb-Architectural-Decisions)
 - [Curbs Use Cases](https://github.com/openmobilityfoundation/curb-data-specification/wiki/CDS-Curbs-Use-Cases)
 - [Pilot Project Guide](https://docs.google.com/document/d/1Mb1wpy4AFJ1MLvDpSIJsii4_1j2JC16NxNUVPI5BMNM/edit?usp=sharing)
+- [Release 1.0.0](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Release-1.0.0)
 
 # Timeline
 
