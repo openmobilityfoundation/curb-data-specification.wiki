@@ -14,7 +14,7 @@ The most recently approved and recommended OMF release.
 
 ### `rc-1.0.0` 
 
-* [Release Notes](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/1.0.0) 
+* [Release Notes](https://github.com/openmobilityfoundation/curb-data-specification/releases/tag/1.0.0) 
 * [Github Issues and Pull Requests](https://github.com/openmobilityfoundation/curb-data-specification/milestone/1)
 * [Release Plan](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Release-1.0.0)
 
