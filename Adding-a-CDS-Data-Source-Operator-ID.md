@@ -1,10 +1,10 @@
-# How Do I Get a CDS Provider ID?
+# How Do I Get a CDS Data Source Operator ID?
 
-CDS uses Provider IDs to designate specific providers in a unique, consistent, and comprehensive way across curb areas and nearby jurisdictions.
+CDS uses Data Source Operator IDs to designate specific operators of data sources in a unique, consistent, and comprehensive way across curb areas and nearby jurisdictions. These IDs are used to identify companies operating and sending data through data sources like fleet vehicles, sensors, etc.
 
 A city or agency may request an ID for policy, management, or operational purposes. Work with them to determine if an existing ID applies to you, or if multiple IDs are needed for different departments or operational units within your company.
 
-If you are a new mobility service provider and need a CDS ID you must add a unique `provider_id` to our [providers.csv](https://github.com/openmobilityfoundation/curb-data-specification/blob/dev/providers.csv) file. 
+If you are a new data source operator and need a CDS ID you must add a unique `data_source_operator_id` to our [data_source_operators.csv](https://github.com/openmobilityfoundation/curb-data-specification/blob/main/data_source_operators.csv) file. 
 
 You can do this by opening a [Pull Request](#pull-request) or an [Issue](#issue) here on GitHub.
 
@@ -12,7 +12,7 @@ You can do this by opening a [Pull Request](#pull-request) or an [Issue](#issue)
 
 If you are comfortable with GitHub, you can [create a pull request](https://github.com/openmobilityfoundation/curb-data-specification/pulls) to add a new row of information needed for your company, in CSV format:
 
-`provider_name,provider_id,url`
+`data_source_operator_name,data_source_operator_id,url`
 
 **Example**:
 
@@ -20,9 +20,9 @@ If you are comfortable with GitHub, you can [create a pull request](https://gith
 
 **Fields:**
 
-- `provider_name` - Short name of your company with proper capitalization. You may need one ID for your company, and one for each operational division or brand within the same company.
+- `data_source_operator_name` - Short name of your company with proper capitalization. You may need one ID for your company, and one for each operational division or brand within the same company.
 
-- `provider_id` - A random [UUID](https://en.wikipedia.org/wiki/Universally_unique_identifier#Version_4_(random)) version 4. There are lots of ways to generate a unique UUID, like using [this website](https://www.uuidgenerator.net/version4).
+- `data_source_operator_id` - A random [UUID](https://en.wikipedia.org/wiki/Universally_unique_identifier#Version_4_(random)) version 4. There are lots of ways to generate a unique UUID, like using [this website](https://www.uuidgenerator.net/version4).
 
 - `url` - URL to the home page or division of your company.
 
@@ -43,7 +43,7 @@ It may take a few days for us to create a branch and setup a pull request. If yo
 
 ## Using Your ID
 
-You can start start referring to and using your ID as soon as it's live in the `dev` branch. In the next CDS release, the OMF will push it to the `main` (default) branch as well.
+You can start start referring to and using your ID as soon as it's live in the `dev` branch. In the next CDS release, the OMF will push it to the `main` (approved) branch as well.
 
 # Help
 
