@@ -29,7 +29,7 @@ The most recently approved and recommended OMF release.
 
 | | Version | Type | Released   | Status             |
 |-|---------|------|------------|--------------------|
-| . | **1.0.0**  | **Major**   | [TBD](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/1.0.0) | In Review           |
+| . | **1.0.0**  | **Major**   | [TBD](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/1.0.0) Jan 2022 | In Review           |
 
 _Key:_ 
 
