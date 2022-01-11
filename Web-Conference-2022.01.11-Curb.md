@@ -117,6 +117,6 @@ _CDS Launch Overview (Angela Giacchetti)_
     3. Revisions and approval by technology council (senior technologists; both public and private but skewing toward private sector).
     4. Revisions and approval by board of directors (senior officials from transportation agencies).
   * So there may be some additional documentation and minor revisions from that process but we're excited to get early feedback.
-  * [Blog post about this process](https://www.openmobilityfoundation.org/what-it-means-to-co-create-how-mds-is-developed-as-an-open-standard/)
+  * We also have a [blog post about this process](https://www.openmobilityfoundation.org/what-it-means-to-co-create-how-mds-is-developed-as-an-open-standard/).
   * The steering committee will vote next week. The week after we'll provide more public information.
   * This is all just the beginning, we'll deliver more webinars, documentation, and resources. Let us know if anything is lacking; we're looking to learn at this early stage!
