@@ -52,7 +52,7 @@ _CDS Connections to MDS (Michael Schnuerle)_
   * They're both consumed by cities.
   * Generally, the same private companies interact with both MDS and CDS.
   * Generally, the same cities contribute to both specs through the OMF.
-  * They're both consistent with the OMF's architectural landscape document .
+  * They're both consistent with the OMF's architectural landscape document.
   * They're both subject to the same OMF governance process.
 * CDS connections to MDS
   * There are no direct connections (no shared specs or objects, no linking of IDs, etc.). This was by design as we didn't want CDS to be limited by MDS in any way.
@@ -93,20 +93,20 @@ _Outstanding CDS Discussion Topics (Michael Schnuerle)_
   * Zane Clark: Is there a default sort order? Are most recent events returned first?
     * Michael Schnuerle: It's probably most recent to least recent. We should check how it's defined in MDS and make sure it's clear in CDS.
   * The metrics example is CSV instead of JSON. This format should be easily importable into data visualization software like tableau. Any questions?
-  * Events example: What are your use cases for various event properties (e.g., vehicle_license_plate)?
+  * Events example: What are your use cases for various event properties (e.g., license plate)?
     * Brian Hamlin: We need license plate for manual compliance efforts and ALPRs.
-    * Eliot Meeting: Vehicle IDs are essential for payments and enforcement so we know which vehicles can use the space.
+    * Eliot Mueting: Vehicle IDs are essential for payments and enforcement so we know which vehicles can use the space.
     * Marisa Mangan: Permit ID could be helpful if license plates don't exist (e.g., San Diego pedicabs, a potentially growing vehicle type)
     * Kenya Wheeler: +1 to Marisa's point about Permit ID
     * Michael Schnuerle: We need to document use cases around some of these fields to justify their inclusion in the spec. Leave comments in the Zoom chat or in Github.
 
 _CDS Launch Overview (Angela Giacchetti)_
   * This will be an overview of the release process. We'll deep dive on it in the next meeting.
-  * What is a launch?
+  * What is a launch? We need to define some terms.
   * Next week we'll launch the release candidate.
   * The release candidate is a version of the spec that has been approved by the steering committee. It's ready for implementation but hasn't completely made it through the full process. It's like announcing your candidacy for office but not having been voted in yet.
   * We're excited about the release candidate because people can begin implementing it. We want people to start playing with it.
-  * There may be changes or clarifications in the approval process along the way but they should be minor for now.
+  * There may be changes or clarifications from the approval process along the way but they should be minor for now.
   * This is the first version of the spec! We will learn and grow from here, and we want to learn from people's feedback from starting to use it. 
   * The release candidate will be ready on January 25th.
   * For a release candidate to become an official release, there is a formal process with feedback from people across the public and private sectors.
