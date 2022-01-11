@@ -94,7 +94,6 @@ Subscribe to the OMF Public Calendar to keep up with the latest meeting invites 
 | [Eric Mai](https://github.com/BigIdeas) | Lacuna Technologies | Private | Member | 2021-11-18 |
 | [Marisa Mangan](https://github.com/marisamangan) | SANDAG | _Public_ | **Chair** | 2021-11-18 |
 | Eliot Mueting | Populus | Private | Member | 2021-11-18 |
-| [Brynn Shepherd](https://github.com/brynn) | Coord | Private | Member | 2021-11-18 |
 | [Kenya Wheeler](https://github.com/kenyaw) | San Francisco MTA | _Public_ | Member | 2021-11-18 |
 
 # Summary
