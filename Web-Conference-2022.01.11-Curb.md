@@ -98,7 +98,7 @@ _Outstanding CDS Discussion Topics (Michael Schnuerle)_
   * Zane Clark: Is there a default sort order? Are most recent events returned first?
     * Michael Schnuerle: It's probably most recent to least recent. We should check how it's defined in MDS and make sure it's clear in CDS.
   * The metrics example is CSV instead of JSON. This format should be easily importable into data visualization software like tableau. Any questions?
-  * Events example: What are your use cases for various event properties (e.g., license plate)?
+  * Events example: What are your use cases for the [unique vehicle identifiers in event properties](https://github.com/openmobilityfoundation/curb-data-specification/tree/feature-release-work-1/events#curb-event) (e.g., `vehicle_license_plate`)?
     * Brian Hamlin: We need license plate for manual compliance efforts and ALPRs.
     * Eliot Mueting: Vehicle IDs are essential for payments and enforcement so we know which vehicles can use the space.
     * Marisa Mangan: Permit ID could be helpful if license plates don't exist (e.g., San Diego pedicabs, a potentially growing vehicle type)
