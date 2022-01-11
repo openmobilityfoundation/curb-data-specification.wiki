@@ -35,8 +35,13 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 
 **Action Items** 
 
-1. Michael Schnuerle: Open a discussion for how to implement pagination given that zones and policies are separate objects returned in the same API response.
-2. Michael Schnuerle: Specify the order that events should be returned from the GET events endpoint (e.g., reverse chronological?)
+1. Insert session_id as optional field and post for comment
+  - Clarify what a session is in CDS, and that it's not the same as a payment session. Duration, not payment.
+1. Open a discussion for how to implement pagination given that zones and policies are separate objects returned in the same /curbs/zone API response.
+1. Specify the order that events should be returned from the GET events endpoint (e.g., reverse chronological?). Refer to MDS.
+1. Gather use cases for unique vehicle identifiers
+1. Feedback on event_expected_duration field before adding.
+1. Add more examples based on use cases
 
 **Minutes**
 
