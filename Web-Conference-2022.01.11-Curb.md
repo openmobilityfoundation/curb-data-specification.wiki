@@ -112,9 +112,9 @@ _CDS Launch Overview (Angela Giacchetti)_
   * For a release candidate to become an official release, there is a formal process with feedback from people across the public and private sectors.
   * Our open source process ensures that we release specifications that have been stress tested. There's a lot of buy in by the time it becomes official.
   * The process:
-    1. Approval by working group steering committee
-    2. Review by privacy committee and strategy committee
-    3. Revisions and approval by technology council (senior technologists; both public and private but skewing toward private sector)
+    1. Approval by working group steering committee.
+    2. Review by privacy committee and strategy committee.
+    3. Revisions and approval by technology council (senior technologists; both public and private but skewing toward private sector).
     4. Revisions and approval by board of directors (senior officials from transportation agencies).
   * So there may be some additional documentation and minor revisions from that process but we're excited to get early feedback.
   * [Blog post about this process](https://www.openmobilityfoundation.org/what-it-means-to-co-create-how-mds-is-developed-as-an-open-standard/)
