@@ -23,7 +23,7 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 - Hosts: Jacob Larson, City of Omaha 
 - Note Taker: Eric Mai, Lacuna
 - Facilitator: Michael Schnuerle (OMF)
-- Outreach: ...
+- Outreach: N/A
 
 ## **Recap**
 
@@ -37,10 +37,12 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 
 1. Insert session_id as optional field and post for comment
    - Clarify what a session is in CDS, and that it's not the same as a payment session. Duration, not payment.
+   - Completed. See [this comment](https://github.com/openmobilityfoundation/curb-data-specification/discussions/27#discussioncomment-1963705)
 1. Open a discussion for how to implement pagination given that zones and policies are separate objects returned in the same /curbs/zone API response.
 1. Specify the order that events should be returned from the GET events endpoint (e.g., reverse chronological?). Refer to MDS.
 1. Gather use cases for unique vehicle identifiers
 1. Feedback on event_expected_duration field before adding.
+   - Awaiting WG feedback before adding. May wait until later
 1. Add more examples based on use cases
 
 **Minutes**
