@@ -41,6 +41,7 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 1. Open a discussion for how to implement pagination given that zones and policies are separate objects returned in the same /curbs/zone API response.
    - Created [here for discussion #62](https://github.com/openmobilityfoundation/curb-data-specification/discussions/62)
 1. Specify the order that events should be returned from the GET events endpoint (e.g., reverse chronological?). Refer to MDS.
+   - Added an [Event Times](https://github.com/openmobilityfoundation/curb-data-specification/blob/feature-release-work-1/general-information.md#event-times) section and linked to it from Events. Pulled mostly from MDS.
 1. Gather use cases for unique vehicle identifiers
 1. Feedback on event_expected_duration field before adding.
    - Awaiting WG feedback before adding. May wait until later
