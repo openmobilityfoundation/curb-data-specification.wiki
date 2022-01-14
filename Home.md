@@ -31,8 +31,9 @@ Build tools to help cities better manage and operate their curb space, and suppo
       - End of August for Events spec
       - End of Sept for Metrics spec
    - Oct and Nov 2021 - Release finalization
-   - Dec 2021 - CDS version 1.0 released
-   - Jan - Jun 2022 - Work on next release and feedback on 1.0 and pilot projects
+   - Dec 2021 - CDS work finished
+   - Jan 2021 - CDS version 1.0 release candidate
+   - Feb - Jun 2022 - Work on next release and feedback on 1.0 and pilot projects
 
 # CDS Releases
 
