@@ -1,1 +1,1 @@
-![CDS logo](https://i.imgur.com/pvZZQF4.png)
+![CDS logo](https://i.imgur.com/iGPCZyQ.png)
