@@ -29,18 +29,18 @@ Full details are in the [Working Group Meetings](https://github.com/openmobility
 
 | | Date | Name |
 |---|---|---|
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | Mar  | Start next release work |
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | Feb   | Official Release Approved |
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | Jan - Feb   | Board Review and Approval |
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | Jan   | Technology Council Recommend to Board |
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | Jan   | Technology Council Review |
+| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | Apr  | Start next release work |
+| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | Mar   | Official Release Approved |
+| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | Feb   | Board Review and Approval |
+| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | Feb   | Technology Council Recommend to Board |
+| ![#yellow](https://placeholder.pics/svg/15x15/c5c555-c5c555/aaaa55/yellow) | Jan-Feb   | Technology Council Review |
 
 ### Development
 
 | | Date | Name |
 |---|---|---|
-| ![#yellow](https://placeholder.pics/svg/15x15/c5c555-c5c555/aaaa55/yellow) | Jan 2021  | Release Candidate ready |
-| ![#yellow](https://placeholder.pics/svg/15x15/c5c555-c5c555/aaaa55/yellow) | Dec   | RC Finalization |
+| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | 2021-01-25  | [Release Candidate](https://github.com/openmobilityfoundation/curb-data-specification/releases) ready |
+| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | Dec   | RC Finalization |
 | ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | Nov  | Decisions and Consensus |
 | ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | Jul - Oct  | Implementation and Coding |
 
