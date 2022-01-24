@@ -42,7 +42,8 @@ Build tools to help cities better manage and operate their curb space, and suppo
 
 The OMF and community contributors regularly update CDS with new features and additions.  Releases are tracked here on the CDS Releases page and more information can be found here:
 
-- [Github CDS Releases page](https://github.com/openmobilityfoundation/curb-data-specification/releases) - The list of approved and published CDS releases can be viewed on this official Github page.
+- [CDS Releases List](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Releases) - Current, past, and future release plans
+- [Github Official CDS Releases](https://github.com/openmobilityfoundation/curb-data-specification/releases) - The list of approved and published CDS releases can be viewed on this official Github page.
 
 # Meeting Agendas
 
