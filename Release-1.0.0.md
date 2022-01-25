@@ -1,7 +1,7 @@
 # 1.0.0 Release Plan
 
 - [Release Notes](https://github.com/openmobilityfoundation/curb-data-specification/releases/tag/1.0.0-rc)
-- [Release Candidate PR](https://github.com/openmobilityfoundation/curb-data-specification/pull/71)
+- [Release Candidate PR](https://github.com/openmobilityfoundation/curb-data-specification/pull/71) - 2022-01-25
 - 1.0.0 Milestone: [Issues and Pull Requests](https://github.com/openmobilityfoundation/curb-data-specification/milestone/1)
 - [Working Group Meetings](https://github.com/openmobilityfoundation/curb-data-specification/wiki#meeting-agendas)
 
