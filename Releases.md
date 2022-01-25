@@ -6,13 +6,13 @@ The OMF and community contributors regularly update CDS with new features and ad
 
 - [Release Guidelines page](https://github.com/openmobilityfoundation/governance/blob/main/technical/ReleaseGuidelines.md) - Information on how releases are crafted.
 
-- [Working Group Meetings](https://github.com/openmobilityfoundation/curb-data-specification/wiki) - Community meetings and work on releases.
+- [Working Group Meetings](https://github.com/openmobilityfoundation/curb-data-specification/wiki#meeting-agendas) - Community meetings and work on releases.
 
 ## Current Release
 
 The most recently approved and recommended OMF release.
 
-### `rc-1.0.0` 
+### `1.0.0-rc` 
 
 * [Release Notes](https://github.com/openmobilityfoundation/curb-data-specification/releases/tag/1.0.0) 
 * [Github Issues and Pull Requests](https://github.com/openmobilityfoundation/curb-data-specification/milestone/1)
