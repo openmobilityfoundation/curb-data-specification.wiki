@@ -5,8 +5,8 @@
 - [Scope of Work](https://docs.google.com/document/d/1yY5pRiiei8seVxXOmcYiqCA7wx7DueeatJnjbZoV3hU/) document
 - [Full Working Group Charter](https://github.com/openmobilityfoundation/governance/blob/main/documents/OMF-Working-Group-Charter-Curb-Management.pdf) ([PDF](https://github.com/openmobilityfoundation/governance/raw/main/documents/OMF-Working-Group-Charter-Curb-Management.pdf))
 - OMF Member Slack: #wg-curb
-- OMF Blog [Work Announcement](https://www.openmobilityfoundation.org/announcing-the-open-mobility-foundations-curb-management-working-group/) and [Public WG Launch](https://www.openmobilityfoundation.org/open-mobility-foundation-curb-management-working-group-implementation/)
-- OMF Blog [Release Candidate Announcement](https://www.openmobilityfoundation.org/learn/) and [About CDS Page](https://www.openmobilityfoundation.org/about-cds/)
+- OMF Blog [Work Start Announcement](https://www.openmobilityfoundation.org/announcing-the-open-mobility-foundations-curb-management-working-group/) and [Public WG Launch](https://www.openmobilityfoundation.org/open-mobility-foundation-curb-management-working-group-implementation/)
+- OMF Blog [Release Candidate Announcement](https://www.openmobilityfoundation.org/announcing-curb-data-specification-version-1-0/) and [About CDS Page](https://www.openmobilityfoundation.org/about-cds/)
 - Meeting Dates and Notes - [see below](https://github.com/openmobilityfoundation/curb-data-specification/wiki#meeting-agendas)
 
 # Goal
@@ -15,7 +15,7 @@ Build tools to help cities better manage and operate their curb space, and suppo
 
 # Work Products
 
-- [Spec draft on GitHub](https://github.com/openmobilityfoundation/curb-data-specification/tree/dev)
+- [Spec on GitHub](https://github.com/openmobilityfoundation/curb-data-specification/)
 - [About CDS](https://www.openmobilityfoundation.org/about-cds/) web page
 - [Working Draft](https://docs.google.com/document/d/1UgD2fHtVyIMwNG-qXJRv-gcY7nCdYxokbMsLTs32Em4/edit?ts=60d207a5#) document (complete)
 - [Architectural Decisions](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Curb-Architectural-Decisions)
