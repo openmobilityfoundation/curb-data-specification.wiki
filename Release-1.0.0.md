@@ -1,9 +1,9 @@
 # 1.0.0 Release Plan
 
-- Release Notes - TBD
-- Release Candidate PR - TBD
+- [Release Notes](https://github.com/openmobilityfoundation/curb-data-specification/releases/tag/1.0.0-rc)
+- [Release Candidate PR](https://github.com/openmobilityfoundation/curb-data-specification/pull/71)
 - 1.0.0 Milestone: [Issues and Pull Requests](https://github.com/openmobilityfoundation/curb-data-specification/milestone/1)
-- [Working Group Meetings](https://github.com/openmobilityfoundation/curb-data-specification/wiki/)
+- [Working Group Meetings](https://github.com/openmobilityfoundation/curb-data-specification/wiki#meeting-agendas)
 
 ## Version
 
@@ -11,7 +11,7 @@ According to our semantic versioning, this is a [major release](https://github.c
 
 ## Features
 
-The 1.0.0 major release may include the following features.
+The 1.0.0 major release will include the following features.
 
 **Version 1** 
 
