@@ -16,12 +16,12 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 **Main Topics**
 
 1. Welcome and process (10 min) - Marisa Mangan, SANDAG
-1. CDS Release Candidate Launch - (45 min) - Michael Schnuerle and Angela Giacchetti (OMF)
+1. CDS Release Candidate Launch - (45 min) - Angela Giacchetti and Michael Schnuerle (OMF)
 
 ## **Organizers**
 
 - Hosts: Marisa Mangan, SANDAG
-- Note Taker: TBD
+- Note Taker: Elias Khoury, San Jose
 - Facilitator: Michael Schnuerle (OMF)
 - Outreach: Angela Giacchetti (OMF)
 
@@ -35,7 +35,9 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 
 **Action Items** 
 
-1. ...
+1. Learn about CDS on [website](https://www.openmobilityfoundation.org/about-cds/) and [GitHub](https://github.com/openmobilityfoundation/curb-data-specification)
+1. [Use CDS](https://github.com/openmobilityfoundation/governance/blob/main/technical/OMF-CDS-Policy-Language-Guidance.md) in your city or company
+1. Provide [feedback](https://github.com/openmobilityfoundation/curb-data-specification/pull/71) on CDS
 
 **Minutes**
 
