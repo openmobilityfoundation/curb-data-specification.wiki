@@ -33,13 +33,13 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 
 ## **Notes**
 
-**Action Items** 
+### **Action Items** 
 
 1. Learn about CDS on [website](https://www.openmobilityfoundation.org/about-cds/) and [GitHub](https://github.com/openmobilityfoundation/curb-data-specification)
 1. [Use CDS](https://github.com/openmobilityfoundation/governance/blob/main/technical/OMF-CDS-Policy-Language-Guidance.md) in your city or company
 1. Provide [feedback](https://github.com/openmobilityfoundation/curb-data-specification/pull/71) on CDS
 
-**Minutes**
+### **Minutes**
 
 Curb Working Group CDS Launch – Candidate Release – 1/25/2022, 9:00 AM PT
 
@@ -63,7 +63,7 @@ Curb Working Group CDS Launch – Candidate Release – 1/25/2022, 9:00 AM PT
 * OMF membership is 40+ public agencies and dozens of private sector organizations
 * OMF chose open source approach
 * Open Workgroup meetings
-* Github open to all
+* GitHub and Working Group meetings open to all
 
 Angela continued: CDS Curb Data Specifications Release Candidate voted on by the WGSC last week and now it will move forward to the formal approval process by OMF.  However, it is available for immediate use.  CDS is trying to resolve the challenge of managing the urban curb space as a scarce resource.  CDS is a digital tool expressing static and dynamic regulations, managing events, and providing a Metrics layer to improve efficiency.
 
@@ -78,10 +78,10 @@ Angela handed the meeting to Michael Schnuerle at 9:17 AM
 
 
 1. Curb API - to digitally publish curb locations and regulations
-2. Events API - to monitor and collect events.  This API is dependent on the cities’ existing infrastructure.  It attempts to standardize data collection and reporting
+2. Events API - to monitor and collect events.  This API is dependent on the cities’ infrastructure and tools.  It attempts to standardize data collection and reporting from multiple sources
 3. Metrics API - to address things like Total Sessions, Turnover, Average Dwell Time, and Occupancy percent
 
-Then Michael introduced a detailed chart showing how all the API’s are connected to each other and stating that these API’s can be selectively used or introduced at different times.  Michael then touched on CDS and Use Cases.  He stressed the fact that CDS is flexible to accommodate multiple needs.
+Then Michael introduced a detailed chart showing how all the API’s are connected to each other and stating that these API’s can be selectively used or introduced at different times.  Michael then touched on CDS and Use Cases.  He stressed the fact that CDS is flexible to accommodate multiple needs to use as much or as little as you need.
 
 Michael then restated that the Release Candidate was approved by WGSC last week but it is ready for immediate use while it goes through OMFs governance process for final approval.  It’s immediate availability for use allows for valuable feedback.  Usually OMF approval process focuses on fine tuning rather than on big changes.  Michael then handed the meeting to Angela.
 
@@ -113,19 +113,19 @@ Angela then opened it up for Q&A
 
 **(Brian Hamlin, Seattle)** shared that they are planning to use CDS for curb inventory and hopefully get the ball rolling on introducing the Events and metrics API.
 
-**(Marisa Mangan, SANDAG)** considering using Curb API at different locations within their jurisdiction.
+**(Marisa Mangan, SANDAG)** considering using Curb API at multiple locations within their jurisdiction.
 
 **(Jacob Larson, Omaha)** considering the use of Curb API’s
 
-**(Regina Clewlow, Populus)** shared how her company is helping the public sector in digitizing the curb
+**(Regina Clewlow, Populus)** shared how her company is helping the public sector in digitizing the curb, plan to use CDS, had a webinar last week about curb and mentioned CDS
 
 **Q (Angela, OMF)** asked Michael to explain to the team the timeline for the official release to be approved
 
-**A (Michael, OMF)** 1 to 2 months
+**A (Michael, OMF)** 1 to 2 months expected
 
 **Q (Angela, OMF)** asked Michael to explain how our development process works.
 
-**A (Michael, OMF)** weekly planning and meetings.  Next month’s focus will be on refining the release using the feedback while it goes through the approval process.  Depending on feedback, it can be decided whether a minor or major release would be needed in 2 months’ time.
+**A (Michael, OMF)** weekly planning and meetings.  Next month’s focus will be on refining the release using the feedback while it goes through the approval process.  Depending on feedback, it can be decided whether a minor or major release would be needed in 2+ months’ time.
 
 **(Angela, OMF)** continue to develop resources.  One resource that is being worked on is a Webinar that can be used to share with colleagues and stakeholders.
 
