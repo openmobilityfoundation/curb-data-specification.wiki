@@ -16,7 +16,7 @@ https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
 **Main Topics**
 
 1. Welcome and process (10 min) - Jacob Larson, City of Omaha
-1. [CDS Release Candidate](](https://www.openmobilityfoundation.org/about-cds/) Launch and Recap - Angela Giacchetti (OMF)
+1. [CDS Release Candidate](https://www.openmobilityfoundation.org/about-cds/) Launch and Recap - Angela Giacchetti (OMF)
 1. CDS Approval Process Status - Michael Schnuerle (OMF)
 1. How to Use GitHub - Michael Schnuerle (OMF)
 1. Your questions, [feedback](https://github.com/openmobilityfoundation/curb-data-specification/pull/71) and asking for help - Michael Schnuerle (OMF)
