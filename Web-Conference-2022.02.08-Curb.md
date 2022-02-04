@@ -5,7 +5,7 @@
 ## Conference Call Info
 
 **Meeting ID:** 898 5980 7668 - Passcode 320307  
-https://us02web.zoom.us/j/89859807668?pwd=ZzJrbEpTNVB4WkNqNiszcmFYVzBwZz09
+https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 
 **One tap mobile:** +13126266799,,89859807668#,,,,*320307# US (New York)
 
