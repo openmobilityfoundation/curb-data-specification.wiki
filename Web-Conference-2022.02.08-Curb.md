@@ -31,9 +31,9 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 
 ## **Recap**
 
-- X Attendees 
-- Recording and chat log - Passcode ``
-- Main Presentation Slide Deck
+- 41 Attendees 
+- [Recording and chat log](https://us02web.zoom.us/rec/share/caUgzmhhEDThi4eYBJdrezCgvGGvGbth7CqBYhuk-NgWgUjCxfWdIuyhpnBWePgQ.F_SGXJtEeCxGj6H5) - Passcode `v%aKC^m9`
+- [Main Presentation Slide Deck](https://docs.google.com/presentation/d/1V9Yi8gRMVFxyhqXbNgouyERiRqeg_V3xJ75srwz1l5A/edit?usp=sharing)
 
 ## **Notes**
 
