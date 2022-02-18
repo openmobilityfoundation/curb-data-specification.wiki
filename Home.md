@@ -68,6 +68,7 @@ The OMF and community contributors regularly update CDS with new features and ad
 - [2022-01-11](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2022.01.11-Curb) - **Major CDS topic recap and discussions**
 - [2022-01-25](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2022.01.25-Curb) - **CDS Version 1.0 RC Launch**
 - [2022-02-08](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2022.02.08-Curb) - **CDS Help and Approval**
+- 2022-02-22
 
 # Meeting Info
 
