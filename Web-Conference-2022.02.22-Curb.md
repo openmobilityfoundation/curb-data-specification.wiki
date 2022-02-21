@@ -18,8 +18,8 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 1. Welcome (2 mins) - Jacob Larson, City of Omaha
 1. Updated on OMF approval process for CDS (2 mins) - Michael Schnuerle (OMF)
 1. CDS Open House (45 mins) - come and ask questions about the spec, implementation, permit language, pilot projects, or anything else
-  - Curb Steering Committee and OMF Staff will be on hand
-  - Like a casual office hours time
+   - Curb Steering Committee and OMF Staff will be on hand
+   - Like a casual office hours time
 
 ## **Organizers**
 
