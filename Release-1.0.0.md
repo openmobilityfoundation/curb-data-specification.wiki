@@ -39,7 +39,7 @@ Full details are in the [Working Group Meetings](https://github.com/openmobility
 
 | | Date | Name |
 |---|---|---|
-| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | 2021-01-25  | [Release Candidate](https://github.com/openmobilityfoundation/curb-data-specification/releases) ready |
+| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | 2021-01-25  | [Release Candidate](https://github.com/openmobilityfoundation/curb-data-specification/releases/tag/1.0.0-rc) ready |
 | ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | Dec   | RC Finalization |
 | ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | Nov  | Decisions and Consensus |
 | ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | Jul - Oct  | Implementation and Coding |
