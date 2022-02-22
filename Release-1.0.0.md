@@ -56,6 +56,6 @@ Full details are in the [Working Group Meetings](https://github.com/openmobility
 
 _Status Key:_ 
 
-- ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) Complete
-- ![#yellow](https://placeholder.pics/svg/15x15/c5c555-c5c555/aaaa55/yellow) In Progress
-- ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) Not Started
+- ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) ✅ Complete
+- ![#yellow](https://placeholder.pics/svg/15x15/c5c555-c5c555/aaaa55/yellow)  🟡  In Progress
+- ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) 🟥 Not Started
