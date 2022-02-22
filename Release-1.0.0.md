@@ -32,8 +32,8 @@ Full details are in the [Working Group Meetings](https://github.com/openmobility
 | ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | Apr  | Start next release work |
 | ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | Mar   | Official Release Approved |
 | ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | Feb   | Board Review and Approval |
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | Feb   | Technology Council Recommend to Board |
-| ![#yellow](https://placeholder.pics/svg/15x15/c5c555-c5c555/aaaa55/yellow) | Jan-Feb   | Technology Council Review |
+| ![#yellow](https://placeholder.pics/svg/15x15/c5c555-c5c555/aaaa55/yellow) | Feb   | Technology Council Recommend to Board |
+| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | 2022-02-18 | Technology Council Review |
 
 ### Development
 
