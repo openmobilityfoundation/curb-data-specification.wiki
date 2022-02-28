@@ -31,14 +31,14 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 
 ## **Recap**
 
-- X Attendees 
+- 27 Attendees 
 
 ## **Notes**
 
 ### **Action Items** 
 
-- ...
+- None
 
 ### **Minutes**
 
-...
+Discussions around CDS, implementation, questions, and what participants would like to see next.
