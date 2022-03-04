@@ -1,0 +1,43 @@
+### Web Conference - Curb Working Group
+ 
+* Every other week Tuesday call at 9am PT / 12pm ET / 6pm CET
+
+## Conference Call Info
+
+**Meeting ID:** 898 5980 7668 - Passcode 320307  
+https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
+
+**One tap mobile:** +13126266799,,89859807668#,,,,*320307# US (New York)
+
+**Dial by phone:** +1 929 436 2866 (US) ([Find your local number](https://zoom.us/u/aeJWJsuC2b))
+
+## **Agenda**
+
+**Main Topics**
+
+1. Welcome (5 mins) - Marisa Mangan, SANDAG
+1. Who is using CDS? (10 mins) - Michael Schnuerle, OMF 
+1. Curb and CDS Presentation (15 mins) - Vianova
+1. Work Zone Data Exchange (WZDx) and curb overlap (20 mins) - USDOT
+1. Q&A (10 mins)
+
+## **Organizers**
+
+- Hosts: Marisa Mangan, SANDAG
+- Note Taker: TBD
+- Facilitator: Michael Schnuerle, OMF
+- Outreach: Jacob Larson, City of Omaha
+
+## **Recap**
+
+- X Attendees 
+
+## **Notes**
+
+### **Action Items** 
+
+- ...
+
+### **Minutes**
+
+...
