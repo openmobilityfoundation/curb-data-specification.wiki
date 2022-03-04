@@ -6,12 +6,12 @@
 - [Full Working Group Charter](https://github.com/openmobilityfoundation/governance/blob/main/documents/OMF-Working-Group-Charter-Curb-Management.pdf) ([PDF](https://github.com/openmobilityfoundation/governance/raw/main/documents/OMF-Working-Group-Charter-Curb-Management.pdf))
 - OMF Member Slack: #wg-curb
 - OMF Blog [Work Start Announcement](https://www.openmobilityfoundation.org/announcing-the-open-mobility-foundations-curb-management-working-group/) and [Public WG Launch](https://www.openmobilityfoundation.org/open-mobility-foundation-curb-management-working-group-implementation/)
-- OMF Blog [Release Candidate Announcement](https://www.openmobilityfoundation.org/announcing-curb-data-specification-version-1-0/) and [About CDS Page](https://www.openmobilityfoundation.org/about-cds/)
+- OMF Blog CDS Version 1.0 [Release Candidate Announcement](https://www.openmobilityfoundation.org/announcing-curb-data-specification-version-1-0/) and [About CDS Webpage](https://www.openmobilityfoundation.org/about-cds/)
 - Meeting Dates and Notes - [see below](https://github.com/openmobilityfoundation/curb-data-specification/wiki#meeting-agendas)
 
 # Goal
 
-Build tools to help cities better manage and operate their curb space, and support curb management policy experimentation, innovation, and scaling.  Read the [About CDS Page](https://www.openmobilityfoundation.org/about-cds/) and the [Scope of Work](https://docs.google.com/document/d/1yY5pRiiei8seVxXOmcYiqCA7wx7DueeatJnjbZoV3hU/) document for full details.
+Build tools to help cities better manage and operate their curb space, and support curb management policy experimentation, innovation, and scaling.  Read the [About CDS Page](https://www.openmobilityfoundation.org/about-cds/) and the [Scope of Work](https://docs.google.com/document/d/1yY5pRiiei8seVxXOmcYiqCA7wx7DueeatJnjbZoV3hU/) for full details.
 
 # Work Products
 
@@ -22,6 +22,7 @@ Build tools to help cities better manage and operate their curb space, and suppo
 - [Use Cases](https://github.com/openmobilityfoundation/curb-data-specification/wiki/CDS-Use-Cases)
 - [Pilot Project Guide](https://docs.google.com/document/d/1Mb1wpy4AFJ1MLvDpSIJsii4_1j2JC16NxNUVPI5BMNM/edit?usp=sharing)
 - [Policy Language Guidance](https://github.com/openmobilityfoundation/governance/blob/main/technical/OMF-CDS-Policy-Language-Guidance.md)
+- [Data Privacy](https://github.com/openmobilityfoundation/curb-data-specification#data-privacy)
 - [Release 1.0.0](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Release-1.0.0)
 
 # Timeline
@@ -35,16 +36,43 @@ Build tools to help cities better manage and operate their curb space, and suppo
    - Oct and Nov 2021 - Release finalization
    - Dec 2021 - CDS work finished
    - Jan 2022 - CDS version 1.0 release candidate
-   - Feb - Mar 2022 - CDS version 1.0 approved
+   - Mar 2022 - CDS version 1.0 approved
    - Apr - Aug 2022 - Work on next release and feedback on 1.0 and pilot projects
+3. **[CDS 1.0 Release Candidate Launch](https://github.com/openmobilityfoundation/curb-data-specification)** - Jan 25 2022
 
 # CDS Releases
 
 The OMF and community contributors regularly update CDS with new features and additions.  Releases are tracked here on the CDS Releases page and more information can be found here:
 
+- [CDS Version 1.0](https://github.com/openmobilityfoundation/curb-data-specification) is available
 - [CDS Releases List](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Releases) - Current, past, and future release plans
 - [Github Official CDS Releases](https://github.com/openmobilityfoundation/curb-data-specification/releases) - The list of approved and published CDS releases can be viewed on this official Github page.
 
+# CDS Users
+
+During the creation of CDS the OMF has had active public participation from 160+ individuals from 70+ public agencies, curb users, and technology companies, many of which are planning to deploy the specification in curb pilots around the globe. Here is a list of organizations we know are using CDS, developing for CDS, or planning to use CDS in the short term:
+
+1. Seattle
+1. Omaha
+1. SFMTA
+1. Philadelphia
+1. SANDAG
+1. San Jose
+1. Minneapolis
+1. Miami Parking Authority
+1. DC
+1. Los Angeles
+1. Populus
+1. Vianova
+1. Lacuna
+1. Automotus
+1. CurbIQ
+1. Vade 
+1. Flowbird Group 
+1. Univrses 
+
+If you'd like to add your name to the list, please [let us know](https://www.openmobilityfoundation.org/get-in-touch/).
+ 
 # Meeting Agendas
 
 - [2021-05-18](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2021.05.18-Curb) - **Introduction to Curb Data Specification** - History, Scope of Work, Timeline, Getting Involved
@@ -69,7 +97,7 @@ The OMF and community contributors regularly update CDS with new features and ad
 - [2022-01-25](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2022.01.25-Curb) - **CDS Version 1.0 RC Launch**
 - [2022-02-08](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2022.02.08-Curb) - **CDS Help and Approval**
 - [2022-02-22](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2022.02.22-Curb) - **Open House**
-- 2022-03-08 - TBD
+- [2022-03-08](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2022.03.08-Curb) - **CDS User Presentations** - w/ Vianova
 - 2022-03-22 - TBD
 - 2022-04-05 - TBD
 - 2022-04-19 - TBD
