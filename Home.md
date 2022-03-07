@@ -50,7 +50,7 @@ The OMF and community contributors regularly update CDS with new features and ad
 
 # CDS Users
 
-During the creation of CDS the OMF has had active public participation from 160+ individuals from 70+ public agencies, curb users, and technology companies, many of which are planning to deploy the specification in curb pilots around the globe. Here is a list of organizations we know are using CDS, developing for CDS, or planning to use CDS in the short term:
+During the creation of CDS the OMF has had active public participation from 160+ individuals from 70+ public agencies, curb users, and technology companies, many of which are planning to deploy the specification in curb pilots around the globe. Here is a list of organizations we know are using CDS, developing for CDS, or planning to use CDS in the near term:
 
 1. Seattle
 1. Omaha
