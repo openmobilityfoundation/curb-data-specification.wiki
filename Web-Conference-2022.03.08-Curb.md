@@ -28,9 +28,9 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 ## **Organizers**
 
 - Hosts: Marisa Mangan, SANDAG
-- Note Taker: TBD
+- Note Taker: Kenya Wheeler, SFMTA
 - Facilitator: Michael Schnuerle, OMF
-- Outreach: Jacob Larson, City of Omaha
+- Outreach: Angela Giacchetti, OMF
 
 ## **Recap**
 
