@@ -17,7 +17,7 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 
 1. Welcome (5 mins) - Marisa Mangan, SANDAG
 1. [Who is using CDS?](https://github.com/openmobilityfoundation/curb-data-specification/wiki#cds-users) and call for more orgs (10 mins) - Michael Schnuerle, OMF 
-1. Curb and CDS Presentation (15 mins) - Vianova
+1. Curb and CDS Presentation (15 mins) - Vianova _(rescheduled for a later date)_
 1. Work Zone Data Exchange ([WZDx](https://github.com/usdot-jpo-ode/wzdx)) and [curb overlap ideas](https://github.com/openmobilityfoundation/curb-data-specification/issues/74) (20 mins) - USDOT
    - Cross reference specs by time/space overlapping feeds and IDs
    - Alignment on lane types
