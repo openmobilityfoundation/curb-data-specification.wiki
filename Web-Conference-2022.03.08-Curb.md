@@ -34,7 +34,7 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 
 ## **Recap**
 
-- 32 Attendees 
+- 40 Attendees 
 - [Meeting Recording](https://us02web.zoom.us/rec/share/lxGqXHmfisiFGZmr0IVFUOgmlj2DT5S1UGG-HirbORo0pJj37XoVUo4ZUrXOWkAE.qYbXSL6hXTdw34B2) - Password `LK9=4Wj5`
 - [Slide Presentation](https://docs.google.com/presentation/d/1Gs9F5iRiGp3OI6u_wcI6PUNsPWW3MzWrk9ZpclYM2qs/edit?usp=sharing)
 
