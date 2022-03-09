@@ -72,6 +72,7 @@ During the creation of CDS the OMF has had active public participation from 160+
 1. Vade 
 1. Flowbird Group 
 1. Univrses 
+1. Cleverciti
 
 If you'd like to add your name to the list, please [let us know](https://www.openmobilityfoundation.org/get-in-touch/).
  
