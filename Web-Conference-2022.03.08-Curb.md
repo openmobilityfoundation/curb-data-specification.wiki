@@ -59,7 +59,7 @@ Who is using CDS:
 
 **Work Zone Data Exchange (WZDx)**
 
-Introduction o* f Nate Deshmukh Towery, Volpe Center. US DOT. Welcome Nate!
+* Introduction of Nate Deshmukh Towery, Volpe Center. US DOT. Welcome Nate!
 * Work Zone Data Exchange – WZDx developed by USDOT as a data standard for work zone construction information.  
 * Goal is to understand and potential to integrate with other roadway data sources and maps
 * Program housed under USDOT ITS-JPO Program office, Murat Omay is the Program Manager
@@ -81,7 +81,7 @@ Introduction o* f Nate Deshmukh Towery, Volpe Center. US DOT. Welcome Nate!
 
 * WZDx – uses linear events to represent work zones; does not current use polygons in spec; 
 * Represents changes to lane use: closures; restrictions (e.g. height, no trucks)
-* WZDXFeed - > Lane object: lane order (numeric starting at 1); type; status; restriction
+* WZDXFeed -> Lane object: lane order (numeric starting at 1); type; status; restriction
 * WZDX: zones have start and end date-time; no schedule
 
 **Action Item:** WZDx team is developing more lane types and is soliciting feedback on lane types.
@@ -93,7 +93,7 @@ Introduction o* f Nate Deshmukh Towery, Volpe Center. US DOT. Welcome Nate!
 
 Potential synergies with CDS
 
-* Designating a lane for multiple uses (e.g. parking lane also used as a bus stop or for loading activites)
+* Designating a lane for multiple uses (e.g. parking lane also used as a bus stop or for loading activities)
 * Referencing events in WZDx from CDS and vice versa
 * Recommending a Unique User ID (UUID) for all road events; could reference a URL for CDS feeds
 
