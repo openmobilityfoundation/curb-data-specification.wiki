@@ -43,7 +43,9 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 
 ### **Action Items** 
 
-- ...
+- Working Group members please continue updating Michael at OMF on current and future plans to use CDS to be [listed here](https://github.com/openmobilityfoundation/curb-data-specification/wiki#cds-users) and in [data source operator list](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Adding-a-CDS-Data-Source-Operator-ID). Goal is to collect CDS API use as well in the future.
+- Provide WZDx team with feedback on lane types and consider participating in the WZDx working group by emailing:  AVDX@dot.gov - info at: [Join WZDWG](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki)
+- Continued reminder to review CDS Github discussions and review resources developed to date: [feedback needed](https://github.com/openmobilityfoundation/curb-data-specification/discussions?discussions_q=label%3A%22feedback+needed%22) and [WZDx alignment](https://github.com/openmobilityfoundation/curb-data-specification/issues/74)
 
 ### **Minutes**
 
@@ -97,11 +99,14 @@ Potential synergies with CDS
 * Referencing events in WZDx from CDS and vice versa
 * Recommending a Unique User ID (UUID) for all road events; could reference a URL for CDS feeds
 
-**Action Item:** open invitation for OMF CD working group to Join WZDWG: email AVDX@dot.gov; join WZDWG GitHub
+**Action Item:** 
+* open invitation for OMF CD working group to Join WZDWG: email AVDX@dot.gov; 
+* [Join WZDWG](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki) on GitHub
 
 **Questions and Answers**
 
-* Michael S: CDS has lane types and more than WZDx. Michael: may want to have CDS reference data from WZDx to capture construction work in adjacent lanes; include a reference URL to WZDx in CDS in case road work impacts curb usage.
+* Michael S: CDS has lane types and more than WZDx. 
+* Michael: may want to have CDS reference data from WZDx to capture construction work in adjacent lanes; include a reference URL to WZDx in CDS in case road work impacts curb usage.
 * Jacob L: more general lane types; work zone would close a curb zone, would like to have this automatically updated in CDS.
 * Brian H: once WZDx and CDS are up; having a script to update both feeds would be seamless.
 * Michael S: Discussion topics here on a proposed technical solution to share data between feeds: https://github.com/openmobilityfoundation/curb-data-specification/issues/74
@@ -110,18 +115,20 @@ Potential synergies with CDS
 * Jacob L: WZDx should be optional for CDS; 
 
 Michael S: Next Steps for CDS –  
-review GitHub conversation; details and other use cases; 
+* review GitHub conversation; 
+* details and other use cases; 
 
-Next CDS release: April or May 2022; link to WZDx could be incorporated
+Next CDS release: April or May 2022; 
+* link to WZDx could be incorporated
 
 Nate:  
-WZDx next update is RC 4.1 including UUID – July/August 2022 release, following is September 
+* WZDx next update is RC 4.1 including UUID – July/August 2022 release, following is September 
 
 **Open Question and Answers about CDS**
 
 * Michael S: Privacy Committee – reviewing OMF CDS privacy guidance
 * Zane: What is the scope and timeline for next version of CDS? 
-* Michael S: up to Working Group to define. Working to be nimbler in defining future releases.
+* Michael S: up to Working Group to define. We are usually nimble in defining future release timelines, as opposed to a set train-like schedule.
 * Jacob M (Curb IQ): As an aside, if anyone is interested in learning about ways to collect curbside data in their city to generate a curbside inventory in CDS format, feel free to sign up for Urban Movement Lab's and CurbIQ's webinar on data collection methods this Thursday.
 * https://lp.curbiq.io/digitizing-the-curb/?ref=curbiq
 
