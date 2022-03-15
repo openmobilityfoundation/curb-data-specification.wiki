@@ -78,27 +78,27 @@ If you'd like to add your name to the list, please [let us know](https://www.ope
  
 # Meeting Agendas
 
-- [2021-05-18](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2021.05.18-Curb) - **Introduction to Curb Data Specification** - History, Scope of Work, Timeline, Getting Involved
-- [2021-06-01](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2021.06.01-Curb) - **Regulations API** in CDS
-- [2021-06-15](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2021.06.15-Curb) - **Events API** in CDS
-- [2021-06-30](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2021.06.30-Curb) - **Metrics API** in CDS
-- [2021-07-13](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2021.07.13-Curb) - **Pilot Project Discussion and Setup** - how to sell, run, fund, approve
-- [2021-07-27](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2021.07.27-Curb) - **CDS Curb API** - Draft review and discussion
-- [2021-08-10](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2021.08.10-Curb) - **Discuss open questions** about CDS Curbs API
+- [2021-05-18](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2021.05.18-Curb) - **Introduction to Curb Data Specification** - History, Scope of Work, Timeline, Getting Involved, Survey
+- [2021-06-01](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2021.06.01-Curb) - **Regulations API** in CDS - w/ Coord
+- [2021-06-15](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2021.06.15-Curb) - **Events API** in CDS - w/ SFMTA and Automotus
+- [2021-06-30](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2021.06.30-Curb) - **Metrics API** in CDS - w/ Seattle DOT 
+- [2021-07-13](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2021.07.13-Curb) - **Pilot Project Discussion and Setup** - how to sell, run, fund, approve w/ San Jose
+- [2021-07-27](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2021.07.27-Curb) - **CDS Curb API** - Draft spec review and discussion
+- [2021-08-10](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2021.08.10-Curb) - **Discuss open questions** about CDS Curbs API w/ LADOT
 - [2021-08-24](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2021.08.24-Curb) - **CDS Events API** - Draft review and discussion
-- [2021-09-07](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2021.09.07-Curb) - **CDS Metrics API**
-- [2021-09-22](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2021.09.22-Curb) - **CDS: Putting It All Together**
-- [2021-10-05](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2021.10.05-Curb) - **CDS Events API** Discuss open questions. ITE presentation.
-- [2021-10-19](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2021.10.19-Curb) - **CDS Metrics**
+- [2021-09-07](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2021.09.07-Curb) - **CDS Metrics API** - w/ Populus
+- [2021-09-22](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2021.09.22-Curb) - **CDS: Putting It All Together** w/ Columbus Ohio
+- [2021-10-05](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2021.10.05-Curb) - **CDS Events API** Discuss open questions w/ ITE presentation
+- [2021-10-19](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2021.10.19-Curb) - **CDS Metrics** w/ Pittsburgh
 - [2021-11-02](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2021.11.02-Curb) - **CDS spec tech review**
-- [2021-11-16](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2021.11.16-Curb) - **CDS Resolve Open Discussions** 
-- [2021-11-30](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2021.11.30-Curb) - **Open Questions** 
-- [2021-12-01](https://www.eventbrite.com/e/curb-data-specification-info-session-tickets-208805712507) - **Info Session** for Consultants 
-- [2021-12-14](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2021.12.14-Curb) - **CDS v1.0 Review** 
+- [2021-11-16](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2021.11.16-Curb) - **CDS Resolve Open Discussions** w/ SCAG
+- [2021-11-30](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2021.11.30-Curb) - **Open Questions** w/ new WGSC members
+- [2021-12-01](https://www.eventbrite.com/e/curb-data-specification-info-session-tickets-208805712507) - **Info Session** for City Consultants and Vendors
+- [2021-12-14](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2021.12.14-Curb) - **CDS v1.0 Review** w/ OMF launch plan
 - 2021-12-28 - Cancelled for Holidays
-- [2022-01-11](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2022.01.11-Curb) - **Major CDS topic recap and discussions**
-- [2022-01-25](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2022.01.25-Curb) - **CDS Version 1.0 RC Launch**
-- [2022-02-08](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2022.02.08-Curb) - **CDS Help and Approval**
+- [2022-01-11](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2022.01.11-Curb) - **Major CDS topic recap and discussions** 
+- [2022-01-25](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2022.01.25-Curb) - **CDS Version 1.0 RC Launch** event
+- [2022-02-08](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2022.02.08-Curb) - **CDS Help and OMF Approval**
 - [2022-02-22](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2022.02.22-Curb) - **Open House**
 - [2022-03-08](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2022.03.08-Curb) - **Who is Using CDS** Part 1 - w/ USDOT WZDx
 - 2022-03-22 - **Who is Using CDS** Part 2 - w/ Vianova and Populus
@@ -182,9 +182,11 @@ _Completed. For OMF member organizations and invited guests to the Curb WG._
 - 2020-11-18 - Curb Kickoff Call
 - 2020-12-02 - SharedStreets: CurbLR deep dive
 - 2020-12-16 - Coord deep dive
-- 2021-01-06 - T4A and three member cities curb projects 
-- 2021-01-20 - APDS and three member cities curb projects 
+- 2021-01-06 - T4A (Beth Osborne) and three member cities (Seattle, DC, Minneapolis) curb projects 
+- 2021-01-20 - APDS (Michael Drow) and three member cities (SANDAG, SFMTA, LADOT) curb projects 
 - 2021-02-03 - Curb ecosystem, Automotus monitoring API
-- 2021-02-17 - Linear referencing deep dive
+- 2021-03-03 - WGSC only - planning
+- 2021-02-17 - Linear referencing deep dive w/ DC (James Graham)
 - 2021-03-17 - Implementation Phase - scope feedback
-- 2021-04-16 - Implementation Phase - final scope review
+- 2021-03-31 - WGSC only - scope and rollout
+- 2021-04-16 - Implementation Phase - final scope review and work rollout
