@@ -109,7 +109,7 @@ If you'd like to add your name to the list, please [let us know](https://www.ope
 
 Meetings available for anyone to attend and participate in. Events are listed on the OMF Public Calendar. If you are on the [Curb mailing list](https://groups.google.com/a/openmobilityfoundation.org/g/wg-curb) you will automatically be added to the Curb events.
 
-- Meetings: Every other Tuesday - 9am Pacific / 12pm Eastern / 6pm CET
+- Meetings: Every other Tuesday - 9am Pacific / 12pm Eastern / 5/6pm CET
 - Zoom Registration Link: 
 https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 
