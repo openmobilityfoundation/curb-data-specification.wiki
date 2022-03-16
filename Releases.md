@@ -29,13 +29,13 @@ The most recently approved and recommended OMF release.
 
 | | Version | Type | Released   | Status             |
 |-|---------|------|------------|--------------------|
-| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | **1.0.0**  | **Major**   | [2022-01-25](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Release-1.0.0) | In Review |
+| ✅ | **1.0.0**  | **Major**   | [2022-01-25](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Release-1.0.0) | RC In Review |
 
 _Key:_ 
 
-- ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) Current Release
-- ![#yellow](https://placeholder.pics/svg/15x15/c5c555-c5c555/aaaa55/yellow) Recommended (less than 2 years old)
-- ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) Deprecated (older than 2 years)
+- ✅ Complete
+- 🟡 In Progress
+- 🟥 Not Started
 
 ## Under development
 
