@@ -25,21 +25,6 @@ Build tools to help cities better manage and operate their curb space, and suppo
 - [Data Privacy](https://github.com/openmobilityfoundation/curb-data-specification#data-privacy)
 - [Release 1.0.0](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Release-1.0.0)
 
-# Timeline
-
-1. **Discovery Phase** (OMF members + invited guests): Explore existing efforts in curb data and management practices (Nov 2020 - Apr 2021)
-2. **Implementation Phase** (public): Start work towards an technical release (May 2021 - Dec 2021)
-   - May to Sep 2021 - Spec work and pilot alignment feedback
-      - End of July for Curb spec, still in flux (alpha, first draft)
-      - End of August for Events spec
-      - End of Sept for Metrics spec
-   - Oct and Nov 2021 - Release finalization
-   - Dec 2021 - CDS work finished
-   - Jan 2022 - CDS version 1.0 release candidate
-   - Mar 2022 - CDS version 1.0 approved
-   - Apr - Aug 2022 - Work on next release and feedback on 1.0 and pilot projects
-3. **[CDS 1.0 Release Candidate Launch](https://github.com/openmobilityfoundation/curb-data-specification)** - Jan 25 2022
-
 # CDS Releases
 
 The OMF and community contributors regularly update CDS with new features and additions.  Releases are tracked here on the CDS Releases page and more information can be found here:
@@ -47,6 +32,23 @@ The OMF and community contributors regularly update CDS with new features and ad
 - [CDS Version 1.0](https://github.com/openmobilityfoundation/curb-data-specification) is available
 - [CDS Releases List](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Releases) - Current, past, and future release plans
 - [Github Official CDS Releases](https://github.com/openmobilityfoundation/curb-data-specification/releases) - The list of approved and published CDS releases can be viewed on this official Github page.
+
+
+# Meeting Info
+
+Meetings available for anyone to attend and participate in. Events are listed on the OMF Public Calendar. If you are on the [Curb mailing list](https://groups.google.com/a/openmobilityfoundation.org/g/wg-curb) you will automatically be added to the Curb events.
+
+- Meetings: Every other Tuesday - 9am Pacific / 12pm Eastern / 5/6pm CET
+- Zoom Registration Link: 
+https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
+
+# OMF Public Calendar
+
+Subscribe to the OMF Public Calendar to keep up with the latest meeting invites and events.
+
+- Add the OMF public calendar to your device: [ICS Calendar link](https://calendar.google.com/calendar/ical/openmobilityfoundation.org_g6gsaccjvijnmlhigfpj01ngp0%40group.calendar.google.com/public/basic.ics), [Google calendar help](https://support.google.com/calendar/answer/37100?hl).
+- [View the OMF public calendar online here](https://calendar.google.com/calendar/u/0/embed?src=openmobilityfoundation.org_g6gsaccjvijnmlhigfpj01ngp0@group.calendar.google.com).
+- If you are on the [Curb mailing list](https://groups.google.com/a/openmobilityfoundation.org/g/wg-curb) you will automatically be added to the Curb events.
 
 # CDS Users
 
@@ -105,22 +107,6 @@ If you'd like to add your name to the list, please [let us know](https://www.ope
 - 2022-04-05 - TBD
 - 2022-04-19 - TBD
 
-# Meeting Info
-
-Meetings available for anyone to attend and participate in. Events are listed on the OMF Public Calendar. If you are on the [Curb mailing list](https://groups.google.com/a/openmobilityfoundation.org/g/wg-curb) you will automatically be added to the Curb events.
-
-- Meetings: Every other Tuesday - 9am Pacific / 12pm Eastern / 5/6pm CET
-- Zoom Registration Link: 
-https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
-
-# OMF Public Calendar
-
-Subscribe to the OMF Public Calendar to keep up with the latest meeting invites and events.
-
-- Add the OMF public calendar to your device: [ICS Calendar link](https://calendar.google.com/calendar/ical/openmobilityfoundation.org_g6gsaccjvijnmlhigfpj01ngp0%40group.calendar.google.com/public/basic.ics), [Google calendar help](https://support.google.com/calendar/answer/37100?hl).
-- [View the OMF public calendar online here](https://calendar.google.com/calendar/u/0/embed?src=openmobilityfoundation.org_g6gsaccjvijnmlhigfpj01ngp0@group.calendar.google.com).
-- If you are on the [Curb mailing list](https://groups.google.com/a/openmobilityfoundation.org/g/wg-curb) you will automatically be added to the Curb events.
-
 # Steering Committee
 
 | Name | Organization | Sector | Role | Elected Date |
@@ -143,12 +129,12 @@ Subscribe to the OMF Public Calendar to keep up with the latest meeting invites 
 
 The Curb Management Working Group (WG) is responsible for delivering data and API
 specifications that facilitate the inventory, exchange, and analysis of information describing
-curb assets and regulations. This may include dynamic information such as
-occupancy/utilization, pricing, or regulations that are set or adjusted through algorithmic or
-other automated means.
+curb assets and regulations. This include dynamic information such as
+occupancy/utilization, pricing, and regulations that are set or adjusted using use cases, policy, and metrics.
 
-The WG is expected to conduct its work in two phases whose timeline will be determined by
-the Working Group Steering Committee (WGSC): a Discovery phase and an Implementation phase.
+The WG conducted its work in two phases whose timeline was determined by
+the Working Group Steering Committee (WGSC): a Discovery phase and an Implementation phase. These phases are now complete as we 
+have started publishing official [CDS Releases](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Releases).
 
 # Purpose
 
@@ -174,6 +160,23 @@ policy approaches such as:
 - Time restricted freight/delivery zoned to increase efficiency of urban logistics
 - Pricing of curb access or parking on a static or demand-responsive basis
 - Dynamic or flexible curb use regulations that respond to changing use patterns
+
+# Timeline
+
+See our [CDS Releases](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Releases) page for release dates.
+
+1. **Discovery Phase** (OMF members + invited guests): Explore existing efforts in curb data and management practices (Nov 2020 - Apr 2021)
+2. **Implementation Phase** (public): Start work towards an technical release (May 2021 - Dec 2021)
+   - May to Sep 2021 - Spec work and pilot alignment feedback
+      - End of July for Curb spec, still in flux (alpha, first draft)
+      - End of August for Events spec
+      - End of Sept for Metrics spec
+   - Oct and Nov 2021 - Release finalization
+   - Dec 2021 - CDS work finished
+   - Jan 2022 - CDS version 1.0 release candidate
+   - Mar 2022 - CDS version 1.0 approved
+   - Apr - Aug 2022 - Work on next release and feedback on 1.0 and pilot projects
+3. **[CDS 1.0 Release Candidate Launch](https://github.com/openmobilityfoundation/curb-data-specification)** - Jan 25 2022
 
 ## Discovery Phase Meetings
 
