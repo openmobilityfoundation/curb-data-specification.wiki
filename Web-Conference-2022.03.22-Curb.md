@@ -38,9 +38,7 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 
 ### **Action Items** 
 
-- Working Group members please continue updating Michael at OMF on current and future plans to use CDS to be [listed here](https://github.com/openmobilityfoundation/curb-data-specification/wiki#cds-users) and in [data source operator list](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Adding-a-CDS-Data-Source-Operator-ID). Goal is to collect CDS API use as well in the future.
-- Provide WZDx team with feedback on lane types and consider participating in the WZDx working group by emailing:  AVDX@dot.gov - info at: [Join WZDWG](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki)
-- Continued reminder to review CDS Github discussions and review resources developed to date: [feedback needed](https://github.com/openmobilityfoundation/curb-data-specification/discussions?discussions_q=label%3A%22feedback+needed%22) and [WZDx alignment](https://github.com/openmobilityfoundation/curb-data-specification/issues/74)
+- ...
 
 ### **Minutes**
 
