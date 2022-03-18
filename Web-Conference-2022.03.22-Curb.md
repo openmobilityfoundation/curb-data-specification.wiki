@@ -17,8 +17,8 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 
 1. Welcome (5 mins) - Jacob Larson, City of Omaha
 1. [Who is using CDS?](https://github.com/openmobilityfoundation/curb-data-specification/wiki#cds-users) and call for more orgs (5 mins) - Michael Schnuerle, OMF 
-1. Curb and CDS Presentation 1 (20 mins) - Populus
-1. Curb and CDS Presentation 2 (20 mins) - TBD
+1. Curb and CDS Presentation 1 (20 mins) - [Populus](https://www.populus.ai/) and Curb Innovation Cohort
+1. Curb and CDS Presentation 2 (20 mins) - [Automotus](https://www.automotus.co/) and [Pittsburgh DOMI](https://pittsburghpa.gov/domi/)
 1. Q&A (10 mins)
 
 ## **Organizers**
