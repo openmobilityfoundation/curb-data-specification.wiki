@@ -30,8 +30,8 @@ Full details are in the [Working Group Meetings](https://github.com/openmobility
 | | Date | Name |
 |---|---|---|
 | 🟥 | Apr  | Start next release work |
-| 🟥 | Mar   | Official Release Approved |
-| 🟡 | Feb   | Board Review and Approval |
+| 🟥 | Apr   | Official Release Approved |
+| 🟡 | Mar   | Board Review and Approval |
 | ✅  | 2022-03-04 | Technology Council Recommend to Board |
 | ✅ | 2022-02-18 | Technology Council Review |
 
