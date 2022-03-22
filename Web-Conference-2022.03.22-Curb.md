@@ -30,9 +30,11 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 
 ## **Recap**
 
-- x Attendees 
-- Meeting Recording
-- Slide Presentation
+- 41 Attendees 
+- [Meeting Recording](TBD) - Password ``
+- [OMF Slide Presentation](https://docs.google.com/presentation/d/1z1CnmYg_XnD_FkgljSEFSgR55ZoqY_oMr4jvTofWThA/edit?usp=sharing)
+   - [Populus Presentation](TBD)
+   - [Automotus/Pittsburgh DOMI Presentation](TBD)
 
 ## **Notes**
 
