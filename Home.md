@@ -23,6 +23,8 @@ Build tools to help cities better manage and operate their curb space, and suppo
 - [Pilot Project Guide](https://docs.google.com/document/d/1Mb1wpy4AFJ1MLvDpSIJsii4_1j2JC16NxNUVPI5BMNM/edit?usp=sharing)
 - [Policy Language Guidance](https://github.com/openmobilityfoundation/governance/blob/main/technical/OMF-CDS-Policy-Language-Guidance.md)
 - [Data Privacy](https://github.com/openmobilityfoundation/curb-data-specification#data-privacy)
+- [Slide Deck](https://docs.google.com/presentation/d/1XF1Z-_1uLHq5WL98kMIfg43xLRxLZ1ZpBkGnZBPV-j0/edit?usp=sharing): OMF & CDS overview in presentation format, with links to key resources
+- [One-Pager](https://docs.google.com/document/d/1XfGKTd1fR9WOXDky1MKjAD3AQT79Sqac2xZGdELPC3w/edit?usp=sharing): OMF & CDS overview, ready to print and share
 - [Release 1.0.0](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Release-1.0.0)
 
 # CDS Releases
@@ -195,3 +197,11 @@ _Completed. For OMF member organizations and invited guests to the Curb WG._
 - 2021-03-17 - Implementation Phase - scope feedback
 - 2021-03-31 - WGSC only - scope and rollout
 - 2021-04-16 - Implementation Phase - final scope review and work rollout
+
+## Media Coverage
+
+Samples of media coverage of CDS
+
+- [Open Mobility Foundation Develops Data Standards for Curbs](https://www.govtech.com/fs/open-mobility-foundation-develops-data-standards-for-curbs) | GovTech
+- [Open Mobility Foundation rolls out data standards for curb space](https://www.smartcitiesdive.com/news/open-mobility-foundation-rolls-out-data-standards-for-curb-space/618064/) | Smart Cities Dive
+- [New data standard aims to simplify kerb management](https://cities-today.com/new-data-standard-aims-to-simplify-kerb-management/) | Cities Today
