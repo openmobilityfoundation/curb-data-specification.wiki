@@ -67,18 +67,19 @@ During the creation of CDS the OMF has had active public participation from 160+
 1. DC
 1. Los Angeles
 1. Pittsburgh
-1. Populus
-1. Vianova
-1. Lacuna
-1. Automotus
-1. CurbIQ
-1. Blue Systems
-1. Ride Report
-1. Vade 
-1. Flowbird Group 
-1. Univrses 
-1. Cleverciti
-1. Urban Radar
+1. [Populus](https://www.populus.ai/)
+1. [Vianova](https://www.vianova.io/)
+1. [Lacuna](https://lacuna.ai/)
+1. [Automotus](https://www.automotus.co/)
+1. [Blue Systems](https://www.bluesystems.ai/)
+1. [Ride Report](https://www.ridereport.com/)
+1. [CurbIQ](https://curbiq.io/)
+1. [Vade](https://www.vade.ai/)
+1. [Flowbird Group](https://www.flowbird.group/)
+1. [Univrses](https://univrses.com/)
+1. [Cleverciti](https://www.cleverciti.com/)
+1. [Urban Radar](https://urbanradar.io/)
+1. [Tranzito](tranzito.org)
 
 If you'd like to add your name to the list, please [let us know](https://www.openmobilityfoundation.org/get-in-touch/), and also if you'd like to have a recognized [Data Source Operator ID](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Adding-a-CDS-Data-Source-Operator-ID) and be [listed here](https://github.com/openmobilityfoundation/curb-data-specification/blob/release-1.0.0/data_source_operators.csv).
  
