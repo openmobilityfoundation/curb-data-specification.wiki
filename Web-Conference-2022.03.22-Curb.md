@@ -34,7 +34,7 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 - [Meeting Recording](https://us02web.zoom.us/rec/share/CzTM2EWXs8D_VNU2i5D78gewlBwfp1d0B5n1X51NJBoGhO5QJ2MEGBYTpRVGZp7c.bc3D3cLKDnHkSCWX ) - Password `Au^uN^.7`
 - [OMF Slide Presentation](https://docs.google.com/presentation/d/1z1CnmYg_XnD_FkgljSEFSgR55ZoqY_oMr4jvTofWThA/edit?usp=sharing)
    - [Populus Presentation](TBD)
-   - [Automotus/Pittsburgh DOMI Presentation](TBD)
+   - [Automotus/Pittsburgh DOMI Presentation](https://www.canva.com/design/DAE7W1KMzdE/uoyKJ17FP9Nssy8QbKUvyA/view?utm_content=DAE7W1KMzdE&utm_campaign=designshare&utm_medium=link&utm_source=viewer)
 
 ## **Notes**
 
