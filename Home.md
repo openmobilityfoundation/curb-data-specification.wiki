@@ -206,3 +206,5 @@ Samples of media coverage of CDS
 - [Open Mobility Foundation Develops Data Standards for Curbs](https://www.govtech.com/fs/open-mobility-foundation-develops-data-standards-for-curbs) | GovTech
 - [Open Mobility Foundation rolls out data standards for curb space](https://www.smartcitiesdive.com/news/open-mobility-foundation-rolls-out-data-standards-for-curb-space/618064/) | Smart Cities Dive
 - [New data standard aims to simplify kerb management](https://cities-today.com/new-data-standard-aims-to-simplify-kerb-management/) | Cities Today
+- [Seattle - Improving Curbside Access](https://sdotblog.seattle.gov/2022/01/25/curb-data-specification-update/)
+- [Ford City Talks and DC - How Cities are Revolutionizing the Curbside](https://podcasts.apple.com/us/podcast/city-talks/id1528049988?i=1000547068086)
