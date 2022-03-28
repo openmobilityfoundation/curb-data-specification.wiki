@@ -54,8 +54,9 @@ Subscribe to the OMF Public Calendar to keep up with the latest meeting invites 
 
 # CDS Users
 
-During the creation of CDS the OMF has had active public participation from 160+ individuals from 70+ public agencies, curb users, and technology companies, many of which are planning to deploy the specification in curb pilots around the globe. Here is a list of organizations we know are using CDS, developing for CDS, or planning to use CDS in the near term:
+During the creation of CDS the OMF has had active public participation from 160+ individuals from 70+ public agencies, curb users, and technology companies, many of which are planning to deploy the specification in curb pilots around the globe. Here is a list of organizations we know using CDS, developing for CDS, or planning to use CDS in the near term:
 
+Public Sector:
 1. Seattle, WA, USA
 1. Omaha, NE, USA
 1. SFMTA, San Francisco, CA, USA
@@ -67,7 +68,10 @@ During the creation of CDS the OMF has had active public participation from 160+
 1. Washington DC, USA
 1. Los Angeles, CA, USA
 1. Pittsburgh, PA, USA
-1. [Populus](https://www.populus.ai/) - San Francisco, CA, USA
+
+Private Sector:
+
+12. [Populus](https://www.populus.ai/) - San Francisco, CA, USA
 1. [Vianova](https://www.vianova.io/) - Paris, France, USA
 1. [Lacuna](https://lacuna.ai/) - Los Angeles, CA, USA
 1. [Automotus](https://www.automotus.co/) - Los Angeles, CA, USA
