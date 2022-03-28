@@ -56,30 +56,30 @@ Subscribe to the OMF Public Calendar to keep up with the latest meeting invites 
 
 During the creation of CDS the OMF has had active public participation from 160+ individuals from 70+ public agencies, curb users, and technology companies, many of which are planning to deploy the specification in curb pilots around the globe. Here is a list of organizations we know are using CDS, developing for CDS, or planning to use CDS in the near term:
 
-1. Seattle
-1. Omaha
-1. SFMTA
-1. Philadelphia
-1. SANDAG
-1. San Jose
-1. Minneapolis
-1. Miami Parking Authority
-1. DC
-1. Los Angeles
-1. Pittsburgh
-1. [Populus](https://www.populus.ai/)
-1. [Vianova](https://www.vianova.io/)
-1. [Lacuna](https://lacuna.ai/)
-1. [Automotus](https://www.automotus.co/)
-1. [Blue Systems](https://www.bluesystems.ai/)
-1. [Ride Report](https://www.ridereport.com/)
-1. [CurbIQ](https://curbiq.io/)
-1. [Vade](https://www.vade.ai/)
-1. [Flowbird Group](https://www.flowbird.group/)
-1. [Univrses](https://univrses.com/)
-1. [Cleverciti](https://www.cleverciti.com/)
-1. [Urban Radar](https://urbanradar.io/)
-1. [Tranzito](https://tranzito.org)
+1. Seattle, WA, USA
+1. Omaha, NE, USA
+1. SFMTA, San Francisco, CA, USA
+1. Philadelphia, PA, USA
+1. SANDAG, San Diego, USA
+1. San Jose, CA, USA
+1. Minneapolis, MN, USA
+1. Miami Parking Authority, Miami, USA
+1. Washington DC, USA
+1. Los Angeles, CA, USA
+1. Pittsburgh, PA, USA
+1. [Populus](https://www.populus.ai/) - San Francisco, CA, USA
+1. [Vianova](https://www.vianova.io/) - Paris, France, USA
+1. [Lacuna](https://lacuna.ai/) - Los Angeles, CA, USA
+1. [Automotus](https://www.automotus.co/) - Los Angeles, CA, USA
+1. [Blue Systems](https://www.bluesystems.ai/) - Paris, France
+1. [Ride Report](https://www.ridereport.com/) - Portland, OR
+1. [CurbIQ](https://curbiq.io/) - Toronto, ON, Canada
+1. [Vade](https://www.vade.ai/) - Raleigh, NC, USA
+1. [Flowbird Group](https://www.flowbird.group/) - Paris, France
+1. [Univrses](https://univrses.com/) - Stockholm, Sweden
+1. [Cleverciti](https://www.cleverciti.com/) - Munich, Germany
+1. [Urban Radar](https://urbanradar.io/)- Reims, France
+1. [Tranzito](https://tranzito.org) - Alameda, CA, USA
 
 If you'd like to add your name to the list, please [let us know](https://www.openmobilityfoundation.org/get-in-touch/), and also if you'd like to have a recognized [Data Source Operator ID](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Adding-a-CDS-Data-Source-Operator-ID) and be [listed here](https://github.com/openmobilityfoundation/curb-data-specification/blob/release-1.0.0/data_source_operators.csv).
  
