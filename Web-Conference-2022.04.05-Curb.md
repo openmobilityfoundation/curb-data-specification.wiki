@@ -17,7 +17,7 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 
 1. Welcome (5 mins) - Jacob Larson, Omaha
 1. Curb and CDS Presentation 1 (20 mins) - Omaha
-1. Curb and CDS Presentation 2 (20 mins) - TBD
+1. Curb and CDS Presentation 2 (20 mins) - LADOT and IBI Group's CurbIQ
 1. Q&A (10 mins)
 
 ## **Organizers**
