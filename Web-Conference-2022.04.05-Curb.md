@@ -109,12 +109,14 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
     problem next.
   - Jacob M.: It's common for us to work with cities that only have snapshots of curb digitization data with no updates
     perform after the snapshot. 
+  - Zane: Should look at adding specific APIs or recipes to CDS for usage of data like in Curb IQ
 - Alex D.: Do you ever update and verify existing information instead of taking a brand-new inventory? 
   - Jacob M.: Sure. We can update and verify or take a new snapshot.
 - Elias K.: Do you use your staff, or CurbIQs staff?
   - Jacob M.: Depends on the situation. We can collect and process, collect, or process
 - Brian H.: Will Omaha continue to use ESRI, or move away? 
   - Jacob L.: Backend uses ESRI. We're likely stuck with it. 
+  - James DC: Approach ESRI for getting them on board collectively
 - Zane C.: Best practices for other cities? 
   - Tom C.: Partnerships were critical
   - Jacob L.: Same here. Also, there's a world beyond digitizing the curb. Lane closures, construction, etc. 
