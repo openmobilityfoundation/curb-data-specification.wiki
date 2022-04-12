@@ -37,7 +37,7 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 
 ### **Action Items** 
 
-- ...
+- None
 
 ### **Minutes**
 
