@@ -31,15 +31,15 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 
 ## **Recap**
 
-- X Attendees 
-- Meeting Recording - Passcode: ``
+- 32 Attendees 
+- [Meeting Recording](https://us02web.zoom.us/rec/share/RxluhFiTcBRCsrsBbTCpz9wJ40R7UjD2qnN0sOzcWizGL9RpuOpLB3g7krM0mM0W.Z9VL3nFXZMQxPzj_) - Passcode: `eq25u15*`
 - [OMF Slide Presentation](https://docs.google.com/presentation/d/1YyAeZP7ULHL0FRz1P-KCnuyphlGqY-HNc5CKMUAE-bc/edit?usp=sharing)
 
 ## **Notes**
 
 ### **Action Items** 
 
-- Leave your comments and new ideas for the next CDS release
+- Leave your comments and new ideas for the next CDS release in [Issues](https://github.com/openmobilityfoundation/curb-data-specification/issues) and [Discussions](https://github.com/openmobilityfoundation/curb-data-specification/discussions?discussions_q=label%3A%22feedback+needed%22)
 - Watch "[What is GitHub?](https://www.youtube.com/watch?v=w3jLJU7DT5E)" video to understand how we work
 
 ### **Minutes**
