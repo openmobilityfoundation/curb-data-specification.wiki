@@ -39,7 +39,8 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 
 ### **Action Items** 
 
-- ...
+- Leave your comments and new ideas for the next CDS release
+- Watch "[What is GitHub?](https://www.youtube.com/watch?v=w3jLJU7DT5E)" video to understand how we work
 
 ### **Minutes**
 
