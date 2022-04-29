@@ -29,10 +29,10 @@ Full details are in the [Working Group Meetings](https://github.com/openmobility
 
 | | Date | Name |
 |---|---|---|
-| 🟥 | Apr  | Start next release work |
-| 🟥 | Apr   | Official Release Approved |
-| 🟡 | Mar   | Board Review and Approval |
-| ✅  | 2022-03-04 | Technology Council Recommend to Board |
+| 🟡 | Apr  | Start next release work |
+| ✅ | 2022-04-29   | Official Release Approved |
+| ✅ | Mar   | Board Review and Approval |
+| ✅ | 2022-03-04 | Technology Council Recommend to Board |
 | ✅ | 2022-02-18 | Technology Council Review |
 
 ### Development
