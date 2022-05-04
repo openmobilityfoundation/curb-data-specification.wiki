@@ -72,7 +72,7 @@ Public Sector:
 Private Sector:
 
 12. [Populus](https://www.populus.ai/) - San Francisco, CA, USA
-1. [Vianova](https://www.vianova.io/) - Paris, France, USA
+1. [Vianova](https://www.vianova.io/) - Paris, France
 1. [Lacuna](https://lacuna.ai/) - Los Angeles, CA, USA
 1. [Automotus](https://www.automotus.co/) - Los Angeles, CA, USA
 1. [Blue Systems](https://www.bluesystems.ai/) - Paris, France
