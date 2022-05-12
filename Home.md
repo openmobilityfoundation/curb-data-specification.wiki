@@ -116,6 +116,7 @@ If you'd like to add your name to the list, please [let us know](https://www.ope
 - [2022-04-05](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2022.04.05-Curb) - **Who is Using CDS** Part 3 - Omaha (w/ Coord, Populus, Automotus, Vade), LADOT (w/ IBI Group's CurbIQ)
 - [2022-04-19](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2022.04.19-Curb) - **Resources, Fleets, Process, Next Release**
 - 2021-05-03 - Cancelled for Planning and OMF Board meeting
+- [2022-05-17](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2022.05.17-Curb) - **OpenAPI and Swagger Definitions**
 
 # Steering Committee
 
