@@ -1,0 +1,46 @@
+### Web Conference - Curb Working Group
+ 
+* Every other week Tuesday call at 9am PT, 12pm ET, 5/6pm CET
+
+## Conference Call Info
+
+**Meeting ID:** 898 5980 7668 - Passcode 320307  
+https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
+
+**One tap mobile:** +13126266799,,89859807668#,,,,*320307# US (New York)
+
+**Dial by phone:** +1 929 436 2866 (US) ([Find your local number](https://zoom.us/u/aeJWJsuC2b))
+
+## **Agenda**
+
+**Main Topics**
+
+1. Welcome (5 mins) - Jacob Larson, Omaha
+1. Resources and Help with CDS Implementation (10 mins) - Jacob Larson, Omaha
+1. Getting Started with Fleet Conversations (10 mins) - Jacob Larson, Omaha
+1. OMF Specification Release Process (10 mins) - Michael Schnuerle, OMF
+1. The Next CDS Release Planning (10 mins) - Michael Schnuerle, OMF
+1. Q&A (10 mins)
+
+## **Organizers**
+
+- Hosts: Jacob Larson, Omaha
+- Note Taker: John Good, Ford AV
+- Facilitator: Michael Schnuerle, OMF
+- Outreach: Angela Giacchetti, OMF
+
+## **Recap**
+
+- X Attendees 
+- Meeting Recording - Passcode: ``
+- [OMF Slide Presentation](https://docs.google.com/presentation/d/1z0rf2bKwrNCfQeQbC5Lt0BELvSVzCftqooIL_tpWxGs/edit?usp=sharing)
+
+## **Notes**
+
+### **Action Items** 
+
+- ...
+
+### **Minutes**
+
+...
