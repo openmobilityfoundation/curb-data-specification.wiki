@@ -17,6 +17,7 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 
 1. Welcome (5 mins) - Jacob Larson, Omaha
 1. Overview of OpenAPI (10 mins) - Michael Schnuerle, OMF
+   - [Issue #87](https://github.com/openmobilityfoundation/curb-data-specification/issues/87) - review and leave your comments
 1. Passport and Developer Tools (15 mins) - Michael Danko, Passport
 1. Lacuna and validating with YAML (15 mins) - Eric Mai, Lacuna
 1. Feedback and Q&A (10 mins) - Michael Schnuerle, OMF
