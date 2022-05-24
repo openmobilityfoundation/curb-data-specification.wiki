@@ -117,6 +117,7 @@ If you'd like to add your name to the list, please [let us know](https://www.ope
 - [2022-04-19](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2022.04.19-Curb) - **Resources, Fleets, Process, Next Release**
 - 2021-05-03 - Cancelled for Planning and OMF Board meeting
 - [2022-05-17](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2022.05.17-Curb) - **Developer Tools and OpenAPI**
+- [2022-05-31](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2022.05.31-Curb) - **Privacy Guide** w/ Privacy Committee and San Jose
 
 # Steering Committee
 
