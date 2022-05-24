@@ -39,9 +39,10 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 
 ### **Action Items** 
 
-- Working Group participants provide feedback on how IT departments are consuming data specifications, which are easiest to use, and any challenges they face
-- Working Group participants provide feedback on potential usefulness of OpenAPI for CDS
-- Determine willingness and level of support to CDS OpenAPI documentation over the coming months
+1. [Issue #87](https://github.com/openmobilityfoundation/curb-data-specification/issues/87)
+   1. Working Group participants provide feedback on how IT departments are consuming data specifications, which are easiest to use, and any challenges they face
+   1. Working Group participants provide feedback on potential usefulness of OpenAPI for CDS
+1. Determine willingness and level of support to CDS OpenAPI documentation over the coming months
 
 ### **Minutes**
 
