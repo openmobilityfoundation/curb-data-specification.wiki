@@ -32,7 +32,7 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 
 - X Attendees 
 - Meeting Recording - Passcode: ``
-- OMF Slide Presentation
+- [OMF Slide Presentation](https://docs.google.com/presentation/d/1DGCJ4brbk2eid6QPc2CqhxMR_ZNqaOhLgQtHNB_FcEw/edit?usp=sharing)
 
 ## **Notes**
 
