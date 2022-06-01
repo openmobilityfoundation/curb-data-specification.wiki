@@ -38,8 +38,45 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 
 ### **Action Items** 
 
-1. ...
+1. Update notetakers in the PPT and wiki page 
+2. Review OMF [Privacy Guide for Cities](https://github.com/openmobilityfoundation/governance/blob/main/documents/OMF-MDS-Privacy-Guide-for-Cities.pdf)
 
 ### **Minutes**
 
-- ...
+* Introduction, Marisa Mangan (SANDAG), co-chair CDS Steering Committee 
+  * CDS V 1.0 has been released and is ready for use 
+  * CDS Overview – three separate APIs 
+  * Recap of how CDS was built – public private partnership 
+  * Many cities and organizations are using or plan to use CDS 
+  * Review of the many resources available for people interested in CDS 
+  * Next meeting is June 14th – topic is TBD 
+*  San Jose’s Approach to Data Privacy, Elias Khoury (San Jose) 
+  * Presented ALPR Privacy Policy and how it relates to parking operations 
+  * How to use ALPR and meet applicable laws. Outlined the required questions that San Jose needed to answer and what standards would be set in order to be compliant with the law 
+    * Authorized Uses 
+      * Where/What 
+      * Why 
+      * Other – reference other 
+    * Restricted Uses 
+      * What are uses we cannot use it for 
+        * Cannot use for commercial purposes 
+        * Cannot publish without authorization 
+        * Must be authorized and a need basis 
+    * Authorized Uses 
+      * DOT staff – operational need 
+      * Other staff with operational need 
+      * Contracted vendors 
+    * Training 
+      * Applicable laws 
+      * How technology is being used 
+      * Data security 
+    * Data retention 
+      * Retention parameters 
+        * Plan/Program the purge of data as described in retention parameters 
+        * Confirm that the data is actually purged 
+    * Data Security 
+      * Controlled and secured access 
+      * Secure network 
+      * Monitor and review system 
+    * Data Breach notification 
+      * Notify everyone who was impacted 
