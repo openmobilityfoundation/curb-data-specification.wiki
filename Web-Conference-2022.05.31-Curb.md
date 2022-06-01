@@ -43,7 +43,7 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 
 ### **Minutes**
 
-* Introduction, Marisa Mangan (SANDAG), co-chair CDS Steering Committee 
+* **Introduction, Marisa Mangan (SANDAG), co-chair CDS Steering Committee** 
   * CDS V 1.0 has been released and is ready for use 
   * CDS Overview – three separate APIs 
   * Recap of how CDS was built – public private partnership 
@@ -80,3 +80,18 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
       * Monitor and review system 
     * Data Breach notification 
       * Notify everyone who was impacted 
+  * Questions
+    * Michael Schnuerle (OMF) - How did you create this? Pull from best practices? 
+      * Elias – trigged by state law. Became aware of requirements while writing the RFP. The outline was taken from state law 
+    * Zane Clark (Automotus) - Is an ALPR subject an authorized user? 
+      * Elias – Yes, related to their own data. If we collect their data and they request to see it, they are an authorized user. 
+      * Zane – Is there a clearing house for up-to-date legislation around computer vision? 
+        * Elias – Not aware of anything like that. If the city has a question on legal need, they will run it by city attorneys. 
+      * Zane – When data is purged, were you permitted to anonymize the data to be able to run analytics on PII-free events? 
+        * Elias – Yes. If enforcement data, license plate info is deleted but the transaction is kept. 
+    * Akshay (Philly) - Do you run into camera angle challenges when surveying through a car? Have you considered putting cameras on each block to reduce overheads? 
+      * Elias - There are challenges. One of the cameras on the car was pointed toward the stem valves to better capture information. Not feasible to place a camera on every block. 
+    * James (VADE) - How do you navigate BOLO and other law enforcement concerns re: privacy? 
+      * Elias – only aware of parking enforcement laws. Their privacy policy is compliant with state and federal law. Attorney’s confirm. 
+    * Tom (LADOT) -  Since the program has been implemented, has there been any legal challenges? LA wants to do this but are concerned about legal blowback 
+      * Elias – The program has been in garages now for a few years with no challenges. Time limited use for about a year and working well. Taking images of license plates is nothing new for city. 
