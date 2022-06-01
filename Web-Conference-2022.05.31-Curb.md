@@ -50,7 +50,7 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
   * Many cities and organizations are using or plan to use CDS 
   * Review of the many resources available for people interested in CDS 
   * Next meeting is June 14th – topic is TBD 
-*  San Jose’s Approach to Data Privacy, Elias Khoury (San Jose) 
+* **San Jose’s Approach to Data Privacy, Elias Khoury (San Jose)** 
   * Presented ALPR Privacy Policy and how it relates to parking operations 
   * How to use ALPR and meet applicable laws. Outlined the required questions that San Jose needed to answer and what standards would be set in order to be compliant with the law 
     * Authorized Uses 
@@ -95,3 +95,44 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
       * Elias – only aware of parking enforcement laws. Their privacy policy is compliant with state and federal law. Attorney’s confirm. 
     * Tom (LADOT) -  Since the program has been implemented, has there been any legal challenges? LA wants to do this but are concerned about legal blowback 
       * Elias – The program has been in garages now for a few years with no challenges. Time limited use for about a year and working well. Taking images of license plates is nothing new for city. 
+* **Michael Schnuerle (OMF) - Introduces Andrew Glass Hastings as the new Executive Director of OMF** 
+* **Privacy Considerations in CDS, Michael Schnuerle (OMF)** 
+  * Privacy in CDS 
+    * Curbs – public info already 
+    * Events – activities at curbspaces – already just between operator and the city – not sent to public 
+    * Metrics – takes events and creates a subset in historic  
+      * Sessions - meant for cities to use to figure out what happened at the curb in a structured way 
+      * Aggregate – calculated subset from sessions – more anonymized  
+        * Can allow hourly analysis 
+        * Meant for public and commercial curb users  
+        * Used for optimizing routing etc. 
+    * Privacy committee – mark all metrics as beta feature – requires feedback in real-world, update for future versions 
+      * Required Authentication is set to default – city could still set some aspects as public if they chose 
+    * Example of what data could look like as defined now 
+      * Sessions 
+        * No vehicle ID field 
+      * Aggregate 
+        * Count/values by the hour – no vehicle ID field 
+    * Potential Impacts 
+      * Would like to still move towards the goal of making this data accessible to public so users can benefit from CDS 
+        * Operator planning, transparency, research 
+        * Encourage adoptions 
+        * Lower the implementation burden 
+* **CDS Privacy Guide, Michael Schnuerle (OMF)**
+  * Drafted by WGSC – revised significantly by privacy committee 
+  * Michael explained the guide 
+  * Intended use cases for CDS, 
+    * What CDS is not intended for 
+  * Michael explained other sections in the privacy guide and how each should approach privacy 
+    * Vehicle identifiers 
+    * Curb Monitoring Devices  
+    * Guidance for handling sensitive data 
+      * Link to OMF [Privacy Guide for Cities](https://github.com/openmobilityfoundation/governance/blob/main/documents/OMF-MDS-Privacy-Guide-for-Cities.pdf) 
+  * Stephanie Dock (OMF Privacy Committee member) - continuing to learn more and will see how CDS is used in real-world. Different laws from different parts of country 
+  * Future Updates – Michael (OMF) 
+    * PC coming up with hypothetical risks – come up with scenarios and potential solutions. List will be created soon. 
+    * Solutions 
+      * Making aggregates endpoint static – remove automated process, maybe only publish monthly? 
+        * Limit the way Endpoints can be quiered over space and time – oonly in hourly increments 
+    * Enable monthly historic reports 
+    * Use K-anonymity to remove low-count values
