@@ -26,7 +26,7 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 ## **Organizers**
 
 - Hosts: Marisa Mangan, SANDAG
-- Note Taker: Tomas Carranza, LADOT
+- Note Taker: Eric Mai, Lacuna
 - Facilitator: Michael Schnuerle, OMF
 - Outreach: Angela Giacchetti, OMF
 
