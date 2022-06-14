@@ -34,7 +34,7 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 
 - X Attendees 
 - Meeting Recording - Passcode: ``
-- OMF Slide Presentation
+- [OMF Slide Presentation](https://docs.google.com/presentation/d/1EnOvLVpUjDsXE3vEbG9oVXg0PMClGLwFmI7wwqqAAZk/edit?usp=sharing)
 
 ## **Notes**
 
