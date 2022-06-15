@@ -84,6 +84,7 @@ Private Sector:
 1. [Cleverciti](https://www.cleverciti.com/) - Munich, Germany
 1. [Urban Radar](https://urbanradar.io/)- Reims, France
 1. [Tranzito](https://tranzito.org) - Alameda, CA, USA
+1. [Umojo](https://www.umojo.com/) - Chicago, IL, USA
 
 If you'd like to add your name to the list, please [let us know](https://www.openmobilityfoundation.org/get-in-touch/), and also if you'd like to have a recognized [Data Source Operator ID](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Adding-a-CDS-Data-Source-Operator-ID) and be [listed here](https://github.com/openmobilityfoundation/curb-data-specification/blob/release-1.0.0/data_source_operators.csv).
  
