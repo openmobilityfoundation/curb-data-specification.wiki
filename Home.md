@@ -35,7 +35,6 @@ The OMF and community contributors regularly update CDS with new features and ad
 - [CDS Releases List](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Releases) - Current, past, and future release plans
 - [Github Official CDS Releases](https://github.com/openmobilityfoundation/curb-data-specification/releases) - The list of approved and published CDS releases can be viewed on this official Github page.
 
-
 # Meeting Info
 
 Meetings available for anyone to attend and participate in. Events are listed on the OMF Public Calendar. If you are on the [Curb mailing list](https://groups.google.com/a/openmobilityfoundation.org/g/wg-curb) you will automatically be added to the Curb events.
@@ -189,10 +188,9 @@ See our [CDS Releases](https://github.com/openmobilityfoundation/curb-data-speci
       - End of Sept for Metrics spec
    - Oct and Nov 2021 - Release finalization
    - Dec 2021 - CDS work finished
-   - Jan 2022 - CDS version 1.0 release candidate
-   - Mar 2022 - CDS version 1.0 approved
    - Apr - Aug 2022 - Work on next release and feedback on 1.0 and pilot projects
-3. **[CDS 1.0 Release Candidate Launch](https://github.com/openmobilityfoundation/curb-data-specification)** - Jan 25 2022
+3. **CDS 1.0 Release Candidate Launch** - Jan 25 2022
+4. **[CDS 1.0 Released](https://github.com/openmobilityfoundation/curb-data-specification)** - Apr 29 2022
 
 ## Discovery Phase Meetings
 
