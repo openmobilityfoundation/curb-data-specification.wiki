@@ -43,6 +43,7 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 1. _Michael Schnuerle_ - Create an issue to talk about CarShare and how we can support it in the next CDS release. [DONE](https://github.com/openmobilityfoundation/curb-data-specification/issues/98)
 2. _All_ - Share your thoughts on the [curb zone restrictions discussion](https://github.com/openmobilityfoundation/curb-data-specification/discussions/95). What would have to change if we added a restrictions field to curb zones?.
 3. _Local roadway operators_ - Share your thoughts on the [WZDx discussion](https://github.com/usdot-jpo-ode/wzdx/discussions/323).
+4. The next WG meeting June 28 is cancelled for an OMF Member Board meeting. Our next meeting will be July 12.
 
 ### **Minutes**
 
