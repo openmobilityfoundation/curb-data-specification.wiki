@@ -16,8 +16,13 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 **Main Topics**
 
 1. Welcome (5 mins) - Jacob Larson, Omaha
-1. City/org presentation (10 mins)
-1. TBD, maybe Open API work (40 mins) 
+1. City Presentation - Philadelphia (10 mins)
+1. Open API work (40 mins) 
+   - [GitHub Issue](https://github.com/openmobilityfoundation/curb-data-specification/issues/87) #87
+   - [OpenAPI website](https://www.openapis.org/)
+   - [Integration with GitHub](https://github.blog/2020-07-27-introducing-githubs-openapi-description/)
+   - Feature Branch: [feature-openapi](https://github.com/openmobilityfoundation/curb-data-specification/tree/feature-openapi) for development on GitHub
+   - [Working Document](https://docs.google.com/document/d/1PoB-p9LDUDwbaLtzigPLlZDwPk-PFdJPqkGvso9wPEs/edit?usp=sharing) with details
 
 ## **Organizers**
 
