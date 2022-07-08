@@ -19,6 +19,8 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 1. City Presentation - Philadelphia (10 mins)
 1. Open API work (40 mins) 
    - [GitHub Issue](https://github.com/openmobilityfoundation/curb-data-specification/issues/87) #87
+   - [GitHub Pull Request](https://github.com/openmobilityfoundation/curb-data-specification/pull/100) #100
+   - [Stoplight CDS Curbs Draft](https://openmobilityfnd.stoplight.io/docs/curb-data-specification/4wvvx7c8j5ymv-cds-curbs)
    - [OpenAPI website](https://www.openapis.org/)
    - [Integration with GitHub](https://github.blog/2020-07-27-introducing-githubs-openapi-description/)
    - Feature Branch: [feature-openapi](https://github.com/openmobilityfoundation/curb-data-specification/tree/feature-openapi) for development on GitHub
