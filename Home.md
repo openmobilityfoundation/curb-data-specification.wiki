@@ -130,7 +130,6 @@ If you'd like to add your name to the list, please [let us know](https://www.ope
 | [Henry Espinosa](https://github.com/henryespinosa) | Miami Parking Authority | _Public_ | Member | 2021-11-18 |
 | Michael Danko | Passport Labs, Inc | Private | Member | 2021-11-18 |
 | John Good | Ford AV | Private | Member | 2021-11-18 |
-| Daniella Gutlansky | Waymo | Private | Member | 2021-11-18 |
 | [Brian Hamlin](https://github.com/bhamlinSDOT) | Seattle Department of Transportation | _Public_ | Member | 2021-11-18 |
 | [Elias Khoury](https://github.com/alkhoury-elias) | City of San Jose | _Public_ | Member | 2021-11-18 |
 | [Jacob Larson](https://github.com/jlarsonOmahaNE) | City of Omaha, Parking and Mobility | _Public_ | **Chair** | 2021-11-18 |
