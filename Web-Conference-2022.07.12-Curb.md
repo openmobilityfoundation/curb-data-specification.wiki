@@ -43,7 +43,9 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 
 ### **Action Items** 
 
-1. ...
+1. Refine existing Curbs definitions
+1. Add Events and Metrics OpenAPI definitions
+1. Possibly create new GitHub repo to store schema so 1) bi-directional changes can be made 2) improvements can be made between releases
 
 ### **Minutes**
 
