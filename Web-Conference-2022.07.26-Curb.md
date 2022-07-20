@@ -16,13 +16,13 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 **Main Topics**
 
 1. Welcome (5 mins) - Jacob Larson, Omaha
-1. City Presentation - TBD (10 mins)
-1. TBD (40 mins) 
+1. Spec Brainstorming Session - next releases (50 mins)
+
 
 ## **Organizers**
 
 - Hosts: Jacob Larson, Omaha
-- Note Taker: ...
+- Note Taker: Marsia Mangan, SANDAG
 - Facilitator: Michael Schnuerle, OMF
 - Outreach: Angela Giacchetti, OMF
 
