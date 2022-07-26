@@ -28,8 +28,8 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 
 ## **Recap**
 
-- X Attendees 
-- Meeting Recording - Passcode: ``
+- 19 Attendees 
+- [Meeting Recording](https://us02web.zoom.us/rec/share/kgYwGYCq222DEruyppumjKhHR_lXQDJT7lWFX_Tw2TvSuZZdf3KWujzLcwvQoxcj.iH9-mCOUApnCj66s) - Passcode: `b2=%d@kA`
 - [OMF Slide Presentation](https://docs.google.com/presentation/d/1XA-NkQ9JR_2XaV0YzoVQfylF7nE6XHlbxB3ABUuFIWU/edit?usp=sharing)
 
 ## **Notes**
