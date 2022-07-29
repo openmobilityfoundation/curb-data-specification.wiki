@@ -95,8 +95,10 @@ If you use both specs or are planning to use both specs please check it out
 
 ### **Action Items** 
 
-1. ...
+1. Continue to discuss API versioning and seek Michael S's feedback given MDS experience
+2. Continue to discuss beta mechanism for versioning, again seeking Michael S's feedback
+3. New issue to be opened on date filters to help query on event endpoint
+4. Curb WG is asked to weigh in on APDS comparison doc: https://docs.google.com/document/d/17Em4eD6QRieaBnLV552LGpLSh7Tmq4moc41zJ-6iwqw/edit?usp=sharing
 
-### **Minutes**
 
-- ...
+
