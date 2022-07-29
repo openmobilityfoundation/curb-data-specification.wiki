@@ -22,7 +22,7 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 ## **Organizers**
 
 - Hosts: Jacob Larson, Omaha
-- Note Taker: Marsia Mangan, SANDAG
+- Note Taker: Marisa Mangan, SANDAG
 - Facilitator: Michael Schnuerle, OMF
 - Outreach: Angela Giacchetti, OMF
 
