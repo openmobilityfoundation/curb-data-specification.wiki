@@ -119,9 +119,10 @@ If you'd like to add your name to the list, please [let us know](https://www.ope
 - [2022-05-17](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2022.05.17-Curb) - **Developer Tools and OpenAPI**
 - [2022-05-31](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2022.05.31-Curb) - **Privacy Guide** w/ Privacy Committee and San Jose
 - [2022-06-14](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2022.06.14-Curb) - **Open House** w/ MDS, Carshare, WZDx topics
-- 2022-06-28 - **Cancelled** for OMF member Board Meeting
+- 2022-06-28 - Cancelled for OMF member Board Meeting
 - [2022-07-12](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2022.07.12-Curb) - **OpenAPI Work** w/ Philadelphia
 - [2022-07-26](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2022.07.26-Curb) - **CDS Spec Brainstorming, future releases**
+- 2022-08-09 - Cancelled for Steering Committee planning and speaker outreach
 
 # Steering Committee
 
