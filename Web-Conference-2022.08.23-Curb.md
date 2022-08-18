@@ -17,8 +17,12 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 
 1. Welcome (5 mins) - Marisa Mangan, SANDAG
 1. Google and Aspen Curb Presentation (20 mins) - Doneliza Joaquin, Google
-1. CDS Announcements (15 mins) - Michael Schnuerle, OMF
-1. 3 min Project Updates (25 mins) - all working group members
+1. CDS Announcements (20 mins) - Michael Schnuerle, OMF
+   - CDS panel at NACTO
+   - APDS and CDS document
+   - Update on OpenAPI
+   - Live poll with CDS questions!
+1. 3 min Project Updates (15 mins) - all working group members
 
 ## **Organizers**
 
