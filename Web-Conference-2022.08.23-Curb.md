@@ -22,7 +22,15 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
    - [Understanding the relationship between APDS and CDS](https://docs.google.com/document/d/17Em4eD6QRieaBnLV552LGpLSh7Tmq4moc41zJ-6iwqw/edit?usp=sharing) document
    - Update on [OpenAPI](https://github.com/openmobilityfoundation/curb-data-specification/pull/100)
    - Live poll with CDS questions!
-1. 3 min Project Updates (15 mins) - all working group members
+1. 2 min Project Updates (15 mins) - all working group members
+   - Project updates furthering CDS
+   - What are you doing for CDS today? What can you do tomorrow for CDS? Issues with CDS?
+   - CDS Pitch session, get in front of a larger audience:
+      1. Presenter 1: TBD
+      1. Presenter 2: TBD
+      1. Presenter 3: TBD
+      1. Presenter 4: TBD
+      1. Presenter 5: TBD
 
 ## **Organizers**
 
