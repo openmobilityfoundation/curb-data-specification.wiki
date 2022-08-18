@@ -18,9 +18,9 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 1. Welcome (5 mins) - Marisa Mangan, SANDAG
 1. Google and Aspen Curb Presentation (20 mins) - Doneliza Joaquin, Google
 1. CDS Announcements (20 mins) - Michael Schnuerle, OMF
-   - CDS panel at NACTO
-   - APDS and CDS document
-   - Update on OpenAPI
+   - [CDS panel at NACTO](https://nacto.org/event/designing-digital-infrastructure-to-meet-policy-goals/) in person in Boston
+   - [Understanding the relationship between APDS and CDS](https://docs.google.com/document/d/17Em4eD6QRieaBnLV552LGpLSh7Tmq4moc41zJ-6iwqw/edit?usp=sharing) document
+   - Update on [OpenAPI](https://github.com/openmobilityfoundation/curb-data-specification/pull/100)
    - Live poll with CDS questions!
 1. 3 min Project Updates (15 mins) - all working group members
 
