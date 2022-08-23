@@ -29,7 +29,7 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
       1. Presenter 1: Univers
       1. Presenter 2: CurbIQ
       1. Presenter 3: Populus
-      1. Presenter 4: TBD
+      1. Presenter 4: Omaha
       1. Presenter 5: TBD
 
 ## **Organizers**
