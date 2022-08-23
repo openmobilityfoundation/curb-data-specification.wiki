@@ -35,14 +35,14 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 ## **Organizers**
 
 - Hosts: Marisa Mangan, SANDAG
-- Note Taker: TBD
+- Note Taker: Brian Hamlin, SDOT
 - Facilitator: Michael Schnuerle, OMF
 - Outreach: Michael Schnuerle, OMF
 
 ## **Recap**
 
-- X Attendees 
-- Meeting Recording - Passcode: ``
+- 34 Attendees 
+- [Meeting Recording](https://us02web.zoom.us/rec/share/udWmcTRqcH8Tbu0k4O1BuYO8Taq5WhzBB0SbHd-XBTgHozylhn4SK2HZl0yMrQ3n.JIyGVz3rA0neOREF) - Passcode: `2BtMb3H.`
 - [OMF Slide Presentation](https://docs.google.com/presentation/d/1FsFhgbHo1nUPTFxi9NbbbZPcZblzjIAKtNhaHuM8slQ/edit?usp=sharing)
 
 ## **Notes**
