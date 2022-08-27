@@ -98,6 +98,7 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
     * Willa Ng (WN) - more of a question of proving something is there, so much investment is necessary to adopt. Would love to do integration but someone is needed on the other end to catch the football 
 
 ### CDS Announcements (Michael Schnuerle, OMF)
+
 * OMF will be at NACTO in person and hosting two sessions 
   * Designing Digital Infrastructure to meet Policy Goals	 
   * The New Curb Management 
@@ -110,3 +111,34 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
   * [New GitHub OMF repo where CDS OpenAPI lives.](https://github.com/openmobilityfoundation/cds-openapi) 
   * Updated Stoplight draft with placeholder for all APIs 
   * This work will still be reviewed by tech council for issues
+
+### CDS Poll (Michael Schnuerle, OMF)
+
+* Michael led a rousing conversation on hard hitting questions related to challenges, barriers, and opportunities to using CDS 
+* Interestingly, a majority of respondents to poll plan to implement both the Curbs and Metrics APIs within the next 6 months  
+  * Henry Espinosa – how can CDS improve equity – the policies published could improve equity  
+  * Elias Khoury – equity is problematic with the model, drivers who do not have access to internet will not be able to access services 
+  * AGH – the data we receive can expose inequities 
+  * Regina Clewlow – it seems like the access to technology issue is a challenge with a reservation system. More compliance is coming from mom and pops using meters to pay for loading, big companies don’t pay 
+
+### 2 Minute Project Updates (Working Group Members)
+* Alfred – Univrses 
+  * Stockholm Sweden 
+  * Created platform called 3d AI City 
+  * Regular vehicles equipped with smart phones to provide 
+    * All cars, all processing is done on edge (on phone), cars are equipped with phones 
+    * Can provide parking availability, can provide actual real-time data 
+    * Need common way to communicate data that they are providing and receiving  
+    * Just released a few weeks ago 
+* Jacon Malleau - CurbIQ 
+  * SaaS solution, data collection module, visualize and manage, curb API – to deciminate 
+  * Used to use CurbLR, now using CDS 
+  * CDS for supply 
+  * Now pulling in demand data – working with many different companies, created conversion apis that convert to CDS, now telling companies that they “should” provide CI data in CDS format 
+* Eliot Mueting - Populus 
+  * Build tools to manage 2-way communication, got started with MDS 
+  * Now leveraging CDS – curb manager tools, manage inventory supply over time and communicate that out – can instantly analyze how well load ones are being used 
+  * Helping cities ask companies for CDS events 
+* Jacob Larson – Omaha 
+  * Curbs DB loaded – tied to ESRI layer 
+  * Full curbs API endpoint will be published in the next couple of weeks. Will tie into a couple pilots they have coming up 
