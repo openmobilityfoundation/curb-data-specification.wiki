@@ -87,21 +87,12 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 * Questions 
 
   * Michael Schnuerle (MS) – Is most of the heavy lifting being done using the app, is the app required to use curb space? 
-
     * DJ- Must use app or third party can book for you 
-
     * Can book right there and then 
-
     * Can book on their way to the space (within ½ mile) will hold the zone, you will have 5 to 10 minutes 
-
       * The app will show that the zone is not available - no one else can use 
-
     * MS – CDS supports this type of system, CDS’s framework works well 
-
   * Henry Espinosa (HE) - When reserving the space, how do you do it? What prevents someone from using the space? 
-
     * DJ – App shows availability but no physical deterrent, only signage saying to use app. City enforcement staff is required to ensure compliance 
-
   * Brian Hamlin (BH) - Are there plans to integrate Google’s routing and booking software into delivery companies' software/ecosystem? 
-
     * Willa Ng (WN) - more of a question of proving something is there, so much investment is necessary to adopt. Would love to do integration but someone is needed on the other end to catch the football 
