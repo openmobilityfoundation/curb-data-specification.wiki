@@ -83,9 +83,7 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
     * Charging authority – need to charge for loading 
     * Access to popular loading zones 
     * Outreach 
-
 * Questions 
-
   * Michael Schnuerle (MS) – Is most of the heavy lifting being done using the app, is the app required to use curb space? 
     * DJ- Must use app or third party can book for you 
     * Can book right there and then 
