@@ -60,7 +60,7 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 * Jacob kicked things off with an overview of CDS and summarized its goals and objectives. 
 * Links to various CDS resources were provided, and attendees were given an update of upcoming meetings and topics. 
 
-### Google/Pebble Presentation on Smart Zone Curb Management (Doneliza Joaquin) 
+### Google/Pebble Presentation on Smart Zone Curb Management (Doneliza Joaquin, Google) 
 
 * Detailed the Smart Loading Zone pilots occurring in four cities, including Aspen 
 * The Smart Zones are reserved through the Pebble Smart Zone app, there is a separate app for enforcement, and the city has access to a dashboard 
@@ -96,3 +96,17 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
     * DJ – App shows availability but no physical deterrent, only signage saying to use app. City enforcement staff is required to ensure compliance 
   * Brian Hamlin (BH) - Are there plans to integrate Google’s routing and booking software into delivery companies' software/ecosystem? 
     * Willa Ng (WN) - more of a question of proving something is there, so much investment is necessary to adopt. Would love to do integration but someone is needed on the other end to catch the football 
+
+### CDS Announcements (Michael Schnuerle, OMF)
+* OMF will be at NACTO in person and hosting two sessions 
+  * Designing Digital Infrastructure to meet Policy Goals	 
+  * The New Curb Management 
+  * Andrew Glass Hastings - moderating a panel of public agencies to discuss procurement and pilots
+* APDS 
+  *
+ New document OMF will soon publish that explains how to understand relationship between CDS and APDS specs 
+  * Will likely be turned into a webpage or blog 
+* OpenAPI 
+  * [New GitHub OMF repo where CDS OpenAPI lives.](https://github.com/openmobilityfoundation/cds-openapi) 
+  * Updated Stoplight draft with placeholder for all APIs 
+  * This work will still be reviewed by tech council for issues
