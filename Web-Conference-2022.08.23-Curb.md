@@ -47,11 +47,9 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 
 ## **Notes**
 
-...
-
 ### **Action Items** 
 
-1. No action items this week.
+1. CDS and equity ideas
 
 ### **Minutes**
 
