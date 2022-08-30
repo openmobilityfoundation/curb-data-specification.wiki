@@ -49,7 +49,7 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 
 ### **Action Items** 
 
-1. CDS and equity ideas - survey with cities, OMF Strategy Committee possible project
+1. CDS and equity ideas - survey state of practice with cities once more mature, OMF Strategy Committee possible project, review city reports later after pilot projects
 
 ### **Minutes**
 
