@@ -124,6 +124,7 @@ If you'd like to add your name to the list, please [let us know](https://www.ope
 - [2022-07-26](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2022.07.26-Curb) - **CDS Spec Brainstorming, future releases**
 - 2022-08-09 - Cancelled for Steering Committee planning and speaker outreach
 - [2022-08-23](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2022.08.23-Curb) - **Project Updates** w/ Google in Aspen
+- [2022-09-06](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2022.09.06-Curb) - **CDS Implementations** w/ SANDAG, Automotus, Omaha
 
 # Steering Committee
 
