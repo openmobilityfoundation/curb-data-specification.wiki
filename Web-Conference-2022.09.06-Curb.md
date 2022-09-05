@@ -18,7 +18,7 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 Implementing CDS
 
 1. Welcome (5 mins) - Marisa Mangan, SANDAG
-1. SANDAG CDS Presentation (10 mins) - Elias Khoury, City of San Jose
+1. San Jose CDS Presentation (10 mins) - Elias Khoury, City of San Jose
 1. Automotus and Pittsburgh CDS Policy Presentation (10 mins) - Harris Lummis, Automotus
 1. Omaha CDS Workflow Presentation (20 mins) - Jacob Larson, City of Omaha, Parking and Mobility
 1. Discussion and Your Implementation (15 mins) - Community
