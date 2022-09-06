@@ -26,7 +26,7 @@ Implementing CDS
 ## **Organizers**
 
 - Hosts: Marisa Mangan, SANDAG
-- Note Taker: Eric May, Lacuna
+- Note Taker: Eric Mai, Lacuna
 - Facilitator: Michael Schnuerle, OMF
 - Outreach: Michael Schnuerle, OMF
 
@@ -44,4 +44,37 @@ Implementing CDS
 
 ### **Minutes**
 
-...
+### Introduction (Marisa Mangan, SANDAG)
+
+* Marisa kicked things off with an overview of CDS and summarized its goals and objectives.
+* Links to various CDS resources were provided, and attendees were given an update of upcoming meetings and topics.
+
+### Three OMF panels at NACTO (Michael Schnuerle, OMF)
+
+* The OMF will be at NACTO, and will participate in 3 panels
+* One session is about designing digital infrastructure
+* Another is about New Curb Management - most closely related to CDS
+* Finally, Andrew, the OMF Executive Director, is doing a presentation related to Procurement, which could be more related to CDS than people might initially think.
+* The OMF will also be involved with workshops
+* If you're there, come say hi, come to our sessions, and give us feedback!
+
+### Status and Challenges of Curb Data in San Jose (Elias Khoury, City of San Jose)
+#### Status
+* Started collecting curb data a while back related to parking enforcement and compliance
+* They are using ESRI to map their curb data, and have collected data in this format.
+* The density of data they have collected varies by area
+* They have collected data on timed parking, metered parking, time-restricted parking, and residential parking.
+* This information helps them deploy their parking compliance and enforcement staff.
+* They also have data on timed, unmetered parking (with in person enforcement).
+* Downtown, they have collected data on freight loading zones, passenger loading zones, ADA, and red curbs.
+* Part of the challenge: they could collect this data and plot it on a map but didn't have any underlying data set to connect it to.
+* They're planning on taking this data they have collected and using it to implement CDS.
+
+#### Challenges
+* Limited resources.
+  * Elias manages the curb but has no technical support team.
+* They are dependent on other groups within the organization to make progress on CDS
+  * The shared DOT IT team helps some but also has limited resources. The IT department supports all departments within the city.
+  * The only way to really move forward with CDS is to hire a vendor.
+* Also, the current data is not uniform or standardized. It was collected at a time before a standard existed.
+* The inventory is also incomplete but it can be completed with time.
