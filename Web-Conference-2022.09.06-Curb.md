@@ -157,3 +157,27 @@ To summarize the workflow:
 3. Once it's transformed, it goes to an AWS postgis database. FME has postgis readers and writers built into their system.
 
 ParkOmaha.com has been live since 2013. It has hosted other smaller things (e.g., sandbox projects) during that time. Dotcom is confident this platform should work to host CDS though. It will be easy to use and open to anyone.
+
+### Open discussion - updates from other cities
+#### Tom Carranza (LADOT)
+#### Existing efforts on digitizing the curb:
+* Definitely have experienced some of the same challenges as Elias has in San Jose.
+* They presented LADOT's code-the-curb (> 1M signs, 34k parking meters) program before. When complete, that digital inventory will allow for city-wide dynamic pricing and regulations. That's the dream.
+* They advanced several pilots in 2021, but that was all pre-CDS.
+* As part of the digitizing-the-curb effort (led by IBI, with CurbIQ), 85 miles of LA county curb were digitized with the CurbLR data spec. IBI is working on translating this platform to CDS.
+* SCAG provided LADOT with a grant from their Smart Cities Mobility Innovation Program for a curb data collection and inventory study - just kicked off with IBI last month.
+* They want to use this grant to advance the work already begun on digitizing the curb, but use CDS this time.
+* Also working with Automotus on a smart loading zone pilot, albeit on a much smaller scale than their Pittsburgh work.
+* Looking at integrating CDS with an ALPR component.
+
+#### Challenges:
+* Lack of internal resources and technical depth of staff.
+* Have been under resourced for 2+ years. Had a hiring freeze during the pandemic.
+* Freeze is lifted now - want to fill some parking management vacancies.
+* Need more technical staff who understand CDS - how to consume, transform, publish. Need someone like Jacob Larson!
+* They are looking at hiring a new Chief Technology Officer, a database architect, and a program analyst. This new team will lead code-the-curb and digital infrastructure.
+
+### Closing thoughts from the OMF (Michael Schnuerle)
+* We need more real world experience before we can start thinking about the next CDS release.
+* This is very helpful feedback to think about how CDS could be improved in the next release.
+* Looking for momentum and feedback from people as they use CDS.
