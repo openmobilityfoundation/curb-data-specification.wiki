@@ -120,3 +120,40 @@ Implementing CDS
 ##### How to identify electric vehicles? Registration or computer vision? (Mary Gray Cunningham, Passport)
 * The project is focused on billing registered parties. Make and model, and propulsion type are collected during registration.
 * For users that use the space without registering, they use their computer vision systems to identify that information.
+
+### Omaha's CDS workflow (Jacob Larson, Omaha)
+#### Background
+* Omaha started mapping their curb with lines in 2019.
+* They started branching out from that later using CDS.
+* They're still using ESRI, working with a hosted feature layer.
+
+#### CDS Translation Workflow
+* They use FME for this workflow, and a lot of other automated processes in the city.
+* FME integrates their systems with ESRI, through CDS.
+* The geometry is tricky. ESRI hosted feature layers use web mercator referencing automatically. Jacob had to play with that to get that into GPS (SRID 4326 - GPS). After that he just did a time conversion and then mapped it into their hosted postgis database.
+* They will host their CDS endpoint on www.parkomaha.com soon (e.g., parkomaha.com/curbs/zones/, etc.).
+
+#### Current Status
+* Finished loading all known activities (parking, loading, unloading, stopping).
+* Starting with flex zones (loading and unloading in the morning, parking in the afternoon, rideshare in the evening).
+* Jacob has been creating the rates and timespans. They'll create those policies and put them into the database next.
+* They also have an escalating rate schedule, similar to what Automotus did in Pittsburgh.
+* It looks like a lot of work, but it's just loading data that takes the most time.
+
+#### Questions
+##### How are you getting this done? Which departments? Who is doing the actual work? (Michael Schnuerle, OMF)
+* Jacob created the databases with Dotcom (the city's technical contractor). Jacob works with their contact over there to create the databases in AWS. They enabled Jacob's local desktop computer to connect to that database. Jacob published the workflows into an online server and that will allow the data to flow through.
+* The parties working on it are just Dotcom and Jacob's parking and mobility team so far.
+
+##### How will you publish this when you get it all into your DB? (Michael Schnuerle, OMF)
+* They will work with Dotcom to host this once the data is all loaded.
+* The web developers will build the APIs once the data is there.
+* The APIs will be open to the general public.
+
+#### Summary
+To summarize the workflow:
+# Start with ESRI definitions.
+# Tranform those into CDS with FME.
+# Once it's transformed, it goes to an AWS postgis database. FME has postgis readers and writers built into their system.
+
+ParkOmaha.com has been live since 2013. It has hosted other smaller things (e.g., sandbox projects) during that time. Dotcom is confident this platform should work to host CDS though. It will be easy to use and open to anyone.
