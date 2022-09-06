@@ -152,8 +152,8 @@ Implementing CDS
 
 #### Summary
 To summarize the workflow:
-# Start with ESRI definitions.
-# Tranform those into CDS with FME.
-# Once it's transformed, it goes to an AWS postgis database. FME has postgis readers and writers built into their system.
+1. Start with ESRI definitions.
+2. Tranform those into CDS with FME.
+3. Once it's transformed, it goes to an AWS postgis database. FME has postgis readers and writers built into their system.
 
 ParkOmaha.com has been live since 2013. It has hosted other smaller things (e.g., sandbox projects) during that time. Dotcom is confident this platform should work to host CDS though. It will be easy to use and open to anyone.
