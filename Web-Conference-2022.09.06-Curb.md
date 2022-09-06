@@ -32,8 +32,8 @@ Implementing CDS
 
 ## **Recap**
 
-- X Attendees 
-- Meeting Recording - Passcode: ``
+- 25 Attendees 
+- [Meeting Recording](https://us02web.zoom.us/rec/share/Bn0cyZSr_I86ivXqqkxLfMDiQtaebaQD7s-OUxKPDt43DrqUPGTpDMIfBhGAFnQ7.mlwJAyS-qoio3Lbp) - Passcode: `15&qkKLP`
 - [OMF Slide Presentation](https://docs.google.com/presentation/d/1MvceHS-VSza-JvFFz5LNgreakITubE3TaN67OHhb3Bc/edit?usp=sharing)
 
 ## **Notes**
