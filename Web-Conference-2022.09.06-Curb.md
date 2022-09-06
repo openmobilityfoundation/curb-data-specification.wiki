@@ -78,3 +78,45 @@ Implementing CDS
   * The only way to really move forward with CDS is to hire a vendor.
 * Also, the current data is not uniform or standardized. It was collected at a time before a standard existed.
 * The inventory is also incomplete but it can be completed with time.
+
+#### Next Steps
+* Complete the inventory, focus on specific curb types. They have the least amount of data on non-FLZ, non-PLZ curb areas so they will focus there.
+* They need to standardize the data they have already collected, using CDS.
+* They need to implement the CDS APIs, even before the data is complete.
+* Finally, they need to be able to maintain the data. They are also introducing lots of bike lanes, which change the curb activities. Need a platform to maintain the system with these changes going forward.
+
+### Pittsburgh Smart Loading Zones Project (Harris Lummis, Automotus)
+#### Project overview
+* 20 smart loading zones around Pittsburgh. Started with pure analytics then moved to automated billing and enforcement.
+* The city's goals: increasing turnover, reducing double parking, enabling additional commercial loading zones to be allocated.
+
+#### Policy development: graduated rates
+* Developed a graduated rate policy with the city.
+* Started by understanding existing meter rates (min and max charges), then work with the city on an ordinance change to enable graduated rates, and finally establish a new graduated rate structure with the city.
+* Establish a few new KPIs to monitor success; establish mechanisms to get feedback from public.
+* 60 min max stay. Increase the rate in time buckets up to the 60 minute limit.
+* The goal of the graduated rate structure was to incentivize efficient turnover.
+
+#### Making the policy CDS compliant
+* It worked well because CDS is flexible, even though this is a complex policy.
+* The policy could be expressed with a single rule.
+* The policy was an array of rates, each of which applies to a different interval of the parking session. Only one TimeSpan was needed.
+
+#### Future Work
+* Expanding to 100+ zones to increase adoption and usability.
+* New policies to make zone availability more dynamic
+* Offer preferential pricing to electric vehicles.
+
+#### Questions
+##### What about incentivizing smaller more efficient vehicles? (Marisa Mangan, SANDAG)
+* They're starting simple by just incentivizing electric vehicles. More granular policies like that could come later.
+
+##### Was this work just on instrumenting and regulating commercial loading zones? Or on standardizing / collecting other types of zone inventory as well? (Elias Khoury, San Jose)
+* Inventorying existing assets was outside the scope of the project. They did inventory the new assets (sensors and loading zones) with CDS.
+
+##### Does the program include a reservation system? (Tom Carranza, LADOT)
+* No. There are limited enforcement personnel and reservations break without 24/7 enforcement.
+
+##### How to identify electric vehicles? Registration or computer vision? (Mary Gray Cunningham, Passport)
+* The project is focused on billing registered parties. Make and model, and propulsion type are collected during registration.
+* For users that use the space without registering, they use their computer vision systems to identify that information.
