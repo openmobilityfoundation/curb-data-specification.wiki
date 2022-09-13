@@ -15,7 +15,7 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 
 **Main Topics**
 
-Implementing CDS
+CDS Outcomes and Safety
 
 1. Welcome (5 mins) - Jacob Larson, City of Omaha, Parking and Mobility
 1. Challenges and Getting to Outcomes (20 mins) - Populus and Seattle
