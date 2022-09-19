@@ -18,7 +18,7 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 CDS Outcomes and Safety
 
 1. Welcome (5 mins) - Jacob Larson, City of Omaha, Parking and Mobility
-1. Challenges and Getting to Outcomes (20 mins) - Populus and Seattle
+1. Implementing CDS (20 mins) - Populus and Seattle
 1. USDOT [WZDx connection](https://github.com/usdot-jpo-ode/wzdx/pull/326) to CDS (10 mins) - Jacob Larson, City of Omaha, Parking and Mobility
 1. Roadwork and Safety Outcomes (10 mins) - SFMTA
 1. Open Discussion on Curb Safety (10 mins) - Community
