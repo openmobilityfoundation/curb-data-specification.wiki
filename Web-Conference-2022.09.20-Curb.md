@@ -32,8 +32,8 @@ CDS Outcomes and Safety
 
 ## **Recap**
 
-- X Attendees 
-- Meeting Recording - Passcode: ``
+- 26 Attendees 
+- [Meeting Recording](https://us02web.zoom.us/rec/share/qtps4ZMXUfQ5QcfAsTOWaJlJf2p54M7e2-P3Zzsq9i0-Xqyw66iZfA1Be2KuzC3c.7bBI3O6fL_IWWR-m) - Passcode: `c0y9#=Ha`
 - [OMF Slide Presentation](https://docs.google.com/presentation/d/1UI9YkQmH8AZ9Sb6LbRmxDAxLMXTXB2rywu-XiqztuzI/edit?usp=sharing)
 
 ## **Notes**
