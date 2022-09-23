@@ -26,7 +26,7 @@ CDS Outcomes and Safety
 ## **Organizers**
 
 - Hosts: Jacob Larson, City of Omaha, Parking and Mobility
-- Note Taker: Henry Espinosa, Miami
+- Note Taker: Jacob Larson, City of Omaha, Parking and Mobility
 - Facilitator: Michael Schnuerle, OMF
 - Outreach: Michael Schnuerle, OMF
 
