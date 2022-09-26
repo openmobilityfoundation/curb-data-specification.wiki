@@ -44,4 +44,25 @@ CDS Outcomes and Safety
 
 ### **Minutes**
 
+### Introduction (Jacob Larson, City of Omaha)
+
+* Jacob kicked things off with an overview of CDS and summarized its goals and objectives.
+* Links to various CDS resources were provided, and attendees were given an update of upcoming meetings and topics.
+
+### Implementing CDS (Regina Clewlow, Populus // Brian Hamlin, Seattle)
+
+* Regina provided a background on how Populus started by ingesting MDS data for cities
+* Spoke on pilots in Seattle and Oakland and how they have now turned into long term programs
+* Brain talked abput exciment around CDS and will be partnering with Populus for publishing and consuming CDS data
+
+### USDOT WZDx Connection to CDS (Jacob Larson, City of Omaha)
+
+* Jacob talked about issues in Omaha and how a CDS // WZDx relationship could benefit citizens and delivery companies while making the streets safer
+
+### Roadwork and Safety Outcomes (SMFTA)
+
+* SMFTA has a WZDx feed up for street closures
+* Working with other agencies on how data can be consolidated internally
+* Wanting to see the WZDx and CDS reference so that safety can be tied into their system
+
 ...
