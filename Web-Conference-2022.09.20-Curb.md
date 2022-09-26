@@ -59,7 +59,7 @@ CDS Outcomes and Safety
 
 * Jacob talked about issues in Omaha and how a CDS // WZDx relationship could benefit citizens and delivery companies while making the streets safer
 
-### Roadwork and Safety Outcomes (SMFTA)
+### Roadwork and Safety Outcomes (SFMTA)
 
 * SMFTA has a WZDx feed up for street closures
 * Working with other agencies on how data can be consolidated internally
