@@ -15,13 +15,14 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 
 **Main Topics**
 
-CDS Outcomes and Safety
+Standardizing Parking Event Data Citywide
 
 1. Welcome (5 mins) - Jacob Larson, City of Omaha, Parking and Mobility
 1. Implementing CDS (10 mins) - DDOT
-1. CDS Events and Metrics
-1. CDS Policy and RFP Language
-1. Aggregating Parking Event Data from multiple sources now
+1. CDS Events and Metrics (10 mins) - Michael Schnuerle, OMF
+1. [Smarking](https://www.smarking.com/) - Parking Data Aggregation (10 mins)
+1. CDS Policy and RFP Language (10 mins) - Michael Schnuerle, OMF
+1. Discussion (10 mins)
 
 ## **Organizers**
 
