@@ -24,6 +24,8 @@ Standardizing Parking Event Data Citywide
 1. [CDS Policy and RFP Language](https://github.com/openmobilityfoundation/governance/blob/main/technical/OMF-CDS-Policy-Language-Guidance.md#footnotes) (10 mins) - Michael Schnuerle, OMF
 1. Discussion (10 mins)
 
+[Meeting Slides](https://docs.google.com/presentation/d/13rgW8SyR18_veGy87sdl2BP4TIIhJEXuOyk-oNrCy_E/edit?usp=sharing)
+
 ## **Organizers**
 
 - Hosts: Jacob Larson, City of Omaha, Parking and Mobility
