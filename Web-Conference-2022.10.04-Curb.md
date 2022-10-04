@@ -18,7 +18,6 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 Standardizing Parking Event Data Citywide
 
 1. Welcome (5 mins) - Jacob Larson, City of Omaha, Parking and Mobility
-1. Curbside Management (10 mins) - David Carson Lipscomb, Curbside Manager, DDOT
 1. CDS [Events](https://github.com/openmobilityfoundation/curb-data-specification/tree/main/events#curb-event) and [Metrics](https://github.com/openmobilityfoundation/curb-data-specification/tree/main/metrics#session) (10 mins) - Michael Schnuerle, OMF
 1. Parking Data Aggregation - [Smarking](https://www.smarking.com/) w/ Miami and San Jose (10 mins)
 1. [CDS Policy and RFP Language](https://github.com/openmobilityfoundation/governance/blob/main/technical/OMF-CDS-Policy-Language-Guidance.md#footnotes) (10 mins) - Michael Schnuerle, OMF
