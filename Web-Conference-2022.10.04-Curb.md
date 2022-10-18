@@ -28,7 +28,7 @@ Standardizing Parking Event Data Citywide
 ## **Organizers**
 
 - Hosts: Jacob Larson, City of Omaha, Parking and Mobility
-- Note Taker: TBD
+- Note Taker: Henry Espinoza, Miami Parking Authority
 - Facilitator: Michael Schnuerle, OMF
 - Outreach: Michael Schnuerle, OMF
 
@@ -66,12 +66,3 @@ Standardizing Parking Event Data Citywide
 * Anat asked if OMF manages the endpoints. OMF does not generally but allows cities can put the requirements file in the CDS GitHub.
 * Brian Hamlin asked if there is a template for the policy files. Michael mentioned that this has been considered but the file is easy to fill out using the [policy requirements spec](https://github.com/openmobilityfoundation/mobility-data-specification/tree/main/policy#requirements). Alex Demisch (SFMTA) mentioned that developing theirs was not difficult.
 * Anat asked about integrating roadway data with the curb data. Michael mentioned that CDS is best laid on top of the existing data as a layer rather than integrating the two.
-
-
-### **Action Items** 
-
-1. ...
-
-### **Minutes**
-
-...
