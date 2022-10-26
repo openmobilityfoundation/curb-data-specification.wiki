@@ -57,13 +57,13 @@ During the creation of CDS the OMF has had active public participation from 160+
 
 Public Sector:
 1. Seattle, WA, USA (PBOT)
-1. Omaha, NE, USA
+1. Omaha, NE, USA (Parking and Mobility)
 1. San Francisco, CA, USA (SFMTA)
 1. Philadelphia, PA, USA
 1. San Diego, USA (SANDAG)
 1. San Jose, CA, USA
 1. Minneapolis, MN, USA
-1. Miami Parking Authority, Miami, USA
+1. Miami, USA (Parking Authority)
 1. Washington DC, USA (DDOT)
 1. Los Angeles, CA, USA (LADOT)
 1. Pittsburgh, PA, USA (DOMI)
