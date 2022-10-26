@@ -128,7 +128,9 @@ If you'd like to add your name to the list, please [let us know](https://www.ope
 - [2022-09-20](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2022.09.20-Curb) - **CDS Outcomes and Safety** w/ Populus, Seattle, WZDx, SFMTA
 - [2022-10-04](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2022.10.04-Curb) - **Standardizing Parking Event Data City-wide** w/ Smarking
 - 2022-10-18 - Cancelled for steering committee planning
-- 2022-11-01 - TBD
+- [2022-11-01](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2022.11.01-Curb) - CDS: Querying spatially, validating your implementations, technical learnings, USDOT SMART grant w/ DC DDOT
+- 2022-11-15 - CANCELLED for Board Meeting for OMF members and [CoMotion](https://comotionla.com/program-2022)
+- [2022-11-29](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2022.11.29-Curb) - TBD
 
 # Steering Committee
 
