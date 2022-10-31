@@ -18,7 +18,6 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 Querying spatially, validating your implementations, technical learnings, USDOT SMART grant w/ DC DDOT
 
 1. Welcome (5 mins) - Jacob Larson, City of Omaha, Parking and Mobility
-1. DC DDOT Curb Presentation (10 mins)
 1. Technical learnings - SDOT and Populus Curb Cohort
 1. Querying spatial data - Omaha and Lacuna
 1. Validating your CDS implementation - Open API - Passport
