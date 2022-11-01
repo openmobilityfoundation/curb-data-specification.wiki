@@ -17,13 +17,12 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 
 Querying spatially, validating your implementations, technical learnings, USDOT SMART grant w/ DC DDOT
 
-1. Welcome (5 mins) - Jacob Larson, City of Omaha, Parking and Mobility
+1. Welcome - Jacob Larson, City of Omaha, Parking and Mobility
 1. Technical learnings - SDOT and Populus Curb Cohort
 1. Querying spatial data - Omaha and Lacuna
 1. Validating your CDS implementation - Open API - Passport
 1. USDOT WZDx - CDS will get added in 4.2 at end of November
 1. USDOT SMART grant cohort - member support - OMF
-1. Discussion 
 
 ## **Organizers**
 
@@ -36,7 +35,7 @@ Querying spatially, validating your implementations, technical learnings, USDOT 
 
 - X Attendees 
 - Meeting Recording - Passcode: ``
-- OMF Slide Presentation
+- [OMF Slide Presentation](https://docs.google.com/presentation/d/1b789s8T-Cw7iBsIThRDlPGFdMYpQqlKCgRcQsoTqWdE/edit?usp=sharing)
 
 ## **Notes**
 
