@@ -33,8 +33,8 @@ Querying spatially, validating your implementations, technical learnings, USDOT 
 
 ## **Recap**
 
-- X Attendees 
-- Meeting Recording - Passcode: ``
+- 35 Attendees 
+- [Meeting Recording](https://us02web.zoom.us/rec/share/9wIM9OlbyrV25G1ZsBAaggcyUQ7hskzK3VCzfjGZAiVfiIneLBDtluWACBtSj78f.QELl0f3iFCchBxDf) - Passcode: `@aA5hBMH`
 - [OMF Slide Presentation](https://docs.google.com/presentation/d/1b789s8T-Cw7iBsIThRDlPGFdMYpQqlKCgRcQsoTqWdE/edit?usp=sharing)
 
 ## **Notes**
