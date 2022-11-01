@@ -28,7 +28,7 @@ Querying spatially, validating your implementations, technical learnings, USDOT 
 
 - Hosts: Jacob Larson, City of Omaha, Parking and Mobility
 - Note Taker: Kenya Wheeler, SFMTA
-- Facilitator: Michael Schnuerle, OMF
+- Facilitator: Jacob Larson, City of Omaha, Parking and Mobility
 - Outreach: Michael Schnuerle, OMF
 
 ## **Recap**
