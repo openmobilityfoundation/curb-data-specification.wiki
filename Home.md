@@ -76,8 +76,8 @@ Private Sector:
 1. [Automotus](https://www.automotus.co/) - Los Angeles, CA, USA
 1. [Blue Systems](https://www.bluesystems.ai/) - Paris, France
 1. [Ride Report](https://www.ridereport.com/) - Portland, OR, USA
-1. [CurbIQ](https://curbiq.io/) - Toronto, ON, Canada
 1. [Vade](https://www.vade.ai/) - Raleigh, NC, USA
+1. [CurbIQ](https://curbiq.io/) - Toronto, ON, Canada
 1. [Flowbird Group](https://www.flowbird.group/) - Paris, France
 1. [Univrses](https://univrses.com/) - Stockholm, Sweden
 1. [Cleverciti](https://www.cleverciti.com/) - Munich, Germany
