@@ -135,7 +135,8 @@ To be an official user of CDS globally you will need to create a recognized [Dat
 - 2022-10-18 - Cancelled for steering committee planning
 - [2022-11-01](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2022.11.01-Curb) - **Querying spatially, validating your implementations, technical learnings, USDOT SMART grant** w/ DC DDOT
 - 2022-11-15 - Cancelled for Board Meeting for OMF members and [CoMotion](https://comotionla.com/program-2022)
-- [2022-11-29](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2022.11.29-Curb) - TBD
+- 2022-11-29 - Cancelled for holidays and prep for year end meeting
+- [2022-12-13](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2022.12.13-Curb) - TBD
 
 # Steering Committee
 
