@@ -1,0 +1,50 @@
+### Web Conference - Curb Working Group
+ 
+* Every other week Tuesday call at 9am PT, 12pm ET, 5/6pm CET
+
+## Conference Call Info
+
+**Meeting ID:** 898 5980 7668 - Passcode 320307  
+https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
+
+**One tap mobile:** +13126266799,,89859807668#,,,,*320307# US (New York)
+
+**Dial by phone:** +1 929 436 2866 (US) ([Find your local number](https://zoom.us/u/aeJWJsuC2b))
+
+## **Agenda**
+
+**Main Topics**
+
+Announcements
+
+- WXDz 4.2 approved
+- WG meeting Dec 27 cancelled, back on Jan 10 for a look to next CDS release
+
+2023 Next CDS Release w/ Vianova and Bellevue, WA
+
+1. Welcome - Jacob Larson, City of Omaha, Parking and Mobility
+1. 10 min presentation: Vianova, Thibault Castagne, Founder/CEO
+1. 10 min presentation: Bellevue Washington, Chris Iverson. 
+   - Bellevue’s Curb Management Plan: In recent years, Bellevue WA has been on the leading edge to test curb pilots and technologies, but the city does not have a legacy curb management or parking program. Bellevue is now developing a Curb Management Plan, which is setting a broad policy and planning framework for curb space in the city’s rapidly growing areas.
+1. 2023 CDS Release - What would the next release be? What do you need?
+   - MDS connections, like WZDx, Car share, on street bike/scooter docks, trip start/end point overlap
+   - Include other curb area adjacent elements that facilitate or impede curb transactions: trees, utility box, bench, ramp, art, bike rack, planter, meter pay stations, signal cabinets, scooter parking.
+   - EV Charging in spec - possible now, but more robust.    
+   - Open Issues to Review. Open your own.
+
+## **Organizers**
+
+- Hosts: Jacob Larson, City of Omaha, Parking and Mobility
+- Note Taker: John Good, Ford AV
+- Facilitator: Jacob Larson, City of Omaha, Parking and Mobility
+- Outreach: Michael Schnuerle, OMF
+
+## **Recap**
+
+- X Attendees 
+- Meeting Recording - Passcode: ``
+- [OMF Slide Presentation]()
+
+## **Notes**
+
+...
