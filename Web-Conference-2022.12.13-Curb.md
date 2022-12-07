@@ -17,7 +17,7 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 
 Announcements
 
-- WXDz 4.2 approved
+- [WZDx 4.2 approved](https://github.com/usdot-jpo-ode/wzdx/blob/feature/cds/spec-content/objects/CdsCurbZonesReference.md)
 - WG meeting Dec 27 cancelled, back on Jan 10 for a look to next CDS release
 
 2023 Next CDS Release w/ Vianova and Bellevue, WA
@@ -27,10 +27,10 @@ Announcements
 1. 10 min presentation: Bellevue Washington, Chris Iverson. 
    - Bellevue’s Curb Management Plan: In recent years, Bellevue WA has been on the leading edge to test curb pilots and technologies, but the city does not have a legacy curb management or parking program. Bellevue is now developing a Curb Management Plan, which is setting a broad policy and planning framework for curb space in the city’s rapidly growing areas.
 1. 2023 CDS Release - What would the next release be? What do you need?
-   - MDS connections, like WZDx, Car share, on street bike/scooter docks, trip start/end point overlap
+   - [MDS connections](https://github.com/openmobilityfoundation/curb-data-specification/issues/17), like [WZDx](https://github.com/openmobilityfoundation/curb-data-specification/issues/74), [car share](https://github.com/openmobilityfoundation/mobility-data-specification/blob/feature-modes-2/modes/car-share.md#mobility-data-specification-car-share) [support](https://github.com/openmobilityfoundation/curb-data-specification/issues/98), on street bike/scooter docks, trip start/end point overlap
    - Include other curb area adjacent elements that facilitate or impede curb transactions: trees, utility box, bench, ramp, art, bike rack, planter, meter pay stations, signal cabinets, scooter parking.
-   - EV Charging in spec - possible now, but more robust.    
-   - Open Issues to Review. Open your own.
+   - EV Charging in spec - possible now in a limited, but more details, like properties, status Active/Charging/Inactive, reliability, uptime, involve utility companies and fleets/TNCs/private user groups    
+   - [Open Issues](https://github.com/openmobilityfoundation/curb-data-specification/issues) to Review. [Open your own](https://github.com/openmobilityfoundation/curb-data-specification/issues/new/choose).
 
 ## **Organizers**
 
