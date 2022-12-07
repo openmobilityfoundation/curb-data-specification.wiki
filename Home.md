@@ -87,6 +87,7 @@ Private Sector:
 1. [Google Maps](https://www.sidewalklabs.com/products/pebble) - New York, NY, USA
 1. [Smarking](https://www.smarking.com/) - San Francisco, CA, USA
 1. [DataGovs](https://datagovs.com/) - Miami, FL, USA
+1. [GridMatrix](https://www.gridmatrix.com/) - San Francisco, CA, USA
 
 If you'd like to add your name to the list, please [let us know](https://www.openmobilityfoundation.org/get-in-touch/).  
 
