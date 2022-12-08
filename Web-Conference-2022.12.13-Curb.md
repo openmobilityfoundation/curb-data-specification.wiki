@@ -24,6 +24,7 @@ Announcements
 
 1. Welcome - Jacob Larson, City of Omaha, Parking and Mobility
 1. 10 min presentation: Vianova, Thibault Castagne, Founder/CEO
+   - leveraging telematics data to provide Paris with curbside usage analytics and city freight traffic flows
 1. 10 min presentation: Bellevue Washington, Chris Iverson. 
    - Bellevue’s Curb Management Plan: In recent years, Bellevue WA has been on the leading edge to test curb pilots and technologies, but the city does not have a legacy curb management or parking program. Bellevue is now developing a Curb Management Plan, which is setting a broad policy and planning framework for curb space in the city’s rapidly growing areas.
 1. 2023 CDS Release - What would the next release be? What do you need?
