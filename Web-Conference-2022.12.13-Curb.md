@@ -17,8 +17,8 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 
 Announcements
 
-- [WZDx 4.2 approved](https://github.com/usdot-jpo-ode/wzdx/blob/feature/cds/spec-content/objects/CdsCurbZonesReference.md)
-- WG meeting Dec 27 cancelled, back on Jan 10 for a look to next CDS release
+- USDOT [WZDx 4.2 approved](https://github.com/usdot-jpo-ode/wzdx/blob/feature/cds/spec-content/objects/CdsCurbZonesReference.md) with CDS referenced
+- WG meeting Dec 27 cancelled, back on Jan 10 for a look deeper into to next CDS release
 - Call for nominations for new Curb WGSC members soon, open to any OMF member organization
 
 2023 Next CDS Release w/ Vianova and Bellevue, WA
