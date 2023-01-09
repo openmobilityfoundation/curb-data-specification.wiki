@@ -46,6 +46,7 @@ Announcements
 - 32 Attendees 
 - [Meeting Recording](https://us02web.zoom.us/rec/share/_9Hi2GNsVrvb1pj3EUNX8AxtQn8Jz9U2T2221HiyISDpe1Gy53QcTa_Y1hE21KAZ.255_6wnxTzVzY0hR) - Passcode: `m1FD#6sY`
 - [OMF Slide Presentation](https://docs.google.com/presentation/d/1p7kVBhVJY_DfFpfX-JvofWxv_sRmGPV6rVyathA_fKE/edit?usp=sharing)
+- [Bellevue’s Curb Management Plan](https://drive.google.com/file/d/1Y95y7ur1WccQh2PKLZFLnV4wMTP_isKD/view?usp=share_link)
 
 ## **Notes**
 
