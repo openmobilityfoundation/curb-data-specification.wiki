@@ -37,7 +37,7 @@ Implementation Progress and Evolution of CDS
 
 - X Attendees 
 - Meeting Recording - Passcode: ``
-- OMF Slide Presentation
+- [OMF Slide Presentation](https://docs.google.com/presentation/d/1iQTV2h7cRiHh7BypUHmUcYoPPeVMCSK2X-Rw2XQSzas/edit?usp=sharing)
 
 ## **Notes**
 
