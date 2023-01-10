@@ -17,7 +17,7 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 
 Announcements
 
-- Call for nominations for Curb WGSC members, open to any OMF member organization
+- Call for nominations for Curb WGSC members. Open to any OMF member organization. Closes Friday. Check email.
 
 Implementation Progress and Evolution of CDS
 
