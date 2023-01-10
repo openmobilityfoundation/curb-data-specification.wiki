@@ -35,8 +35,8 @@ Implementation Progress and Evolution of CDS
 
 ## **Recap**
 
-- X Attendees 
-- Meeting Recording - Passcode: ``
+- 34 Attendees 
+- [Meeting Recording](https://us02web.zoom.us/rec/share/LpM-oyS47dG3F5fh8RM454u5SJujhWJaodxNUvm6aUBnWM91ILyRijMJYbKGFwd_.pmItkhnmcjYz01CN) - Passcode: `4A9^RH8Y`
 - [OMF Slide Presentation](https://docs.google.com/presentation/d/1iQTV2h7cRiHh7BypUHmUcYoPPeVMCSK2X-Rw2XQSzas/edit?usp=sharing)
 
 ## **Notes**
