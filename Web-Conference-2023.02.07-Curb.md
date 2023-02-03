@@ -18,8 +18,12 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 City Data Policy w/ Oakland and Populus
 
 1. Welcome - Jacob Larson, City of Omaha, Parking and Mobility
-1. Oakland Presentation on city data policy work for CDS - Kerby Olsen, City of Oakland
-1. Populus Presentation on data policy - Eliot Mueting, Populus
+1. City Data Policy
+   1. Oakland Presentation on city data policy work for CDS - Kerby Olsen, City of Oakland
+      1. [Oakland Smart Loading Zones](http://oakland.legistar.com/gateway.aspx?M=F&ID=a5b4e6d6-c159-4cca-a414-790436b6441a.pdf) (GovTech Blog)
+      1. [Council Program Report](http://oakland.legistar.com/gateway.aspx?M=F&ID=e0d4d0fe-ec81-45f6-be34-67bf10464e99.pdf) (PDF)
+   1. Populus Presentation on data policy - Eliot Mueting, Populus
+      1. [Populus blog](https://www.populus.ai/latest-news/oakland-california-approves-new-smart-loading-zones)
 1. Open Discussion
 
 ## **Organizers**
