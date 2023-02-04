@@ -41,4 +41,6 @@ City Data Policy w/ Oakland and Populus
 
 ## **Notes**
 
-...
+Oakland Intro:
+
+- OakDOT is excited to join the OMF to help shape the future of curb management. OakDOT’s New Mobility Supervisor, Kerby Olsen, will be the primary representative to the OMF. OakDOT is a six year old Department that has been a national leader in both transportation equity and innovation.
