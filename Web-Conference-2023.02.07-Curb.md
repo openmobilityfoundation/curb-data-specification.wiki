@@ -37,7 +37,7 @@ City Data Policy w/ Oakland and Populus
 
 - X Attendees 
 - Meeting Recording - Passcode: ``
-- OMF Slide Presentation
+- [OMF Slide Presentation](https://docs.google.com/presentation/d/1zOmpbBSqvlfu-V_w44JbaSS6YEUUuchtsIREtleu7_g/edit?usp=sharing)
 
 ## **Notes**
 
