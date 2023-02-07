@@ -29,7 +29,7 @@ City Data Policy w/ Oakland and Populus
 ## **Organizers**
 
 - Hosts: Jacob Larson, City of Omaha, Parking and Mobility
-- Note Taker: TBD
+- Note Taker: Elias Khoury, City of San Jose
 - Facilitator: Michael Schnuerle, OMF
 - Outreach: Michael Schnuerle, OMF
 
