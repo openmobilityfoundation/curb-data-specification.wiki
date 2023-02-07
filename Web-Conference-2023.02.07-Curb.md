@@ -35,8 +35,8 @@ City Data Policy w/ Oakland and Populus
 
 ## **Recap**
 
-- X Attendees 
-- Meeting Recording - Passcode: ``
+- 41 Attendees 
+- [Meeting Recording](https://us02web.zoom.us/rec/share/0I6PgTY8rF0TyrH-oFbPpjKJ_mwRTpvYLrVvSXRzpIN3oNCbUwTlUO8Vh_Y7-L_8.AZcPp006auogqU-4) - Passcode: `KW=Ox#7#`
 - [OMF Slide Presentation](https://docs.google.com/presentation/d/1zOmpbBSqvlfu-V_w44JbaSS6YEUUuchtsIREtleu7_g/edit?usp=sharing)
 
 ## **Notes**
