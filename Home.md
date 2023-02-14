@@ -148,18 +148,24 @@ To be an official user of CDS globally you will need to create a recognized [Dat
 
 | Name | Organization | Sector | Role | Elected Date |
 |---|---|---|---|---|
-| [Tomas Carranza](https://github.com/tomcarr178) | LADOT | _Public_ | Member | 2021-11-18 |
-| [Henry Espinosa](https://github.com/henryespinosa) | Miami Parking Authority | _Public_ | Member | 2021-11-18 |
-| Michael Danko | Passport Labs, Inc | Private | Member | 2021-11-18 |
-| John Good | Ford AV | Private | Member | 2021-11-18 |
-| [Brian Hamlin](https://github.com/bhamlinSDOT) | Seattle Department of Transportation | _Public_ | Member | 2021-11-18 |
-| [Elias Khoury](https://github.com/alkhoury-elias) | City of San Jose | _Public_ | Member | 2021-11-18 |
-| [Jacob Larson](https://github.com/jlarsonOmahaNE) | City of Omaha, Parking and Mobility | _Public_ | **Chair** | 2021-11-18 |
-| Harris Lummis | Automotus | Private | Member | 2021-11-18 |
-| [Eric Mai](https://github.com/BigIdeas) | Lacuna Technologies | Private | Member | 2021-11-18 |
-| [Marisa Mangan](https://github.com/marisamangan) | SANDAG | _Public_ | **Chair** | 2021-11-18 |
-| Eliot Mueting | Populus | Private | Member | 2021-11-18 |
-| [Kenya Wheeler](https://github.com/kenyaw) | San Francisco MTA | _Public_ | Member | 2021-11-18 |
+| Nathan Berry | Passport Labs, Inc | Private | Member | 2023-02-13 |
+| Pierre Bouffort | Blue Systems | Private | Member | 2023-02-13 |
+| [Tomas Carranza](https://github.com/tomcarr178) | LADOT | _Public_ | Member | 2023-02-13 |
+| Dillon Cruz | Google | Private | Member | 2023-02-13 |
+| Ahmed Darrat | INRIX | Private | Member | 2023-02-13 |
+| [Henry Espinosa](https://github.com/henryespinosa) | Miami Parking Authority | _Public_ | Member | 2023-02-13 |
+| John Good | Ford AV | Private | Member | 2023-02-13 |
+| [Brian Hamlin](https://github.com/bhamlinSDOT) | Seattle Department of Transportation | _Public_ | Member | 2023-02-13 |
+| [Elias Khoury](https://github.com/alkhoury-elias) | City of San Jose | _Public_ | Member | 2023-02-13 |
+| [Jacob Larson](https://github.com/jlarsonOmahaNE) | City of Omaha, Parking and Mobility | _Public_ | Member | 2023-02-13 |
+| [Eric Mai](https://github.com/BigIdeas) | Lacuna Technologies | Private | Member | 2023-02-13 |
+| Jacob Malleau | CurbIQ | Private | Member | 2023-02-13 |
+| Eliot Mueting | Populus | Private | Member | 2023-02-13 |
+| Christopher Perry | Umojo | Private | Member | 2023-02-13 |
+| Matty Schaefer | VADE Group, Inc | Private | Member | 2023-02-13 |
+| Krute Singa | Metropolitan Transportation Commission (MTC) | _Public_ | Member | 2023-02-13 |
+| Roamy Valera | Automotus | Private | Member | 2023-02-13 |
+| [Kenya Wheeler](https://github.com/kenyaw) | San Francisco MTA | _Public_ | Member | 2023-02-13 |
 
 # Summary
 
