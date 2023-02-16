@@ -143,6 +143,7 @@ To be an official user of CDS globally you will need to create a recognized [Dat
 - [2022-12-13](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2022.12.13-Curb) - **2023 Next CDS Release** w/ Vianova and Bellevue, WA
 - [2023-01-10](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2023.01.10-Curb) - **Implementation Progress** and Evolution of CDS w/ Omaha
 - [2023-02-07](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2023.02.07-Curb) - **City Data Policy** w/ Oakland and Populus
+- 2023-02-21 - CANCELLED for OMF Member Curb Demo Day, US Holiday, MDS 2.0 release candidate focus
 
 # Steering Committee
 
