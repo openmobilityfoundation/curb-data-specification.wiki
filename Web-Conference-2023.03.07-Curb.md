@@ -38,12 +38,12 @@ City Data Policy w/ Oakland and Populus
 
 **Omaha**
 
-Ohama CDS Curbs API public endpoints:
+Omaha CDS Curbs API public endpoints:
 - https://api.parkomaha.com/cds/v1/curbs/areas 
 - https://api.parkomaha.com/cds/v1/curbs/policies 
 - https://api.parkomaha.com/cds/v1/curbs/zones 
 
-- Collecting Events now, working on Metrics
+Omaha is already collecting Events now, working on Metrics
 
 **Seattle**
 
@@ -62,3 +62,21 @@ LADOT doesn’t have direct ability to manage on street parking
 **Philadelphia**
 
 - Is collectively getting CDS Event data with Pebble. 20+ zones, 4K events so far. - Christopher Shelley, Philly
+
+**Metrics**
+
+Is sessions in Metrics tied to CDS Spaces, or is that language a holdover and general description of what's happening?
+
+**GPS**
+
+How are people handling GPS alignment with CDS and fleet vehicles?
+- Built so that operators would send along extra data and know what zone they are in, or cameras/sensors know already 
+- Can include CDS Areas to include streets and capture double parking for large areas
+
+**OpenStreetMap**
+
+Vade brings up using OSM to define road structure. Cities can go edit OSM to get accurate alignment and data.
+
+- [open source OSM segment definitions](https://trivisonno.github.io/cycleway-stats/crosssection.html?id=531653979)
+- [interactive map example of OSM segments in a city](https://trivisonno.github.io/cycleway-stats/map.html#jefferson-county-1804288)
+- [open source project](https://github.com/trivisonno/cycleway-stats)
