@@ -56,7 +56,7 @@ Subscribe to the OMF Public Calendar to keep up with the latest meeting invites 
 During the creation of CDS the OMF has had active public participation from 160+ individuals from 70+ public agencies, curb users, and technology companies, many of which are planning to deploy the specification in curb pilots around the globe. Here is a list of organizations we know using CDS, developing for CDS, or planning to use CDS in the near term:
 
 Public Sector:
-1. Seattle, WA, USA (PBOT)
+1. Seattle, WA, USA (SDOT)
 1. Omaha, NE, USA (Parking and Mobility)
 1. San Francisco, CA, USA (SFMTA)
 1. Philadelphia, PA, USA
