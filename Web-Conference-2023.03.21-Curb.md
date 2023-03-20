@@ -20,6 +20,7 @@ EV Charging and CDS Rates
 1. OpenPlans
 1. Atlas - EV charging
 1. Charging and Fueling Infrastructure (CFI) Discretionary Grant [Program](https://highways.dot.gov/newsroom/biden-harris-administration-announces-latest-steps-deliver-national-network-convenient) and OCPI
+   1. [Meeting Registration](https://driveelectric.gov/webinars/#cfi-webinar) March 21 or 22 -  Webinar to share information and answer questions about the Notice of Funding Opportunity (NOFO) for the Charging and Fueling Infrastructure Discretionary Grant Program (CFI).
 1. Discuss [INRIX rates](https://github.com/openmobilityfoundation/curb-data-specification/issues/113) Issue
 
 ## **Organizers**
