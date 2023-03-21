@@ -17,6 +17,8 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 
 EV Charging and CDS Rates
 
+_Announcement_: [USDOT SMART Grant OMF Recipients](https://www.openmobilityfoundation.org/fy2022-smart-grant-recipients/)
+
 1. OpenPlans - [Curb the Chaos](https://www.openplans.org/curbthechaos)
 1. Atlas - [EV Charging Use Data Specification](https://github.com/AtlasPublicPolicy/charging-use-spec)
 1. Charging and Fueling Infrastructure (CFI) Discretionary Grant [Program](https://highways.dot.gov/newsroom/biden-harris-administration-announces-latest-steps-deliver-national-network-convenient) and OCPI
