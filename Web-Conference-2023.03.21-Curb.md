@@ -34,9 +34,9 @@ _Announcement_: [USDOT SMART Grant OMF Recipients](https://www.openmobilityfound
 
 ## **Recap**
 
-- X Attendees 
-- [Meeting Recording]() - Passcode: ``
-- [OMF Slide Presentation]()
+- 45 Attendees 
+- [Meeting Recording](https://us02web.zoom.us/rec/share/JCv4gIjcWzWHk-VJQK_JFfVYCaV1qaIFABiAvs2tmIlkErMA1lRz3zPd1h2Q2EB-.Hn2xqGDH0F_vCWdN) - Passcode: `$HO#?D69`
+- [OMF Slide Presentation](https://docs.google.com/presentation/d/1Ygmt8knYVQ5k5BIW9Y0ZW1VOMk9PKCt_OGC_zD0oWjU/edit?usp=sharing)
 
 ## **Notes**
 
