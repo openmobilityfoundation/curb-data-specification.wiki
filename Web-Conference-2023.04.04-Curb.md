@@ -22,7 +22,7 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 ## **Organizers**
 
 - Hosts: Jacob Larson, City of Omaha, Parking and Mobility
-- Note Taker: TBD
+- Note Taker: Eric Mai
 - Facilitator: Jacob Larson, City of Omaha, Parking and Mobility
 - Outreach: Michael Schnuerle, OMF
 
