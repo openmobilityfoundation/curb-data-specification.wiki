@@ -15,6 +15,9 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 
 **Main Topics**
 
+- Curb related elements (EVs, parking assets, mobility hubs, etc)
+- User classes discussion
+- Cross over of adjacent elements and user classes
 
 ## **Organizers**
 
