@@ -29,8 +29,8 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 
 ## **Recap**
 
-- 
-- [Meeting Recording](https://us02web.zoom.us/rec/share/Mpl07tcOgxVjEMHA5UbYZLF1nykEEhjOisJ_8oCoVKXXHBTyGFZTHeNavrOZCT0a.-wElRZMBBVyrJqEa) passcode: ( @3mr.XfK )
+- 36 attendees
+- [Meeting Recording](https://us02web.zoom.us/rec/share/Mpl07tcOgxVjEMHA5UbYZLF1nykEEhjOisJ_8oCoVKXXHBTyGFZTHeNavrOZCT0a.-wElRZMBBVyrJqEa) passcode: `@3mr.XfK`
 - [OMF Slide Presentation](https://docs.google.com/presentation/d/1vdAdfTjwUzXBONQhI3P4bF4ardSe8P6SZ4tqmawdzr8/edit#slide=id.g502fa6f16e_1_534)
 
 ## **Notes**
