@@ -15,8 +15,11 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 
 **Main Topics**
 
-- ESRI Presentation
-- University of Washington Presentation
+- ESRI Presentation - Mike Dagle, ESRI
+   - The Solutions documentation and how ArcGIS users can deploy is here: https://doc.arcgis.com/en/arcgis-solutions/latest/reference/introduction-to-curb-regulation-management.htm
+   - We mention CDS in our configure doc, here: https://doc.arcgis.com/en/arcgis-solutions/latest/reference/configure-curb-regulation-management.htm
+   - A short video showings the Solution’s capabilities: https://mediaspace.esri.com/media/t/1_civk6mcv
+- University of Washington Presentation - Wei Cheng from University of Washington and Las Vegas
 - Open discussion
 
 ## **Organizers**
