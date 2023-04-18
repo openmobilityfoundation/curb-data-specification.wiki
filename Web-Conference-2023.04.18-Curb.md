@@ -40,4 +40,8 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 
 ## **Notes**
 
+- 39 attendees
+- [Meeting Recording](https://us02web.zoom.us/rec/share/yFC0ezVEnCUM4lIzgjquWfUoIYNMpqWq0LqDdCtUlKMVHIzhYcvCAG4s4MpB6xIY.OSBo_8vScVIB0VSr) password `e1&Vg#vX`
+- [Slides](https://docs.google.com/presentation/d/1nlx6fyTIaGHd-C0WWmfatw0fRqxdDsv_9NWwRCLseE8/edit?usp=sharing)
+
 ...
