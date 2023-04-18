@@ -13,6 +13,11 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 
 ## **Agenda**
 
+**OMF Announcements**
+
+- SMART Grant: https://www.openmobilityfoundation.org/fy2022-smart-grant-recipients/
+- OMF Conference calendar: https://www.openmobilityfoundation.org/omf-2023-conference-calendar/
+
 **Main Topics**
 
 - ESRI Presentation - Mike Dagle, ESRI
