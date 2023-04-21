@@ -46,15 +46,15 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 #### SMART Grant
 - The OMF cohort of cities will be working together on curb related projects. This work will directly inform development of the next version of CDS.
 #### 2023 OMF Conference and Event Calendar
-- OMF staff and member will be attending many conferences in the upcoming year. Please check out the [Conference and Event Calendar] (https://www.openmobilityfoundation.org/omf-2023-conference-calendar/) to try and meet up!
+- OMF staff and members will be attending many conferences in the upcoming year. Please check out the [Conference and Event Calendar](https://www.openmobilityfoundation.org/omf-2023-conference-calendar/) to try and meet up!
 
 ### ESRI Presentation - Mike Dagle
 - Product is an ArcGIS solution – bridging in-house tools with use cases 
 - Request driven from users to map curb regulations 
 - Language of solution borrows heavily from CDS, CDS was the starting point for this development
 - Mike provided a demo of the tool:
-  - tool allows users to define curb zones and connect curb spaces with templates of curb regulations/policies
-  - curb zones are modeled as polylines but the tool has a built to option to transform polylines into polygons which is a GIS requirement
+  - tool allows users to define curb zones and connect curb zones with templates of curb regulations/policies
+  - curb zones are modeled as polylines but the tool has built an option to transform polylines into polygons which is a CDS requirement
   - tool has an export to JSON feature but will still require ETL to fully sync with a CDS compliant spec
   - validation component confirms each curb zone has a policy
   - curb regulation viewer is a webmap tool that showcases policies and curb zones and is filterable 
@@ -66,7 +66,7 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 
 ### University of Washington Presentation - Wei Cheng
 - Smart Curb Project developed by Wei Cheng - Parking Inventory/Asset Management, Occupancy Tracking and Navigation
-- Application uses dash cam footage to collect street signs and builds a curbside parking database using (will use CDS going forward)
+- Application uses dash cam footage to collect street signs and builds a curbside parking database (will use CDS going forward)
 - App has a live view which allows a user to input their arrival address, date, and time and will provide users with the information they need to make a parking decision
 - This program helps users determine if they can park legally. User can take a photo of the nearby parking sign, upload to database, and the app lets the user know what the sign/regulations are
 - App also has a turn by turn parking navigation tool
@@ -75,7 +75,7 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
     - Not yet
 
 ### Wrap Up
-- Jacob closed the meeting out and described all the ways people can get involved with CDS
+- Jacob (Omaha) closed the meeting out and described all the ways people can get involved with CDS
 
 
 ...
