@@ -65,6 +65,17 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
     - JSON is a core tool and GEOJSON is not included. Users will need to perform ETL
 
 ### University of Washington Presentation - Wei Cheng
+- Smart Curb Project developed by Wei Cheng - Parking Inventory/Asset Management, Occupancy Tracking and Navigation
+- Application uses dash cam footage to collect street signs and builds a curbside parking database using (will use CDS going forward)
+- App has a live view which allows a user to input their arrival address, date, and time and will provide users with the information they need to make a parking decision
+- This program helps users determine if they can park legally. User can take a photo of the nearby parking sign, upload to database, and the app lets the user know what the sign/regulations are
+- App also has a turn by turn parking navigation tool
+- Questions
+  - Does the app show what the cost of parking will be at the destination?
+    - Not yet
+
+### Wrap Up
+- Jacob closed the meeting out and described all the ways people can get involved with CDS
 
 
 ...
