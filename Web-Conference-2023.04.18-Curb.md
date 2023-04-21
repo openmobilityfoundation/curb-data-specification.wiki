@@ -34,14 +34,37 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 - Facilitator: Jacob Larson, City of Omaha, Parking and Mobility
 - Outreach: Michael Schnuerle, OMF
 
-## **Action Items**
-
-1. ...
-
-## **Notes**
+## **Recap**
 
 - 39 attendees
 - [Meeting Recording](https://us02web.zoom.us/rec/share/yFC0ezVEnCUM4lIzgjquWfUoIYNMpqWq0LqDdCtUlKMVHIzhYcvCAG4s4MpB6xIY.OSBo_8vScVIB0VSr) password `e1&Vg#vX`
 - [Slides](https://docs.google.com/presentation/d/1nlx6fyTIaGHd-C0WWmfatw0fRqxdDsv_9NWwRCLseE8/edit?usp=sharing)
+
+
+## **Notes**
+### Announcements
+#### SMART Grant
+- The OMF cohort of cities will be working together on curb related projects. This work will directly inform development of the next version of CDS.
+#### 2023 OMF Conference and Event Calendar
+- OMF staff and member will be attending many conferences in the upcoming year. Please check out the [Conference and Event Calendar] (https://www.openmobilityfoundation.org/omf-2023-conference-calendar/) to try and meet up!
+
+### ESRI Presentation - Mike Dagle
+- Product is an ArcGIS solution – bridging in-house tools with use cases 
+- Request driven from users to map curb regulations 
+- Language of solution borrows heavily from CDS, CDS was the starting point for this development
+- Mike provided a demo of the tool:
+  - tool allows users to define curb zones and connect curb spaces with templates of curb regulations/policies
+  - curb zones are modeled as polylines but the tool has a built to option to transform polylines into polygons which is a GIS requirement
+  - tool has an export to JSON feature but will still require ETL to fully sync with a CDS compliant spec
+  - validation component confirms each curb zone has a policy
+  - curb regulation viewer is a webmap tool that showcases policies and curb zones and is filterable 
+- Questions
+  - Kerby (Oakland) - what is the pricing?
+    - The solution does not have an added cost, it is included with the licensed software
+  - Michael (OMF) - Is JSON output a CDS curbs endpoint feed/format?
+    - JSON is a core tool and GEOJSON is not included. Users will need to perform ETL
+
+### University of Washington Presentation - Wei Cheng
+
 
 ...
