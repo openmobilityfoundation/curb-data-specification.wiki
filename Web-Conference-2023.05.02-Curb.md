@@ -12,11 +12,10 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 **Dial by phone:** +1 929 436 2866 (US) ([Find your local number](https://zoom.us/u/aeJWJsuC2b))
 
 ## **Agenda**
+
 **Main Topics**
+
 - Electric Vehicle Charging Specs
-
-
-
 
 ## **Organizers**
 
@@ -27,7 +26,10 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 
 ## **Recap**
 
-
+- 36 Attendees
+- [Slides](https://docs.google.com/presentation/d/1GTV86oRtwGRTbZAsTQxZg1FTtjgpzQ2D5FewhQm9pTQ/edit?usp=sharing)
+- [Recording](https://us02web.zoom.us/rec/share/0JnJta3pmeiv3zLOIwW0rOAOpxZJNlxzH9CceRFeklST7HgU_DKjo627fDmeE_yn._okUnSTqgW1ODwmO) - Password `9p9%wfX0`
 
 ## **Notes**
 
+...
