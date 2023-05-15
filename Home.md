@@ -150,6 +150,8 @@ To be an official user of CDS globally you will need to create a recognized [Dat
 - [2023-04-04](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2023.04.04-Curb) - **Evolving CDS, curb references**
 - [2023-04-18](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2023.04.18-Curb) - **Use case presentations**
 - [2023-05-02](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2023.05.02-Curb) - **EV Charging Specs**
+- 2023-05-16 - CANCELLED
+- 2023-05-30 - 
 
 # Steering Committee
 
