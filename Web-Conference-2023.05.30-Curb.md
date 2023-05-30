@@ -26,8 +26,13 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 
 ## **Recap**
 
+- [Slide Presentation](https://docs.google.com/presentation/d/1_t_yR-gwO9_rw-D-pa5Y8-pW36_V1wcyxiw6UOD8upc/edit?usp=sharing)
+- Recording
+
+## **Action Items**
+
+...
 
 ## **Notes**
 
-
-**Wrap Up**
+...
