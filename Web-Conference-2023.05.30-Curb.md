@@ -26,8 +26,9 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 
 ## **Recap**
 
+- 33 Attendees
 - [Slide Presentation](https://docs.google.com/presentation/d/1_t_yR-gwO9_rw-D-pa5Y8-pW36_V1wcyxiw6UOD8upc/edit?usp=sharing)
-- Recording
+- [Recording](https://us02web.zoom.us/rec/share/juhXWH7_wVMp2nUlMdqdCG5-ABjR4A1Zwb-6vWaIkwodsUH1q8BOEarkycZLdm8q.2UQmJoUq8x0Y3aXt): password `^usq1TBM`
 
 ## **Action Items**
 
