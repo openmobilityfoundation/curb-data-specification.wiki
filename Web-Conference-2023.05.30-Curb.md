@@ -68,9 +68,9 @@ Ahmed started the presentation by describing INRIX’s work related to the curb 
 
 **On-going Data Collection:** through proactive partnerships, reactive public data monitoring, and street level and aerial imagery.
 
-**Ground Truth Testing: **utilizes over 100 testers in 125 cities.  Periodic testing is performed depending on service level agreements.  Test coverage and data attribution and prediction accuracy.  Utilize occupancy measurements to feed predictive models.
+**Ground Truth Testing:** utilizes over 100 testers in 125 cities.  Periodic testing is performed depending on service level agreements.  Test coverage and data attribution and prediction accuracy.  Utilize occupancy measurements to feed predictive models.
 
-**Customer Delivery: **manual data input is written to the database.  Data science models delivering availability and occupancy for the next 7 days in 15-minute bins.  Scripts to export to CDS.
+**Customer Delivery:** manual data input is written to the database.  Data science models delivering availability and occupancy for the next 7 days in 15-minute bins.  Scripts to export to CDS.
 
 Ahmed opened it up for questions, but there were no questions asked.
 
