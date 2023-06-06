@@ -163,7 +163,7 @@ To be an official user of CDS globally you will need to create a recognized [Dat
 | Dillon Cruz | Google | Private | Member | 2023-02-13 |
 | [Ahmed Darrat](https://github.com/aydarrat) | INRIX | Private | Member | 2023-02-13 |
 | [Henry Espinosa](https://github.com/henryespinosa) | Miami Parking Authority | _Public_ | Member | 2023-02-13 |
-| John Good | Ford AV | Private | Member | 2023-02-13 |
+| John Good | Ford Next LLC | Private | Member | 2023-02-13 |
 | [Brian Hamlin](https://github.com/bhamlinSDOT) | Seattle Department of Transportation | _Public_ | Member | 2023-02-13 |
 | [Elias Khoury](https://github.com/alkhoury-elias) | City of San Jose | _Public_ | Member | 2023-02-13 |
 | [Jacob Larson](https://github.com/jlarsonOmahaNE) | City of Omaha, Parking and Mobility | _Public_ | Member | 2023-02-13 |
