@@ -148,7 +148,7 @@ To be an official user of CDS globally you will need to create a recognized [Dat
 - [2023-03-07](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2023.03.07-Curb) - **Open house for implementation**
 - [2023-03-21](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2023.03.21-Curb) - **EV Charging and CDS Rates** w/ Atlas EV and INRIX rates
 - [2023-04-04](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2023.04.04-Curb) - **Evolving CDS, curb references**
-- [2023-04-18](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2023.04.18-Curb) - **Use case presentations**
+- [2023-04-18](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2023.04.18-Curb) - **Use case presentations** w/ ESRI
 - [2023-05-02](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2023.05.02-Curb) - **EV Charging Specs**
 - 2023-05-16 - CANCELLED
 - [2023-05-30](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2023.05.30-Curb) - **Working Towards the Next CDS Release**
