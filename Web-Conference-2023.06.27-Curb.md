@@ -15,9 +15,9 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 
 **Main Topics**
 
+- CDS [Roadmap](https://github.com/orgs/openmobilityfoundation/projects/2/views/1) work plan timeline
 - CDS 1.0.1 Patch Release
    - Review [work items](https://github.com/openmobilityfoundation/curb-data-specification/milestones/1.0.1)
-- CDS [Roadmap](https://github.com/orgs/openmobilityfoundation/projects/2/views/1) work plan timeline
 
 ## **Organizers**
 
