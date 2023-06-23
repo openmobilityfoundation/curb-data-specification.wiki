@@ -29,7 +29,7 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 ## **Recap**
 
 - X Attendees
-- [Slide Presentation](https://docs.google.com/presentation/d/1_t_yR-gwO9_rw-D-pa5Y8-pW36_V1wcyxiw6UOD8upc/edit?usp=sharing)
+- [Slide Presentation](https://docs.google.com/presentation/d/1EI_gNq--Agre_APCNGRL896gFiwgVX8GpTtqwK-kXb0/edit?usp=sharing)
 - [Recording](): password `TBD`
 
 ## **Action Items**
