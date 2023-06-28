@@ -22,20 +22,39 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 ## **Organizers**
 
 - Hosts: Jacob Larson, City of Omaha, Parking and Mobility
-- Note Taker: TBD
+- Note Taker: Michael Schnuerle, OMF
 - Facilitator: Michael Schnuerle, OMF
 - Outreach: Michael Schnuerle, OMF
 
 ## **Recap**
 
-- X Attendees
+- 26 Attendees
 - [Slide Presentation](https://docs.google.com/presentation/d/1EI_gNq--Agre_APCNGRL896gFiwgVX8GpTtqwK-kXb0/edit?usp=sharing)
-- [Recording](): password `TBD`
+- [Recording](https://us02web.zoom.us/rec/share/wbUTHjUbIOkvnNkfe-XpQbT9qcS9OhSEj4JnVWMPwepwElelqWQlFqdKBJbOpfjL.iRfonyg5S3JF5Ch3): password `1S?T8p+C`
 
 ## **Action Items**
 
-1. ...
+1. Review the open [CDS 1.0.1 patch release issues](https://github.com/openmobilityfoundation/curb-data-specification/milestones/1.0.1) and leave your comments
+1. Add new issues if you have ideas for changes to CDS in future releases
+1. Need volunteers to help finishing the [OpenAPI schema work](https://github.com/openmobilityfoundation/curb-data-specification/issues/87)
 
 ## **Notes**
 
-...
+Review of CDS Roadmap
+
+- Managed by the steering committee and shows best guess of work happening in CDS
+
+Review of open 1.0.1 issues
+
+- OpenAPI - need volunteers to help finishing the schema work
+- Agreed to keep [maximum fee](https://github.com/openmobilityfoundation/curb-data-specification/issues/116) in patch release
+- Set optional [linestring idea](https://github.com/openmobilityfoundation/curb-data-specification/issues/119) for 1.1 release, need comments
+- Set [currency field](https://github.com/openmobilityfoundation/curb-data-specification/issues/120) for 1.1 since it's not urgent, but comment if you disagree
+- Agreed with keeping other tagged 1.0.1 items in the patch release, need some volunteers to do PRs for this.
+
+EV Electric Vehicle charging spec survey 
+
+- Is there a problem that CDS can solve for cities and companies that is not already solved elsewhere?
+- July 11 - survey kick-off
+- Aug 8 - roundtable discussion of the survey results
+ 
