@@ -15,7 +15,7 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 
 **Main Topics**
 
-- OpenAPI timeline and alignment with SMART grant
+- [OpenAPI timeline](https://github.com/openmobilityfoundation/curb-data-specification/issues/87) and alignment with SMART grant work
 - Aug 8 WG meeting: SMART Grant status and upcoming NOFO in August for second round of stage 1
 - Main topic: [EV Charging Survey](https://docs.google.com/forms/d/e/1FAIpQLSdFYxo0iCGr73Ap6mmmeVFCI6cQGd4NPyemrBIOY_oFJ49UVw/viewform)
    - Skim through questions
