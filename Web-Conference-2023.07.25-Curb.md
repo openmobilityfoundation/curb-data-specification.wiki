@@ -21,6 +21,7 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
    - Skim through questions
    - Commit to getting it to the right people
    - Gather other thoughts from attendees
+   - Aug 22 discussion of results
 - Reminder: [Review and help with 1.0.1 Release](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2023.06.27-Curb#action-items)
 
 ## **Organizers**
