@@ -26,20 +26,22 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 
 ## **Organizers**
 
-- Hosts: Jacob Larson, City of Omaha, Parking and Mobility
-- Note Taker: TBD
+- Hosts: Brian Hamlin, SDOT
+- Note Taker: Michael Schnuerle, OMF
 - Facilitator: Michael Schnuerle, OMF
 - Outreach: Michael Schnuerle, OMF
 
 ## **Recap**
 
-- X Attendees
-- [Slide Presentation](https://docs.google.com/presentation/d/1EI_gNq--Agre_APCNGRL896gFiwgVX8GpTtqwK-kXb0/edit?usp=sharing)
-- [Recording](): password ``
+- 22 Attendees
+- [Recording](https://us02web.zoom.us/rec/share/RAFBii7LJfaNUL4BqFce-aypxKSSJAUwwk_gkaPPycwLDd7YcqkN1b9zz48x8Sm0.nC660VzQLN-EQmMl): password `3E$VA7.N`
 
 ## **Action Items**
 
-1. ...
+1. Take the [EV Charging Survey](https://docs.google.com/forms/d/e/1FAIpQLSdFYxo0iCGr73Ap6mmmeVFCI6cQGd4NPyemrBIOY_oFJ49UVw/viewform) and share with experts and on social media
+1. [Review and help with 1.0.1 Release](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2023.06.27-Curb#action-items)
+1. Leave comments and help with [OpenAPI work](https://github.com/openmobilityfoundation/curb-data-specification/issues/87)
+1. SMART Grant info session for CDS on Aug 8
 
 ## **Notes**
 
