@@ -171,7 +171,6 @@ To be an official user of CDS globally you will need to create a recognized [Dat
 | [Brian Hamlin](https://github.com/bhamlinSDOT) | Seattle Department of Transportation | _Public_ | **Co-Chair** | 2023-02-13 |
 | [Elias Khoury](https://github.com/alkhoury-elias) | City of San Jose | _Public_ | Member | 2023-02-13 |
 | [Jacob Larson](https://github.com/jlarsonOmahaNE) | City of Omaha, Parking and Mobility | _Public_ | **Co-Chair** | 2023-02-13 |
-| [Eric Mai](https://github.com/BigIdeas) | Lacuna Technologies | Private | Member | 2023-02-13 |
 | Jacob Malleau | CurbIQ | Private | Member | 2023-02-13 |
 | Eliot Mueting | Populus | Private | Member | 2023-02-13 |
 | Christopher Perry | Umojo | Private | Member | 2023-02-13 |
