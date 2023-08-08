@@ -46,8 +46,10 @@ The next [Stage 1 USDOT SMART Grant Notice of Funding Opportunity](https://www.t
 
 - x Attendees
 - [OMF Slides](https://docs.google.com/presentation/d/17DZEZjb1p-hoB6Psssxbgmk46-z2j9XxfdWBnZfJQ9w/edit?usp=sharing)
-- Recording - TBD
+- [Recording](https://us02web.zoom.us/rec/share/LsUSTJyplWMgDzBoKuF5cFWcwQyb_YAqgBrXKpDbZnHc0_qGTghZXVdoGJ0Qath9.pdv_HS_kI6SGPeM6) - Password `W??c2Ygb`
 
 ### Notes
 
-...
+1. Read the [USDOT NOFO announcement](https://www.transportation.gov/grants/smart/fy23-smart-stage-1-notice-funding-opportunity-nofo)
+1. Think about your city's problem statement that can be solved using CDS (and/or [MDS](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2023.08.03-(MDS-Working-Group)))
+1. Let [OMF staff](https://www.openmobilityfoundation.org/get-in-touch/) know of your interest in exploring an OMF Collaborative application
