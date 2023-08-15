@@ -1,0 +1,44 @@
+### Web Conference - Curb Working Group
+ 
+* Every other week Tuesday call at 9am PT, 12pm ET, 5/6pm CET
+
+## Conference Call Info
+
+**Meeting ID:** 898 5980 7668 - Passcode 320307  
+https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
+
+**One tap mobile:** +13126266799,,89859807668#,,,,*320307# US (New York)
+
+**Dial by phone:** +1 929 436 2866 (US) ([Find your local number](https://zoom.us/u/aeJWJsuC2b))
+
+## **Agenda**
+
+### Meeting Agenda
+
+[EV Charging Survey](https://docs.google.com/forms/d/e/1FAIpQLSdFYxo0iCGr73Ap6mmmeVFCI6cQGd4NPyemrBIOY_oFJ49UVw/viewform) Results
+
+- Survey results and takeaways
+- Presentations on current EV data sharing details
+- Discussion of your use cases
+- Thoughts from focus group and working group members
+
+## **Organizers**
+
+- Hosts: Jacob Larson, Omaha
+- Note Taker: Michael Schnuerle, OMF
+- Facilitator: Michael Schnuerle, OMF
+- Outreach: Michael Schnuerle, OMF
+
+## Action Items and Decisions
+
+1. ...
+
+## Minutes
+
+- X Attendees
+- [OMF Slides](TBD)
+- [Recording](TBD) - Password ``
+
+### Notes
+
+...
