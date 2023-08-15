@@ -18,14 +18,14 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 [EV Charging Survey](https://docs.google.com/forms/d/e/1FAIpQLSdFYxo0iCGr73Ap6mmmeVFCI6cQGd4NPyemrBIOY_oFJ49UVw/viewform) Results
 
 - Survey results and takeaways
-- Presentations on current EV data sharing details
+- Details on current EV data sharing methods (INRIX, Omaha, ...)
 - Discussion of your use cases
 - Thoughts from focus group and working group members
 
 ## **Organizers**
 
 - Hosts: Jacob Larson, Omaha
-- Note Taker: Michael Schnuerle, OMF
+- Note Taker: Brian Hamlin, SDOT
 - Facilitator: Michael Schnuerle, OMF
 - Outreach: Michael Schnuerle, OMF
 
