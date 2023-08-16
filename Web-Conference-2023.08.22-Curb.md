@@ -21,6 +21,10 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 - Details on current EV data sharing methods (INRIX, Omaha, ...)
 - Discussion of your use cases
 - Thoughts from focus group and working group members
+   - Jacob Larson, Applications Analyst, Park Omaha
+   - Ahmed Darrat, General Manager, Public Sector, INRIX
+   - Michael Bethune, Policy Analyst, City of Pittsburgh - Department of Mobility and Infrastructure
+   - Matt Warfield, New Mobility and Curbside Management Director, Policy and Planning Division, City of Boston Streets Cabinet
 
 ## **Organizers**
 
