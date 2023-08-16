@@ -20,7 +20,7 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 - Survey results and takeaways
 - Details on current EV data sharing methods (INRIX, Omaha, ...)
 - Discussion of your use cases
-- Thoughts from focus group and working group members
+- Thoughts from our Focus Group of survey respondents and steering committee members
    - Jacob Larson, Applications Analyst, Park Omaha
    - Ahmed Darrat, General Manager, Public Sector, INRIX
    - Michael Bethune, Policy Analyst, City of Pittsburgh, Department of Mobility and Infrastructure
