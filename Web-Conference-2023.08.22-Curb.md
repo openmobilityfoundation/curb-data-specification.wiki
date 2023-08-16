@@ -22,6 +22,7 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 - Discussion of your use cases
 - Thoughts from our Focus Group of survey respondents and steering committee members
    - Jacob Larson, Applications Analyst, Park Omaha
+   - Brian Hamlin, Curbside Management Strategic Advisor, Transit and Mobility, City of Seattle, Department of Transportation
    - Ahmed Darrat, General Manager, Public Sector, INRIX
    - Michael Bethune, Policy Analyst, City of Pittsburgh, Department of Mobility and Infrastructure
    - Matt Warfield, New Mobility and Curbside Management Director, Policy and Planning Division, City of Boston Streets Cabinet
@@ -29,7 +30,7 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 ## **Organizers**
 
 - Hosts: Jacob Larson, Omaha
-- Note Taker: Brian Hamlin, SDOT
+- Note Taker: TBD
 - Facilitator: Michael Schnuerle, OMF
 - Outreach: Michael Schnuerle, OMF
 
