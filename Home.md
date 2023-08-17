@@ -68,10 +68,11 @@ Public Sector:
 1. Los Angeles, CA, USA (LADOT)
 1. Pittsburgh, PA, USA (DOMI)
 1. Chicago, IL, USA
+1. London, England
 
 Private Sector:
 
-13. [Populus](https://www.populus.ai/) - San Francisco, CA, USA
+14. [Populus](https://www.populus.ai/) - San Francisco, CA, USA
 1. [Vianova](https://www.vianova.io/) - Paris, France
 1. [Lacuna](https://lacuna.ai/) - Los Angeles, CA, USA
 1. [Automotus](https://www.automotus.co/) - Los Angeles, CA, USA
@@ -92,6 +93,7 @@ Private Sector:
 1. [DataGovs](https://datagovs.com/) - Miami, FL, USA
 1. [GridMatrix](https://www.gridmatrix.com/) - San Francisco, CA, USA
 1. [Numina](https://numina.co/) - Brooklyn, NY, USA
+1. [Y Curb](https://ycurb.azurewebsites.net/) - San Francisco, CA, USA
 
 If you'd like to add your name to the list, please [let us know](https://www.openmobilityfoundation.org/get-in-touch/).  
 
