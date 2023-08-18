@@ -18,7 +18,7 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 [EV Charging Survey](https://docs.google.com/forms/d/e/1FAIpQLSdFYxo0iCGr73Ap6mmmeVFCI6cQGd4NPyemrBIOY_oFJ49UVw/viewform) Results
 
 - Survey results and takeaways
-- Details on current EV data sharing methods (INRIX, Omaha, ...)
+- Details on current EV data sharing methods (INRIX, Omaha, Boston, Seattle)
 - Discussion of your use cases
 - Thoughts from our Focus Group of survey respondents and steering committee members
    - Jacob Larson, Applications Analyst, Park Omaha
@@ -31,7 +31,7 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 
 ## **Organizers**
 
-- Hosts: Jacob Larson, Omaha
+- Hosts: Brian Hamlin, SDOT
 - Note Taker: TBD
 - Facilitator: Michael Schnuerle, OMF
 - Outreach: Michael Schnuerle, OMF
