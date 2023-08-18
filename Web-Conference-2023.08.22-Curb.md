@@ -27,6 +27,7 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
    - Michael Bethune, Policy Analyst, City of Pittsburgh, Department of Mobility and Infrastructure
    - Matt Warfield, New Mobility and Curbside Management Director, Policy and Planning Division, City of Boston Streets Cabinet
    - Kameale C. Terry, CEO, Chargerhelp!
+   - Alan Murphy, Regional Manager, Smart Dublin
 
 ## **Organizers**
 
