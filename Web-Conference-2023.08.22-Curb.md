@@ -42,9 +42,9 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 
 ## Minutes
 
-- X Attendees
-- [OMF Slides](TBD)
-- [Recording](TBD) - Password ``
+- 40 Attendees
+- [OMF Slides](https://docs.google.com/presentation/d/1CT_-7mghHPIutmQLSSvp0ibVojoqKpUqnPIPjG0K9YU/edit?usp=sharing)
+- [Recording](https://us02web.zoom.us/rec/share/CCCfGYswk7jzWw45QOid-nv7L5Z6IVNSOu9KA0b8gtqISiaS0tAbxhLrMnfFBjU.ajoJr-zIdyThV1P6) - Password `dR54.e*Q`
 
 ### Notes
 
