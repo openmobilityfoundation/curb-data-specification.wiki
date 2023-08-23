@@ -32,7 +32,7 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 ## **Organizers**
 
 - Hosts: Brian Hamlin, SDOT
-- Note Taker: TBD
+- Note Taker: Elias Khoury, San Jose
 - Facilitator: Michael Schnuerle, OMF
 - Outreach: Michael Schnuerle, OMF
 
