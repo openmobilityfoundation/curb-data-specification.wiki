@@ -94,6 +94,7 @@ Private Sector:
 1. [GridMatrix](https://www.gridmatrix.com/) - San Francisco, CA, USA
 1. [Numina](https://numina.co/) - Brooklyn, NY, USA
 1. [Y Curb](https://ycurb.azurewebsites.net/) - San Francisco, CA, USA
+1. [INRIX](https://inrix.com/) - Kirkland, WA
 
 If you'd like to add your name to the list, please [let us know](https://www.openmobilityfoundation.org/get-in-touch/).  
 
