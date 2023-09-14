@@ -23,6 +23,7 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
    - EV Charging Decisions
 - Smart Dublin presentation - Smart Dublin and CurbIQ  (10 mins) 
 - Curb Objects - Brian Hamlin, SDOT (30 mins)
+   - [Issue #123](https://github.com/openmobilityfoundation/curb-data-specification/issues/123)
 
 ## **Organizers**
 
