@@ -122,7 +122,7 @@ _"Kicking Chaos from the Kerb"_
     - Food vendor
     - Fire hydrant
 - **Curb object properties**
-    - Each object would have both **basic** and **custom properties in the CDS Curbs API
+    - Each object would have both **basic** and **custom** properties in the CDS Curbs API
     - Standard would include properties such as name, description, and location to the curb
     - Custom properties would support object specific attributes. Examples for signage may be purpose, text, owner.
 - **Curb Objects - Discussion**
