@@ -130,4 +130,4 @@ _"Kicking Chaos from the Kerb"_
    - Linear referencing vs. lat/long?
    - Other objects you would like to see?
    - What are some use cases for having objects standardized?
-   - **Join the discussion in [GitHub issue #123](https://github.com/openmobilityfoundation/curb-data-specification/issues/123)
+   - **Join the discussion in [GitHub issue #123](https://github.com/openmobilityfoundation/curb-data-specification/issues/123)**
