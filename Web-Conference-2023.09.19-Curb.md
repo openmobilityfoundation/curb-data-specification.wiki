@@ -34,17 +34,18 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 
 ## Action Items and Decisions
 
-1. ...
+1. Review [Issue #123](https://github.com/openmobilityfoundation/curb-data-specification/issues/123) and leave your thoughts!
 
 ## Minutes
 
-- X Attendees
+- 32 Attendees
 - [OMF Slides](https://docs.google.com/presentation/d/1Lf0zoaTeFDYTYX3vEx5MAoDZ3QLLjDv2UTplmJSf554/edit?usp=sharing)
-- [Recording](TBD) - Password `...`
+- [Recording](https://us02web.zoom.us/rec/share/ZkN2KdJeY644av0_ePDqvBbhEGZzfqYqFm-cxpX4DbtnruQ0pXlSA9x-6APXPs0J.ZNKYlSaz9QAZGn99) - Password `G.+XIjN5`
 
 ### Notes
 
 #### USDOT SMART Grants
+
 - New cities are included in the OMF CDS SMART Grant Collaborative 2.0
     - Boston
     - DC
@@ -54,6 +55,7 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
     - Pasadena
 
 #### OMF Summit
+
 - WHEN: Wed, Nov 14th, 2023
 - WHERE: CoMotion LA'23
     - Japanese American National Museum
