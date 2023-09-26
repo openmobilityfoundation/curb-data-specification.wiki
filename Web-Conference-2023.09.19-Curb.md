@@ -28,7 +28,7 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 ## **Organizers**
 
 - Hosts: Brian Hamlin, SDOT
-- Note Taker: TBD
+- Note Taker: Michael Danko, Passport
 - Facilitator: Brian Hamlin, SDOT
 - Outreach: Michael Schnuerle, OMF
 
