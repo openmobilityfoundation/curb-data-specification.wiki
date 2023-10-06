@@ -9,6 +9,20 @@
 - OMF Blog CDS Version 1.0 [Release Candidate Announcement](https://www.openmobilityfoundation.org/announcing-curb-data-specification-version-1-0/) and [About CDS Webpage](https://www.openmobilityfoundation.org/about-cds/)
 - Meeting Dates and Notes - [see below](https://github.com/openmobilityfoundation/curb-data-specification/wiki#meeting-agendas)
 
+# Table of Contents
+
+- [Goal](#goal)
+- [Work Products](#work-products)
+- [CDS Releases](#cds-releases)
+- [Meeting Info](#meeting-info)
+- [OMF Public Calendar](#omf-public-calendar)
+- [CDS Users](#cds-users)
+- [Meeting Agendas](#meeting-agendas)
+- [Steering Committee](#steering-committee)
+- [Summary](#summary)
+- [Purpose](#purpose)
+- [Timeline](#timeline)
+
 # Goal
 
 Build tools to help cities better manage and operate their curb space, and support curb management policy experimentation, innovation, and scaling.  Read the [About CDS Page](https://www.openmobilityfoundation.org/about-cds/) and the [Scope of Work](https://docs.google.com/document/d/1yY5pRiiei8seVxXOmcYiqCA7wx7DueeatJnjbZoV3hU/) for full details.
