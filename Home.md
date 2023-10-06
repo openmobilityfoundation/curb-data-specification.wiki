@@ -15,7 +15,6 @@
 - [Work Products](#work-products)
 - [CDS Releases](#cds-releases)
 - [Meeting Info](#meeting-info)
-- [OMF Public Calendar](#omf-public-calendar)
 - [CDS Users](#cds-users)
 - [Meeting Agendas](#meeting-agendas)
 - [Steering Committee](#steering-committee)
@@ -57,7 +56,7 @@ Meetings available for anyone to attend and participate in. Events are listed on
 - Zoom Registration and Join Link: 
 https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 
-# OMF Public Calendar
+## OMF Public Calendar
 
 Subscribe to the OMF Public Calendar to keep up with the latest meeting invites and events.
 
