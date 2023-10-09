@@ -21,8 +21,11 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
    - SMART Grant and Sourcewell Collaborative Procurement
    - OpenAPI Progress
 - Presentation - NYC DOT and GoLocker (10 mins) 
-- Curb Objects Discussion(30 mins)
-   - [Issue #123](https://github.com/openmobilityfoundation/curb-data-specification/issues/123)
+- Curb Objects Discussion(30 mins): [Issue #123](https://github.com/openmobilityfoundation/curb-data-specification/issues/123)
+   1. Types of objects and why
+   1. Aggregation of object layers
+   1. Accessibility
+   1. Location notation
 
 ## **Organizers**
 
