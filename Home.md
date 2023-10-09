@@ -179,7 +179,7 @@ To be an official user of CDS globally you will need to create a recognized [Dat
 
 | Name | Organization | Sector | Role | Elected Date |
 |---|---|---|---|---|
-| Nathan Berry | Passport Labs, Inc | Private | Member | 2023-02-13 |
+| Miranda Bradshaw | Passport Labs, Inc | Private | Member | 2023-02-13 |
 | Pierre Bouffort | Blue Systems | Private | Member | 2023-02-13 |
 | [Tomas Carranza](https://github.com/tomcarr178) | LADOT | _Public_ | Member | 2023-02-13 |
 | Dillon Cruz | Google | Private | Member | 2023-02-13 |
