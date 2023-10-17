@@ -30,7 +30,7 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 ## **Organizers**
 
 - Hosts: Brian Hamlin, SDOT
-- Note Taker: TBD
+- Note Taker: Kenya Wheeler, SFMTA
 - Facilitator: Brian Hamlin, SDOT
 - Outreach: Michael Schnuerle, OMF
 
@@ -40,9 +40,9 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 
 ## Minutes
 
-- X Attendees
+- 42 Attendees
 - [OMF Slides](https://docs.google.com/presentation/d/1PBa6pFdJzEw2cdSKEffAb0oYmhDmBTsy4eMBZ9WInHw/edit?usp=sharing)
-- [Recording](TBD) - Password `TBD`
+- [Recording](https://us02web.zoom.us/rec/share/fHU9iVPnYZNjn0Rjbz0n_t-UtVQsgKQ2sxQmnSZYkzoz5bD3QVXWqJKFM8Y80x1O.uT_WFu48k3l64-0o) - Password `o@48hRx@`
 
 ### Notes
 
