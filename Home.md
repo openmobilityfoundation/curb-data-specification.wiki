@@ -181,7 +181,7 @@ To be an official user of CDS globally you will need to create a recognized [Dat
 |---|---|---|---|---|
 | Miranda Bradshaw | Passport Labs, Inc | Private | Member | 2023-02-13 |
 | Pierre Bouffort | Blue Systems | Private | Member | 2023-02-13 |
-| [Tomas Carranza](https://github.com/tomcarr178) | LADOT | _Public_ | Member | 2023-02-13 |
+| Zacharay Campos | LADOT | _Public_ | Member | 2023-02-13 |
 | Dillon Cruz | Google | Private | Member | 2023-02-13 |
 | [Ahmed Darrat](https://github.com/aydarrat) | INRIX | Private | Member | 2023-02-13 |
 | [Henry Espinosa](https://github.com/henryespinosa) | Miami Parking Authority | _Public_ | Member | 2023-02-13 |
