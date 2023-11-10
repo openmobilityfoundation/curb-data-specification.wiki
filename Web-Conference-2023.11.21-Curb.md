@@ -1,0 +1,44 @@
+### Web Conference - Curb Working Group
+ 
+* Monthly on Tuesday call at 9am PT, 12pm ET, 5/6pm CET
+
+## Conference Call Info
+
+**Meeting ID:** 898 5980 7668 - Passcode 320307  
+https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
+
+**One tap mobile:** +13126266799,,89859807668#,,,,*320307# US (New York)
+
+**Dial by phone:** +1 929 436 2866 (US) ([Find your local number](https://zoom.us/u/aeJWJsuC2b))
+
+## **Agenda**
+
+### Meeting Agenda
+
+- Welcome - Brian Hamlin, SDOT (5 mins)
+- Announcements - Michael Schnuerle, OMF (5 mins)
+   - OMF Summit Recap
+- Presentation - Belltown Seattle and Urban Freight Lab (10 mins) 
+- Curb Objects Draft (30 mins): [Issue #123](https://github.com/openmobilityfoundation/curb-data-specification/issues/123)
+   1. CurbIQ draft of integration into CDS 1.1
+
+## **Organizers**
+
+- Hosts: Brian Hamlin, SDOT
+- Note Taker: TBD
+- Facilitator: Brian Hamlin, SDOT
+- Outreach: Michael Schnuerle, OMF
+
+## Action Items and Decisions
+
+1. ...
+
+## Minutes
+
+- X Attendees
+- [OMF Slides](TBD)
+- [Recording](TBD) - Password `TBD`
+
+### Notes
+
+...
