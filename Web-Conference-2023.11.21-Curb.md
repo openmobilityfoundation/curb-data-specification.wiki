@@ -36,7 +36,7 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 ## Minutes
 
 - X Attendees
-- [OMF Slides](TBD)
+- [OMF Slides](https://docs.google.com/presentation/d/1xStoWhk1rg0-CZ3ARTAs4djlZ_aUhgBIiHhwtQ9d3y0/edit?usp=sharing)
 - [Recording](TBD) - Password `TBD`
 
 ### Notes
