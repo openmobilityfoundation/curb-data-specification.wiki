@@ -20,7 +20,7 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
    - OMF Summit Recap
 - Presentation - Belltown Seattle and Urban Freight Lab (10 mins) 
 - Curb Objects Draft (30 mins): [Issue #123](https://github.com/openmobilityfoundation/curb-data-specification/issues/123), [PR #126](https://github.com/openmobilityfoundation/curb-data-specification/pull/126)
-   1. CurbIQ draft of integration into CDS 1.1
+   1. CurbIQ draft of integration into CDS 1.1 or 2.0
 
 ## **Organizers**
 
