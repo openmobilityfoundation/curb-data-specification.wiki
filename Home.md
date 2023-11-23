@@ -106,7 +106,7 @@ Private Sector:
 1. [DataGovs](https://datagovs.com/) - Miami, FL, USA
 1. [GridMatrix](https://www.gridmatrix.com/) - San Francisco, CA, USA
 1. [Numina](https://numina.co/) - Brooklyn, NY, USA
-1. [Y Curb](https://ycurb.azurewebsites.net/) - San Francisco, CA, USA
+1. [YCurb](https://www.ycurb.ai/) - San Francisco, CA, USA
 1. [INRIX](https://inrix.com/) - Kirkland, WA
 
 If you'd like to add your name to the list, please [let us know](https://www.openmobilityfoundation.org/get-in-touch/).  
@@ -186,7 +186,6 @@ To be an official user of CDS globally you will need to create a recognized [Dat
 | Dillon Cruz | Google | Private | Member | 2023-02-13 |
 | [Ahmed Darrat](https://github.com/aydarrat) | INRIX | Private | Member | 2023-02-13 |
 | [Henry Espinosa](https://github.com/henryespinosa) | Miami Parking Authority | _Public_ | Member | 2023-02-13 |
-| John Good | Ford Next LLC | Private | Member | 2023-02-13 |
 | [Brian Hamlin](https://github.com/bhamlinSDOT) | Seattle Department of Transportation | _Public_ | **Co-Chair** | 2023-02-13 |
 | [Elias Khoury](https://github.com/alkhoury-elias) | City of San Jose | _Public_ | Member | 2023-02-13 |
 | [Jacob Larson](https://github.com/jlarsonOmahaNE) | City of Omaha, Parking and Mobility | _Public_ | **Co-Chair** | 2023-02-13 |
