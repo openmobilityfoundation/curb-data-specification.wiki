@@ -64,4 +64,21 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
     - Brian – this research seems to show a need for cargo bike delivery?
       - Highly dependent on cargo bikes. With cargo bikes, walking is 60%
 
-#### Curb Object
+#### Curb Objects
+
+- Michael provided level setting on the direction that the CDS WGSC would like to head in
+- Jacob Malleau presented on what he has been working on over the last month by showing the WG a screenshare of GitHub
+- Curb Objects are another element with the CURBS api
+- Curb Objects can be located anywhere but must relate to a curbs space or a curb zone
+- Geometry is listed as individual point now
+  - We would like to know how others store this type of information
+  - We would like to stick with one geometry type
+  - Michael – we could add an optional field to define a polygon shape
+  - Passport – from an admin standpoint, point is most efficient given the number of objects that could be present
+- [Please review list of object types and state if anything should be added](https://github.com/openmobilityfoundation/curb-data-specification/tree/jacobmalleau-creatingcurbobject/curbs#object-types)
+  - The list is intended to be exhaustive but open to discussion
+- Michael – we should consider including external links for additional information. Such as plugshare or other public facing location. URL with more information to Object
+- Miranda – Policy would be assingned to EV charger as an object or assigned to a space where EVs would park next to an object?
+  - Michael – policy attached to a zone
+- Leave comments in GitHub – what are your use cases for this
+- How objects relate to events – similar to zones and space relate to event
