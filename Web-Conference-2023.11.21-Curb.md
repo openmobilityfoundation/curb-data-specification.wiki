@@ -32,7 +32,7 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 ## Action Items and Decisions
 
 1. How do others store the geometry of their assets? Individual points?
-2. [Please review list of object types and state if anything should be added.] Should the list be locked or open for users to add more?(https://github.com/openmobilityfoundation/curb-data-specification/tree/jacobmalleau-creatingcurbobject/curbs#object-types)
+2. [Please review list of object types and state if anything should be added.](https://github.com/openmobilityfoundation/curb-data-specification/tree/jacobmalleau-creatingcurbobject/curbs#object-types) Should the list be locked or open for users to add more?
 
 ## Minutes
 
