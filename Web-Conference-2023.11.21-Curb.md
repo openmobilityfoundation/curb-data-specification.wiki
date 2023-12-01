@@ -42,4 +42,26 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 
 ### Notes
 
-...
+#### Curb Working Group
+- Brian kicked off the meeting by welcome everyone in attendance and provided a background on CDS
+- Michael went over announcements. Highlighting the successful OMF Summit at CoMotion and introduced new OMF staff to the working group. Aylene McCallum, Mitch Vars, and Em Burnett. 
+
+#### University of Washington Urban Freight Lab Presentation
+- Dr. Giacomo Dalla Chiara presented his research on Understanding Delivery Drivers’ Curb Behavior
+- Noted that there are three components of deliver. Drive – Park – Walk
+- In one of his studies, it was found that 80% of a drivers time was spent outside the vehicle during urban delivery routes
+- With walking being so high, more research has been conducted on the role of walking.
+- Research has been done on how curb availability affects total route time
+  - If harder to find parking – walk time is very high
+  - If more parking, driver will drive more
+  - Proving curb availability increases driving and reduces walking. 
+- The city must balance providing more curb space and discouraging too much driving
+  - Questions
+    - Jonathan LaChance - out of vehicle time, when does the clock start?
+      - Clock starts when you park, in vehicle time, out of vehicle time
+    - Elias – what is the average distance from warehouse to a city?
+      - 15 miles away from urban centroid. Average distance between trips is less than a mile
+    - Brian – this research seems to show a need for cargo bike delivery?
+      - Highly dependent on cargo bikes. With cargo bikes, walking is 60%
+
+#### Curb Object
