@@ -20,9 +20,9 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 
 ## **Organizers**
 
-- Hosts: Brian Hamlin, SDOT
-- Note Taker: Brian Hamlin, SDOT
-- Facilitator: Brian Hamlin, SDOT
+- Hosts: Brian Hamlin, SDOT - Jacob Larson, Omaha
+- Note Taker: N/A
+- Facilitator: All
 - Outreach: Michael Schnuerle, OMF
 
 ## Action Items and Decisions
