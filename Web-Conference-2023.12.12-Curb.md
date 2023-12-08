@@ -8,7 +8,7 @@
 
 Instead we are using _Kumospace_.
 
-JOIN WITH THIS LINK: https://www.kumospace.com/openmf
+JOIN WITH THIS LINK: https://www.kumospace.com/invite/peYLHiLN3EJhp8H3QGWi
 
 ## **Agenda**
 
