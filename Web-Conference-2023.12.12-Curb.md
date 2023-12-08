@@ -19,7 +19,7 @@ JOIN WITH THIS LINK: https://www.kumospace.com/openmf
 
 ## **Organizers**
 
-- Hosts: Brian Hamlin, SDOT - Jacob Larson, Omaha
+- Hosts: Our co-chairs, Brian Hamlin, SDOT and Jacob Larson, Omaha
 - Note Taker: N/A
 - Facilitator: All
 - Outreach: Michael Schnuerle, OMF
