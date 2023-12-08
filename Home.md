@@ -175,6 +175,7 @@ To be an official user of CDS globally you will need to create a recognized [Dat
 - [2023-09-19](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2023.09.19-Curb) - **Curb Objects** w/ Smart Dublin and CurbIQ
 - [2023-10-17](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2023.10.17-Curb) - **Curb Objects Discussion** w/ NYC DOT and GoLocker
 - [2023-11-21](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2023.11.21-Curb) - **Curb Objects Draft** w/ Belltown Seattle and Urban Freight Lab
+- [2023-12-12](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2023.12.12-Curb) - **CDS 1.0.1** Patch Release and year end party
 
 # Steering Committee
 
