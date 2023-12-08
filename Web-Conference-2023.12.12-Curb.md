@@ -4,12 +4,11 @@
 
 ## Conference Call Info
 
-**Meeting ID:** 898 5980 7668 - Passcode 320307  
-https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
+**NO ZOOM THIS TIME!**
 
-**One tap mobile:** +13126266799,,89859807668#,,,,*320307# US (New York)
+Instead we are using _Kumospace_.
 
-**Dial by phone:** +1 929 436 2866 (US) ([Find your local number](https://zoom.us/u/aeJWJsuC2b))
+JOIN WITH THIS LINK: https://www.kumospace.com/openmf
 
 ## **Agenda**
 
