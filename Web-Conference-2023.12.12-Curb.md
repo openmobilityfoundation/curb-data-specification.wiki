@@ -14,7 +14,7 @@ JOIN WITH THIS LINK: https://www.kumospace.com/invite/peYLHiLN3EJhp8H3QGWi
 
 ### Meeting Agenda
 
-- [Year End Celebration](https://www.kumospace.com/openmf)
+- [Year End Celebration](https://www.kumospace.com/invite/peYLHiLN3EJhp8H3QGWi)
 - Finishing [CDS 1.0.1](https://github.com/openmobilityfoundation/curb-data-specification/milestone/6) patch release
 
 ## **Organizers**
