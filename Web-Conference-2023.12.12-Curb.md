@@ -36,8 +36,8 @@ JOIN WITH THIS LINK: https://www.kumospace.com/invite/peYLHiLN3EJhp8H3QGWi
 - No Slides
 - No Recording
 
-![Space in action](https://i.imgur.com/uiA71Ym.png)
-
 ### Notes
 
 Active discussion on gaps and needs for CDS in 2024, some of which will be brought to GitHub as new issues by the attendees, like bus vehicle types, how parking transactions (even monthly, garages, daily, apps, meters, etc) should be properly incorporated in to Events, how off street garages can work, and looking at data historic and realtime from operator fleets.
+
+![Space in action](https://i.imgur.com/uiA71Ym.png)
