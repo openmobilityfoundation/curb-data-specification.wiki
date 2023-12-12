@@ -27,7 +27,7 @@ JOIN WITH THIS LINK: https://www.kumospace.com/invite/peYLHiLN3EJhp8H3QGWi
 
 ## Action Items and Decisions
 
-1. Review and comment on [CDS 1.0.1](https://github.com/openmobilityfoundation/curb-data-specification/milestone/6) patch release
+1. Review and comment on [CDS 1.0.1](https://github.com/openmobilityfoundation/curb-data-specification/milestone/6) patch release to be launched in January, which includes references to OpenAPI
 1. Bring your ideas and needs for 2024 by opening an [Issue on GitHub](https://github.com/openmobilityfoundation/curb-data-specification/issues).
 
 ## Minutes
