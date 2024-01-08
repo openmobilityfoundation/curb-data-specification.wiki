@@ -194,9 +194,7 @@ To be an official user of CDS globally you will need to create a recognized [Dat
 | Jacob Malleau | CurbIQ | Private | Member | 2023-02-13 |
 | Eliot Mueting | Populus | Private | Member | 2023-02-13 |
 | Christopher Perry | Umojo | Private | Member | 2023-02-13 |
-| Matty Schaefer | VADE Group, Inc | Private | Member | 2023-02-13 |
 | Krute Singa | Metropolitan Transportation Commission (MTC) | _Public_ | Member | 2023-02-13 |
-| Roamy Valera | Automotus | Private | Member | 2023-02-13 |
 | [Kenya Wheeler](https://github.com/kenyaw) | San Francisco MTA | _Public_ | Member | 2023-02-13 |
 
 # Summary
