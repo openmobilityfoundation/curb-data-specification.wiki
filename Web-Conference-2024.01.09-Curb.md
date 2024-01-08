@@ -39,7 +39,7 @@ Discussion questions to consider:
 - Hosts: Brian Hamlin, SDOT
 - Note Taker: TBD
 - Facilitator: Em Burnett, OMF
-- Outreach: Michael Schnuerle, OMF
+- Outreach: Michael Schnuerle, Em Burnett, Angela Giacchetti, OMF
 
 ## Action Items and Decisions
 
