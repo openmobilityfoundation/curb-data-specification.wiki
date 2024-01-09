@@ -47,9 +47,9 @@ Discussion questions to consider:
 
 ## Minutes
 
-- X Attendees
+- 41 Attendees
 - [OMF Slides](https://docs.google.com/presentation/d/1xUTtku9R7DC_71JIuq0oqKBXmI-IhSL3s7PWd00uDp8/edit?usp=sharing)
-- [Recording](TBD) - Password `TBD`
+- [Recording](https://us02web.zoom.us/rec/share/31vSoETN9iWYenofNqHyk7Wd3-MXty2NejlbcTKOKmi8Ae2G0dcuyM9zdmG6XamA.4D1COmieseuMMkQJ) - Password `%D4jvjq#`
 
 ### Notes
 
