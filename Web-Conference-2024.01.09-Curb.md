@@ -37,7 +37,7 @@ Discussion questions to consider:
 ## **Organizers**
 
 - Hosts: Brian Hamlin, SDOT
-- Note Taker: TBD
+- Note Taker: Dillon Cruz, Google
 - Facilitator: Em Burnett, OMF
 - Outreach: Michael Schnuerle, Em Burnett, Angela Giacchetti, OMF
 
