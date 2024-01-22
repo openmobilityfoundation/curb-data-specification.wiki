@@ -43,7 +43,8 @@ Discussion questions to consider:
 
 ## Action Items and Decisions
 
-1. ...
+1. Comment on the [Curb Objects proposal](https://github.com/openmobilityfoundation/curb-data-specification/pull/126) from CurbIQ
+1. Comment on the [Curb Objects discussion](https://github.com/openmobilityfoundation/curb-data-specification/issues/123) especially in regards to asset management and scope within CDS.
 
 ## Minutes
 
