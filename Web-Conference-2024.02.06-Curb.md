@@ -15,7 +15,7 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 
 ### Meeting Agenda
 
-**Asset Management & Curb Objects CDS**
+**Curb Objects Review**
 
 - Welcome (5 mins)
 - Announcements (5 mins)
