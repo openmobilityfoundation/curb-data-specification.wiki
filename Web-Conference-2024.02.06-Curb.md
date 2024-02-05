@@ -27,7 +27,7 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 
 ## **Organizers**
 
-- Hosts: Brian Hamlin, SDOT
+- Hosts: Jacob Larson, Omaha
 - Note Taker: TBD
 - Facilitator: Em Burnett, OMF
 - Outreach: Michael Schnuerle, Andrew Glass Hastings, OMF
