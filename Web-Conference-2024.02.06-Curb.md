@@ -28,7 +28,7 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 ## **Organizers**
 
 - Hosts: Jacob Larson, Omaha
-- Note Taker: TBD
+- Note Taker: Elias Khoury, City of San Jose
 - Facilitator: Em Burnett, OMF
 - Outreach: Michael Schnuerle, Andrew Glass Hastings, OMF
 
