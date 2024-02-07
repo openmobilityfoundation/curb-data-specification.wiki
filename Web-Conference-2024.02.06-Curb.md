@@ -44,4 +44,46 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 
 ### Notes
 
-...
+Michael Schnuerle (Michael S.), OMF’s Director of Open Source Operations, kicked off the meeting by
+providing an overview of Curb Data Specifications (CDS) and the its membership make up of public and
+private organizations that adopted CDS. Michael then moved to allow for two Announcements:
+
+1. He introduced Eric Raamot of USDOT. Eric shared with the group that his role in USDOT is to act as a liaison between USDOT and awardees of the SMART Grant. He offered his help for any related SMART Grant questions and shared his email with the group: eric.raamot@dot.gov
+2. Michael S. then mentioned Seattle’s request for the group to help provide any RFP language related to CDS that public or private organizations can share with them as they are putting an RFP related to curb parking and payment and such language would help them develop their scope of work. Agnone with samples of such language can share with Seattle and OMF.
+
+Michael S. then started talking about OPEN API and how related work is being used on GitHub to
+facilitate the coding of curb API’s mainly the Curb API, the Events API, and the Metrics API. He also
+discussed the benefits of using OPEN API’s and CDS and the work that Passport, a private company and
+OMF member, did related to it. Michael S. then turned the floor to Michael Danko (Michael D.) of
+Passport, who is the main developer/contributor to CDS.
+
+Michael D. talked about the API’s structure as it relates to CDS and encouraged everyone to contribute
+to the specs.
+
+Michael S. talked about the OPEN API Validator. It is a CDS feed validator using the OPEN API’ and
+encouraged attendants to contribute. A related question was posed by Jacob Malleau (Jacob M.) of
+CurbIQ related to the OPEN APIs and if the link to the platform can be shared. Michael S. responded and
+Michael D. followed.
+
+Michael D. provided some technical information to clarify the unique uses of Stop Light and GitHub and
+how they are being concurrently used. He offered his help to anyone who is interested in learning
+more.
+
+A follow-up conversation ensued between Michael S., Michael D., and Jacob M.
+
+The floor was handed to Jacob Malleau of CurbIQ who was presenting about Curb Objects. Jacob M.
+provided a recap of the discussions and the work that has been already completed related to Curb
+Objects that are adjacent to curb zones. He also talked about Basic Properties, Custom Properties, and
+Events.
+
+Michael S. of OMF, then talked about Curb objects progress and presented how issues are posted on
+GitHub and how can everyone contribute to the posted issues or start a new issue for discussion.
+
+A conversation followed related to Curb objects including Michael Schnuerle (OMF), Felix Mark (INRIX),
+Jacob Malleau (CurbIQ), Joel Mandella (MTC/ABAG), Miranda Bradshaw (Passport), Dan Patterson
+(Cambridge Systems), Ahmed Darrat (INRIX), and Michael Danko (Passport). The main takeaways from
+the conversation were the use of shapes and points for curb objects, and the concern on whether the
+Curb Objects initiative is opening the scope of CDS wide open that it becomes an asset management
+system, something that CDS should not tackle, a point made by Ahmed Darrat of INRIX.
+
+The meeting ended at 9:02 AM PST.
