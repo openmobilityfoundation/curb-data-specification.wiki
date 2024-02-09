@@ -37,6 +37,7 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 1. Add an optional polygon definition to the Objects draft
 1. Add operator field in addition to owner
 1. Add query parameters for "Query Curb Objects" to only return objects associated with a specified zone/space 
+1. Merge Object type and attribute sections into one to simplify
 1. Leave [comments](https://github.com/openmobilityfoundation/curb-data-specification/issues/123) about what should be the scope of the objects and their level of detail?
 
 ## Minutes
@@ -91,6 +92,6 @@ the conversation were the use of shapes and points for curb objects. We already 
 
 Also shared was the concern on whether the
 Curb Objects initiative is opening the scope of CDS wide open that it becomes an asset management
-system, something that CDS should not tackle, a point made by Ahmed Darrat of INRIX. How much detail for each object should be included? What is the tech debt to maintain these in the future?
+system, something that CDS should not tackle, a point made by Ahmed Darrat of INRIX. How much detail for each object should be included? What is the tech debt to maintain these in the future? Which objects should be included (toilets and trees?!)? Priority of object types?
 
 The meeting ended at 9:02 AM PST.
