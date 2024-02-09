@@ -35,6 +35,8 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 ## Action Items and Decisions
 
 1. Add an optional polygon definition to the Objects draft
+1. Add operator field in addition to owner
+1. Add query parameters for "Query Curb Objects" to only return objects associated with a specified zone/space 
 1. Leave [comments](https://github.com/openmobilityfoundation/curb-data-specification/issues/123) about what should be the scope of the objects and their level of detail?
 
 ## Minutes
