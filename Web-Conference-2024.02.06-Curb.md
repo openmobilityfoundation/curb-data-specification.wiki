@@ -34,6 +34,8 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 
 ## Action Items and Decisions
 
+1. Email staff or steering committee and RFP language you have that mentions CDS
+1. Start using the [CDS OpenAPI](https://github.com/openmobilityfoundation/cds-openapi) definitions, and [leave your thoughts on a validator](https://github.com/openmobilityfoundation/curb-data-specification/issues/130)
 1. Add an optional polygon definition to the Objects draft
 1. Add operator field in addition to owner (done)
 1. Add query parameters for "Query Curb Objects" to only return objects associated with a specified zone/space (done)
