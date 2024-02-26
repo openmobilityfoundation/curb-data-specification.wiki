@@ -15,7 +15,7 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 
 ### Meeting Agenda
 
-**Curb Objects Review**
+**Zero Emission Delivery and RFPs**
 
 * Welcome and Announcements
 * [LACI](https://laincubator.org/) and their Zero Emission Delivery City Challenge 
