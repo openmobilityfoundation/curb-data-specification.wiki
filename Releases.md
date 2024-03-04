@@ -22,8 +22,8 @@ The most recently approved and recommended OMF release.
 
 | Version | Type | Details | Target Release | Status             |
 |---------|------|---------|----------------|--------------------|
-| **1.1.0**  | _Minor_   | Release Plan TBD | 2022 | In Planning   |
-| **2.0.0**  | **Major**   | Release Plan TBD | 2022 | In Planning   |
+| **1.1.0**  | _Minor_   | Release Plan TBD | 2024 | In Planning   |
+| **2.0.0**  | **Major**   | Release Plan TBD | 2025 | In Planning   |
 
 ### Past Releases
 
