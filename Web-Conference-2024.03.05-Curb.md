@@ -20,7 +20,7 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 * Welcome and Announcements
 * [LACI](https://laincubator.org/) Zero Emission Delivery City Challenge 
 * [C40](https://www.c40.org/) Zero Emission Area mission
-* CDS Adoption, [RFP](https://groups.google.com/a/openmobilityfoundation.org/g/wg-curb/c/j1lx68KyTac) Language, and SMART Procurement 
+* CDS Adoption, [RFP](https://groups.google.com/a/openmobilityfoundation.org/g/wg-curb/c/j1lx68KyTac) Language, and [SMART Procurement](https://www.openmobilityfoundation.org/streamlined-procurement-for-smarter-curb-management-insights-from-omfs-smart-collaborative/)
 
 ## **Organizers**
 
