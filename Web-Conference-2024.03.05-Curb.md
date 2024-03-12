@@ -31,7 +31,10 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 
 ## Action Items and Decisions
 
-1. ...
+1. [OMF call for new CDS Steering Committee members (due March 15!)](https://docs.google.com/forms/d/e/1FAIpQLSeLP9nlPZ8hWRWBTRLLamtCnPIT_E_acytRnkwNylTp69mIkQ/viewform)
+2. [Fill out State of MDS Survey if a user](https://www.openmobilityfoundation.org/announcing-the-state-of-mds-survey-2024/)
+3. [Review open issues for CDS 1.0.1 patch release](https://github.com/openmobilityfoundation/curb-data-specification/milestones/1.0.1)
+
 
 ## Minutes
 
