@@ -19,7 +19,7 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 
 * Welcome - Jacob Larson (5 mins)
 * Announcements - Mitch Vars (5 mins)
-* [AppyWay](https://appyway.com/) - Curb Management (10 mins)
+* [AppyWay](https://appyway.com/) - City Curb Management (10 mins)
 * SMART Collaborative Challenges and Successes - Em Burnett (10 mins)
 * SMART City and Vendor Presentations
    * Seattle (5 mins)
