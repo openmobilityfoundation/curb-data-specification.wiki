@@ -30,15 +30,16 @@ Build tools to help cities better manage and operate their curb space, and suppo
 
 - [Spec on GitHub](https://github.com/openmobilityfoundation/curb-data-specification/)
 - [About CDS](https://www.openmobilityfoundation.org/about-cds/) web page
+- [Getting Started Guide](https://docs.google.com/document/d/1YfYOA38MQgMVf7f4-tE6W4UC5deRbC1GO2MFjNud0Uc/edit?usp=sharing) - 2024
 - [Working Draft](https://docs.google.com/document/d/1UgD2fHtVyIMwNG-qXJRv-gcY7nCdYxokbMsLTs32Em4/edit?ts=60d207a5#) document (complete)
 - [Architectural Decisions](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Curb-Architectural-Decisions)
 - [Use Cases](https://github.com/openmobilityfoundation/curb-data-specification/wiki/CDS-Use-Cases)
-- [Pilot Project Guide](https://docs.google.com/document/d/1Mb1wpy4AFJ1MLvDpSIJsii4_1j2JC16NxNUVPI5BMNM/edit?usp=sharing)
+- [Pilot Project Guide](https://docs.google.com/document/d/1Mb1wpy4AFJ1MLvDpSIJsii4_1j2JC16NxNUVPI5BMNM/edit?usp=sharing) - 2022
 - [Policy Language Guidance](https://github.com/openmobilityfoundation/governance/blob/main/technical/OMF-CDS-Policy-Language-Guidance.md)
 - [Data Privacy](https://github.com/openmobilityfoundation/curb-data-specification#data-privacy)
 - [Slide Deck](https://docs.google.com/presentation/d/1XF1Z-_1uLHq5WL98kMIfg43xLRxLZ1ZpBkGnZBPV-j0/edit?usp=sharing): OMF & CDS overview in presentation format, with links to key resources
 - [One-Pager](https://docs.google.com/document/d/1XfGKTd1fR9WOXDky1MKjAD3AQT79Sqac2xZGdELPC3w/edit?usp=sharing): OMF & CDS overview, ready to print and share
-- [Release 1.0.0](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Release-1.0.0)
+- [Release 1.0.0](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Release-1.0.0) - 2022
 
 # CDS Releases
 
@@ -174,6 +175,7 @@ To be an official user of CDS globally you will need to create a recognized [Dat
 - [2024-01-09](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2024.01.09-Curb) - **Curb Asset Management** w/ Curb IQ
 - [2024-02-06](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2024.02.06-Curb) - **Curb Objects Review**
 - [2024-03-05](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2024.03.05-Curb) - **Zero Emission Delivery and RFPs** w/ LACI, C40, and Cityfi
+- [2024-04-02](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2024.04.02-Curb) - **USDOT SMART Grant Successes and Challenges** w/ Appyway
 
 # Steering Committee
 
