@@ -21,9 +21,8 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 * Announcements - Mitch Vars (5 mins)
 * [AppyWay](https://appyway.com/) - City Curb Management (10 mins)
 * SMART Collaborative Challenges and Successes - Em Burnett (10 mins)
-* SMART City and Vendor Presentations
-   * Seattle (5 mins)
-   * TBD (5 mins)
+* SMART City and Vendor Presentation
+   * Portland w/ INRIX (10 mins)
 * Share Out - All call participants (10 mins)
 * Q and A - facilitated by Mitch and Em (10 mins)
 
