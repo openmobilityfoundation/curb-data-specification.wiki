@@ -15,7 +15,7 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 
 ### Meeting Agenda
 
-**Zero Emission Delivery and RFPs**
+**USDOT SMART Grant Successes and Challenges**
 
 * Welcome - Jacob Larson (5 mins)
 * Announcements - Mitch Vars (5 mins)
