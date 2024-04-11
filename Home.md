@@ -1,5 +1,7 @@
 # Curb Working Group
 
+<a href="https://github.com/openmobilityfoundation/curb-data-specification"><img src="https://i.imgur.com/lIVzAsp.png" width="220" align="right" alt="CDS Logo - Curb Data Specification" border="0"></a>
+
 - Responsible for **[Curb Data Specification](https://github.com/openmobilityfoundation/curb-data-specification)** (CDS) related work
 - Sign up for the [Curb mailing list](https://groups.google.com/a/openmobilityfoundation.org/g/wg-curb)
 - [Scope of Work](https://docs.google.com/document/d/1yY5pRiiei8seVxXOmcYiqCA7wx7DueeatJnjbZoV3hU/) document
