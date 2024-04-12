@@ -35,7 +35,8 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 
 ## Action Items and Decisions
 
-1. ...
+1. Take the Populus [CDS Survey](https://docs.google.com/forms/d/e/1FAIpQLSetGyMpGWPSEfYY43-nJLx7VryDuobUHDa201xvx6FIkDKfDA/viewform)
+1. CDS Vendors - OMF wants to know more about how you are using CDS and your future plans. [Book a time](https://calendly.com/mitch-omf) with OMF to discuss.
 
 ## Minutes
 
