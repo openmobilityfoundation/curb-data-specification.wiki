@@ -181,22 +181,30 @@ To be an official user of CDS globally you will need to create a recognized [Dat
 
 # Steering Committee
 
-| Name | Organization | Sector | Role | Elected Date |
-|---|---|---|---|---|
-| Miranda Bradshaw | Passport Labs, Inc | Private | Member | 2023-02-13 |
-| Pierre Bouffort | Blue Systems | Private | Member | 2023-02-13 |
-| Zackary Campos | LADOT | _Public_ | Member | 2023-02-13 |
-| Dillon Cruz | Google | Private | Member | 2023-02-13 |
-| [Ahmed Darrat](https://github.com/aydarrat) | INRIX | Private | Member | 2023-02-13 |
-| [Henry Espinosa](https://github.com/henryespinosa) | Miami Parking Authority | _Public_ | Member | 2023-02-13 |
-| [Brian Hamlin](https://github.com/bhamlinSDOT) | Seattle Department of Transportation | _Public_ | **Co-Chair** | 2023-02-13 |
-| [Elias Khoury](https://github.com/alkhoury-elias) | City of San Jose | _Public_ | Member | 2023-02-13 |
-| [Jacob Larson](https://github.com/jlarsonOmahaNE) | City of Omaha, Parking and Mobility | _Public_ | **Co-Chair** | 2023-02-13 |
-| Jacob Malleau | CurbIQ | Private | Member | 2023-02-13 |
-| Eliot Mueting | Populus | Private | Member | 2023-02-13 |
-| Christopher Perry | Umojo | Private | Member | 2023-02-13 |
-| Krute Singa | Metropolitan Transportation Commission (MTC) | _Public_ | Member | 2023-02-13 |
-| [Kenya Wheeler](https://github.com/kenyaw) | San Francisco MTA | _Public_ | Member | 2023-02-13 |
+Elected April 22, 2024
+
+**Public Sector**
+
+1. Brian Hamlin, Curbside Management Strategic Advisor, Seattle DOT
+1. Tobias Marx, Parking Services Division Manager, City of Bend
+1. Jacob Larson, Applications Analyst, City of Omaha Parking and Mobility
+1. Elias Khoury, On-Street Parking Manager, City of San Jose
+1. Katie Witherspoon, Curbside Management & Shared Mobility Section Manager, City of Charlotte (Department of Transportation)
+1. Laurent Gauthier, Conseiller principal, méthode et recherche, Agence de mobilité durable, Montreal
+1. Matt Warfield, New Mobility Director, City of Boston Streets
+1. Zackary Campos, Transportation Planning Associate II, LADOT
+1. Kenya Wheeler, Principal Transportation Planner, SFMTA 
+ 
+**Private Sector**
+
+1. Rick Neubauer, CEO, Umojo
+1. Eliot Mueting, Director of Solution Engineering, Populus
+1. James Barr, COO, Turnstone
+1. Jacob Malleau, Product Manager, CurbIQ
+1. Vishay Nihalani, Director of Product Management, Waymo
+1. Michael Schwartz, General Manager, Ride Report, INRIX
+1. Hayley Coleman Halphen, Head of Deployment, Urban Radar
+
 
 # Summary
 
