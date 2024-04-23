@@ -178,6 +178,7 @@ To be an official user of CDS globally you will need to create a recognized [Dat
 - [2024-02-06](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2024.02.06-Curb) - **Curb Objects Review**
 - [2024-03-05](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2024.03.05-Curb) - **Zero Emission Delivery and RFPs** w/ LACI, C40, and Cityfi
 - [2024-04-02](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2024.04.02-Curb) - **USDOT SMART Grant Successes and Challenges** w/ Appyway
+- [2024-04-30](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2024.04.30-Curb) - **CDS Technical Implementations** and RFPs and Contract Renewals
 
 # Steering Committee
 
