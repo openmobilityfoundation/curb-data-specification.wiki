@@ -19,12 +19,15 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 
 * Welcome - Brian Hamlin (5 mins)
 * Announcements - Michael Schnuerle (5 mins)
+   * [New WGSC members](https://github.com/openmobilityfoundation/curb-data-specification/wiki#steering-committee)
+   * [Communities Taking Charge Accelerator](https://driveelectric.gov/communities-taking-charge) grant, Joint Office of Energy and Transportation
 * RFPs, Permits, and Contract Renewals - Michael Schnuerle (10 mins)
-* CDS Technical Implementations (30 mins)
+* CDS Technical Implementations (30 mins). Presentations:
    * Seattle
    * Populus
    * Omaha
    * San Jose
+   * SFMTA
 
 ## **Organizers**
 
