@@ -22,12 +22,14 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
    * [New WGSC members](https://github.com/openmobilityfoundation/curb-data-specification/wiki#steering-committee)
    * [Communities Taking Charge Accelerator](https://driveelectric.gov/communities-taking-charge) grant, Joint Office of Energy and Transportation
 * RFPs, Permits, and Contract Renewals - Michael Schnuerle (10 mins)
-* CDS Technical Implementations (30 mins). Presentations:
+   * [Draft guidance and showcase](https://github.com/openmobilityfoundation/governance/blob/main/technical/OMF-CDS-Policy-Language-Guidance.md)
+* CDS Technical Implementations (30 mins) - presentations:
    * Seattle
    * Populus
    * Omaha
    * San Jose
    * SFMTA
+   * Discussion and participant share out
 
 ## **Organizers**
 
