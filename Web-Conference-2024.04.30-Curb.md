@@ -35,7 +35,7 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 ## **Organizers**
 
 - Hosts: Brian Hamlin, SDOT
-- Note Taker: TBD
+- Note Taker: Jacob Malleau, CurbIQ
 - Facilitator: Michael Schnuerle, OMF
 - Outreach: Michael Schnuerle, OMF
 
@@ -45,9 +45,9 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 
 ## Minutes
 
-- X Attendees
+- 45 Attendees
 - [OMF Slides](https://docs.google.com/presentation/d/1dKSDlPjuR9YHnSIOQKLdi6kZwxID69ZF3mMrd7vMSn4/edit?usp=sharing)
-- [Recording](TBD) - Password `TBD`
+- [Recording](https://us02web.zoom.us/rec/share/8LA-Hiq_005CbhE4H1bNOU2wHqvdYxUbQ7HMu8BlaFMaTTSuTrN2SA82BdH7u36C.nnC3cbIDeog9u7Tq) - Password `$e76eMbo`
 
 ### Notes
 
