@@ -44,6 +44,7 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 1. If you are a CDS vendor, [book a time](https://calendly.com/mitch-omf) to present your product
 1. Review the [Communities Taking Charge Accelerator](https://driveelectric.gov/communities-taking-charge) grant and think about how CDS can play a part. Contact the OMF with questions.
 1. Read the new [CDS Policy Language Guidance](https://github.com/openmobilityfoundation/governance/blob/main/technical/OMF-CDS-Policy-Language-Guidance.md), and [share](https://github.com/openmobilityfoundation/curb-data-specification/discussions/137) feedback and current language.
+1. Email the OMF your existing RFP, permit, tender, or contract examples for our [public CDS Showcase](https://github.com/openmobilityfoundation/governance/blob/main/technical/OMF-CDS-Policy-Language-Guidance.md#showcase)
 
 ## Minutes
 
