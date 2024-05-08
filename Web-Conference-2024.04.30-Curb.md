@@ -41,7 +41,9 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 
 ## Action Items and Decisions
 
-1. ...
+1. If you are a CDS vendor, [book a time](https://calendly.com/mitch-omf) to present your product
+1. Review the [Communities Taking Charge Accelerator](https://driveelectric.gov/communities-taking-charge) grant and think about how CDS can play a part. Contact the OMF with questions.
+1. Read the new [CDS Policy Language Guidance](https://github.com/openmobilityfoundation/governance/blob/main/technical/OMF-CDS-Policy-Language-Guidance.md), and [share](https://github.com/openmobilityfoundation/curb-data-specification/discussions/137) feedback and current language.
 
 ## Minutes
 
@@ -122,5 +124,3 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 - Jacob: seems like a focus should be on translating data to CDS as it is not always generated from scratch
 - Regina: demand data can be translated, but supply can be from scratch
 
-
-...
