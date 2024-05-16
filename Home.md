@@ -190,7 +190,7 @@ Elected April 22, 2024
 1. Tobias Marx, Parking Services Division Manager, City of Bend
 1. Jacob Larson, Applications Analyst, City of Omaha Parking and Mobility
 1. Elias Khoury, On-Street Parking Manager, City of San Jose
-1. Katie Witherspoon, Curbside Management & Shared Mobility Section Manager, City of Charlotte (Department of Transportation)
+1. David Harrison, Curbside Management & Shared Mobility Section Manager, City of Charlotte (Department of Transportation)
 1. Laurent Gauthier, Conseiller principal, méthode et recherche, Agence de mobilité durable, Montreal
 1. Matt Warfield, New Mobility Director, City of Boston Streets
 1. Zackary Campos, Transportation Planning Associate II, LADOT
