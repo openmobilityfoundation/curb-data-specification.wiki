@@ -191,7 +191,7 @@ Elected April 22, 2024
 1. Jacob Larson, Applications Analyst, City of Omaha Parking and Mobility
 1. Elias Khoury, On-Street Parking Manager, City of San Jose
 1. David Harrison, Curbside Management & Shared Mobility Section Manager, City of Charlotte (Department of Transportation)
-1. Laurent Gauthier, Conseiller principal, méthode et recherche, Agence de mobilité durable, Montreal
+1. Laurent Gauthier, Conseiller principal, méthode et recherche, Agence de mobilité durable, Montréal
 1. Matt Warfield, New Mobility Director, City of Boston Streets
 1. Zackary Campos, Transportation Planning Associate II, LADOT
 1. Kenya Wheeler, Principal Transportation Planner, SFMTA 
@@ -204,7 +204,6 @@ Elected April 22, 2024
 1. Vishay Nihalani, Director of Product Management, Waymo
 1. Michael Schwartz, General Manager, Ride Report, INRIX
 1. Hayley Coleman Halphen, Head of Deployment, Urban Radar
-
 
 # Summary
 
