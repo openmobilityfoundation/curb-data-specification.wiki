@@ -199,7 +199,6 @@ Elected April 22, 2024
 **Private Sector**
 
 1. Rick Neubauer, CEO, Umojo
-1. Eliot Mueting, Director of Solution Engineering, Populus
 1. James Barr, COO, Turnstone
 1. Jacob Malleau, Product Manager, CurbIQ
 1. Vishay Nihalani, Director of Product Management, Waymo
