@@ -179,6 +179,7 @@ To be an official user of CDS globally you will need to create a recognized [Dat
 - [2024-03-05](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2024.03.05-Curb) - **Zero Emission Delivery and RFPs** w/ LACI, C40, and Cityfi
 - [2024-04-02](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2024.04.02-Curb) - **USDOT SMART Grant Successes and Challenges** w/ Appyway
 - [2024-04-30](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2024.04.30-Curb) - **CDS Technical Implementations** and RFPs and Contract Renewals w/ Joint Office of Energy and Transportation
+- [2024-05-28](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2024.05.28-Curb) - **Prioritizing New CDS Features** w/ Stoovo
 
 # Steering Committee
 
@@ -186,23 +187,23 @@ Elected April 22, 2024
 
 **Public Sector**
 
-1. Brian Hamlin, Curbside Management Strategic Advisor, Seattle DOT
+1. [Brian Hamlin](https://github.com/bhamlinSDOT) (**co-chair**), Curbside Management Strategic Advisor, Seattle DOT
 1. Tobias Marx, Parking Services Division Manager, City of Bend
-1. Jacob Larson, Applications Analyst, City of Omaha Parking and Mobility
-1. Elias Khoury, On-Street Parking Manager, City of San Jose
-1. David Harrison, Curbside Management & Shared Mobility Section Manager, City of Charlotte (Department of Transportation)
+1. [Jacob Larson](https://github.com/jlarsonOmahaNE) (**co-chair**), Applications Analyst, City of Omaha Parking and Mobility
+1. [Elias Khoury](https://github.com/alkhoury-elias), On-Street Parking Manager, City of San Jose
+1. [David Harrison](https://github.com/DHarrison-CDOT), Curbside Management & Shared Mobility Section Manager, City of Charlotte (Department of Transportation)
 1. Laurent Gauthier, Conseiller principal, méthode et recherche, Agence de mobilité durable, Montréal
-1. Matt Warfield, New Mobility Director, City of Boston Streets
+1. [Matt Warfield](https://github.com/mattawarfield), New Mobility Director, City of Boston Streets
 1. Zackary Campos, Transportation Planning Associate II, LADOT
 1. Kenya Wheeler, Principal Transportation Planner, SFMTA 
  
 **Private Sector**
 
-1. Rick Neubauer, CEO, Umojo
-1. James Barr, COO, Turnstone
-1. Jacob Malleau, Product Manager, CurbIQ
+1. [Rick Neubauer](https://github.com/rneubauer), CEO, Umojo
+1. [James Barr](https://github.com/jamesian-barr), COO, Turnstone
+1. [Jacob Malleau](https://github.com/jacobmalleau), Product Manager, CurbIQ
 1. Vishay Nihalani, Director of Product Management, Waymo
-1. Michael Schwartz, General Manager, Ride Report, INRIX
+1. [Michael Schwartz](https://github.com/mschwartzie), General Manager, Ride Report, INRIX
 1. Hayley Coleman Halphen, Head of Deployment, Urban Radar
 
 # Summary
