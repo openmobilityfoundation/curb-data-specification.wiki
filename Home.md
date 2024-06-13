@@ -187,7 +187,7 @@ Elected April 22, 2024
 
 **Public Sector**
 
-1. [Brian Hamlin](https://github.com/bhamlinSDOT) (**co-chair**), Curbside Management Strategic Advisor, Seattle DOT
+1. [Brian Hamlin](https://github.com/bhamlinSDOT) , Curbside Management Strategic Advisor, Seattle DOT
 1. Tobias Marx, Parking Services Division Manager, City of Bend
 1. [Jacob Larson](https://github.com/jlarsonOmahaNE) (**co-chair**), Applications Analyst, City of Omaha Parking and Mobility
 1. [Elias Khoury](https://github.com/alkhoury-elias), On-Street Parking Manager, City of San Jose
@@ -195,7 +195,7 @@ Elected April 22, 2024
 1. Laurent Gauthier, Conseiller principal, méthode et recherche, Agence de mobilité durable, Montréal
 1. [Matt Warfield](https://github.com/mattawarfield), New Mobility Director, City of Boston Streets
 1. Zackary Campos, Transportation Planning Associate II, LADOT
-1. Kenya Wheeler, Principal Transportation Planner, SFMTA 
+1. Kenya Wheeler (**co-chair**), Principal Transportation Planner, SFMTA 
  
 **Private Sector**
 
