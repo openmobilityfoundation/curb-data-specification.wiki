@@ -1,0 +1,46 @@
+### Web Conference - Curb Working Group
+ 
+* Monthly on a Tuesday call at 9am PT, 12pm ET, 5/6pm CET
+
+## Conference Call Info
+
+**Meeting ID:** 898 5980 7668 - Passcode 320307  
+https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
+
+**One tap mobile:** +13126266799,,89859807668#,,,,*320307# US (New York)
+
+**Dial by phone:** +1 929 436 2866 (US) ([Find your local number](https://zoom.us/u/aeJWJsuC2b))
+
+## **Agenda**
+
+### Meeting Agenda
+
+**Parking Data Standards - APDS and CDS**
+
+* Welcome (5 mins)
+* Announcements - Mitch Vars (5 mins)
+   * [New WGSC Co-chairs](https://github.com/openmobilityfoundation/curb-data-specification/wiki#steering-committee)
+
+* Presentation (30 mins)
+1.  [Jacob Larson](https://github.com/jlarsonOmahaNE), City of Omaha, Parking and Mobility
+2. TBD
+
+## **Organizers**
+
+- Hosts: [Jacob Larson](https://github.com/jlarsonOmahaNE), City of Omaha, Parking and Mobility
+- Note Taker: Brian Hamlin, SDOT
+- Facilitator: Mitch Vars, OMF
+- Outreach: Michael Schnuerle, OMF
+
+## Action Items and Decisions
+
+1. **All members**: Please review open issues and submit contributions [on Github](https://github.com/openmobilityfoundation/curb-data-specification/issues?q=is%3Aopen+is%3Aissue) where relevant to you. There just isn't enough time in meetings to discuss all open issues.
+
+## Minutes
+
+-  XX Attendees
+- [OMF Slides] Coming Soon
+- [Recording] Coming Soon - Password `Coming Soon`
+
+### Notes
+
