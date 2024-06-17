@@ -20,10 +20,9 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 * Welcome (5 mins)
 * Announcements - Mitch Vars (5 mins)
    * [New WGSC Co-chairs](https://github.com/openmobilityfoundation/curb-data-specification/wiki#steering-committee)
-
 * Presentation (30 mins)
-1.  [Jacob Larson](https://github.com/jlarsonOmahaNE), City of Omaha, Parking and Mobility
-2. TBD
+   *  [Jacob Larson](https://github.com/jlarsonOmahaNE), City of Omaha, Parking and Mobility
+   * TBD
 
 ## **Organizers**
 
