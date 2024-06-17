@@ -38,7 +38,7 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 ## Minutes
 
 -  XX Attendees
-- [OMF Slides] Coming Soon
+- [OMF Slides](https://docs.google.com/presentation/d/1pkaS2NOnyJXC48FBOw0f3IlD96_vRFYN2waxd5nvH9M/edit?usp=sharing)
 - [Recording] Coming Soon - Password `Coming Soon`
 
 ### Notes
