@@ -180,7 +180,7 @@ To be an official user of CDS globally you will need to create a recognized [Dat
 - [2024-04-02](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2024.04.02-Curb) - **USDOT SMART Grant Successes and Challenges** w/ Appyway
 - [2024-04-30](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2024.04.30-Curb) - **CDS Technical Implementations** and RFPs and Contract Renewals w/ Joint Office of Energy and Transportation
 - [2024-05-28](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2024.05.28-Curb) - **Prioritizing New CDS Features** w/ Stoovo
-- [2024-06-25](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2024.06.25-Curb) - **Parking Data Standards - APDS and CDS**
+- [2024-06-25](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2024.06.25-Curb) - **Parking Data Standards - APDS and CDS** w/ Omaha and APDS
 
 # Steering Committee
 
