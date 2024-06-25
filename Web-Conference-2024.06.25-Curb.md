@@ -21,10 +21,11 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 * Announcements - Mitch Vars (5 mins)
    * [New WGSC Co-chairs](https://github.com/openmobilityfoundation/curb-data-specification/wiki#steering-committee)
    * Webinar, June 26 - [Curb Management for Policy makers](https://www.eventbrite.com/e/curb-management-for-policymakers-tickets-915426494287) 
+* Overview of Organizations - Mitch Vars (5 mins)
 * Presentation 
    *  Michael Drow, Parking Revenue Recovery Services (10 mins)
    *  [Jacob Larson](https://github.com/jlarsonOmahaNE), City of Omaha, Parking and Mobility (10 mins)
-*  Q & A
+*  Recap of specs and Q & A
 
 ## **Organizers**
 
