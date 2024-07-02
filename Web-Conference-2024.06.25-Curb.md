@@ -83,3 +83,4 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 #### Get Involved
  - Mitch V wraps up the meeting.
  - Next meeting July 23
+ - OMF blog post [Understanding the Relationship Between CDS & APDS](https://www.openmobilityfoundation.org/understanding-the-relationship-between-cds-apds/) from August 2022
