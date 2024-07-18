@@ -30,7 +30,7 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 
 ## **Organizers**
 
-- Hosts: TBD
+- Hosts: Jacob Larson, Omaha
 - Note Taker: TBD
 - Facilitator: Mitch Vars, OMF
 - Outreach: Michael Schnuerle, OMF
