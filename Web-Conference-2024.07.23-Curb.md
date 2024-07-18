@@ -15,7 +15,7 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 
 ### Meeting Agenda
 
-**Parking Data Standards - APDS and CDS**
+**Computer vision for curbside management**
 
 * Welcome (5 mins)
 * Announcements - Mitch Vars (5 mins)
