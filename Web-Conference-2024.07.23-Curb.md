@@ -31,7 +31,7 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 ## **Organizers**
 
 - Hosts: Jacob Larson, Omaha
-- Note Taker: TBD
+- Note Taker: Matt Warfield, Boston
 - Facilitator: Mitch Vars, OMF
 - Outreach: Michael Schnuerle, OMF
 
