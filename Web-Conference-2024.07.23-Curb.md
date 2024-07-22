@@ -21,12 +21,12 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 * Announcements - Mitch Vars (5 mins)
 * Presentation 
    * Solar powered LPR, Privacy, Security - Umojo (10 mins)
+* Computer vision elements in CDS Events
 * Shareout and Discussion
    * Turnstone 
    * SFMTA
    * Curb Working Group Steering Committee members
    * Working Group participants
-   * Computer vision elements in CDS Events
 
 ## **Organizers**
 
