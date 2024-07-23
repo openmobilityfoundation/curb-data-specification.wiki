@@ -20,7 +20,7 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 * Welcome (5 mins)
 * Announcements - Mitch Vars (5 mins)
 * Presentation 
-   * Solar powered LPR, Privacy, Security - Umojo (10 mins)
+   * occupancy, courier pickup/drop-offs, and payment compliance, privacy, security - Umojo (10 mins)
 * Computer vision elements in CDS Events
 * Shareout and Discussion
    * Turnstone 
