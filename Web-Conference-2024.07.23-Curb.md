@@ -20,7 +20,7 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 * Welcome (5 mins)
 * Announcements - Mitch Vars (5 mins)
 * Presentation 
-   * occupancy, courier pickup/drop-offs, and payment compliance, privacy, security - Umojo (10 mins)
+   * Occupancy, courier pickup/drop-offs, and payment compliance, privacy, security - Umojo (10 mins)
 * Computer vision elements in CDS Events
 * Shareout and Discussion
    * Turnstone 
@@ -41,9 +41,9 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 
 ## Minutes
 
-- X Attendees
+- 59 Attendees
 - [OMF Slides](https://docs.google.com/presentation/d/1SwGOa7nQMV_aymTrSZOyKx7c4McHcmAiywUB-6X-8Uo/edit?usp=sharing)
-- [Recording](TBD) - Password ``
+- [Recording](https://us02web.zoom.us/rec/share/EnkrbrEa3zrcHFTFHwj7j9MnmsZciFEqceeNf9lb4tGVOsf1XkG7ox6ZLS2L_E2O.ZqOpcw-8VIf8rM0G) - Password `6fVVJNu@`
 
 ### Notes
 
