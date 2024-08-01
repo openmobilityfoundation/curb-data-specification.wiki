@@ -37,8 +37,8 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 
 ## Action Items and Decisions
 
+1. Watch for Umojo issue around adding computer vision fields
 1. Register for the [OMF Summit](http://openmobilityfoundation.org/omf-summit-2024/), free for members, and 50% off now with CoMotion early bird ticket
-1. 
 
 ## Minutes
 
