@@ -22,7 +22,7 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 * Scaling SMART Pilots to Programs
    * How to turn a SMART grant or pilot into an institutional program - SFMTA
    * Vendors and industry efforts to institutionalize city pilots - INRIX
-   * SMART Round 2: What are your big aspirations and goals? - San Jose
+   * SMART Stage 2: What are your big aspirations and goals? - San Jose
 
 ## **Organizers**
 
