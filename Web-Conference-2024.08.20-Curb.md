@@ -15,7 +15,7 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 
 ### Meeting Agenda
 
-**SMART: Scaling to Permanent Curb Programs**
+**SMART: Scaling Curb Pilots to Permanent Programs**
 
 * Welcome (5 mins)
 * Announcements (5 mins)
