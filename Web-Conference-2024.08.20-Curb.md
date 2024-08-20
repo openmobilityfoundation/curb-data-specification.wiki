@@ -27,7 +27,7 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 ## **Organizers**
 
 - Hosts: Kenya Wheeler, SFMTA
-- Note Taker: TBD
+- Note Taker: Mitch Vars, OMF
 - Facilitator: Mitch Vars, OMF
 - Outreach: Michael Schnuerle, OMF
 
@@ -37,9 +37,9 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 
 ## Minutes
 
-- X Attendees
-- [OMF Slides]()
-- [Recording]() - Password ``
+- 53 Attendees
+- [OMF Slides](https://docs.google.com/presentation/d/16XIXPPU7awAH_dVKRm2KBrIoXirVafO9pceezdE6o30/edit?usp=sharing)
+- [Recording](https://us02web.zoom.us/rec/share/r4E3xrZSmb2p8Oe_kvf0-t3uDGyAsjwKtjqejGtz3xRJkw8AFs805ZTMqZETP0Fv.h9DdyjhBFYTTmFZo) - Password `!39mfj+f`
 
 ### Notes
 
