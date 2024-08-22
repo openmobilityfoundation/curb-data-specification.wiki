@@ -85,10 +85,13 @@ Public Sector:
 1. Pittsburgh, PA, USA (DOMI)
 1. Chicago, IL, USA
 1. London, England
+1. Miami-Dade County, FL, USA
+1. Portland, OR, USA
+1. Boston, MA, USA
 
 Private Sector:
 
-14. [Populus](https://www.populus.ai/) - San Francisco, CA, USA
+17. [Populus](https://www.populus.ai/) - San Francisco, CA, USA
 1. [Vianova](https://www.vianova.io/) - Paris, France
 1. [Automotus](https://www.automotus.co/) - Los Angeles, CA, USA
 1. [Blue Systems](https://www.bluesystems.ai/) - Paris, France
@@ -105,7 +108,10 @@ Private Sector:
 1. [DataGovs](https://datagovs.com/) - Miami, FL, USA
 1. [Numina](https://numina.co/) - Brooklyn, NY, USA
 1. [YCurb](https://www.ycurb.ai/) - San Francisco, CA, USA
-1. [INRIX](https://inrix.com/) - Kirkland, WA
+1. [INRIX](https://inrix.com/) - Kirkland, WA, USA
+1. [AppyWay](https://appyway.com/) - London, England
+1. [Modii](https://www.modii.co/) - Denver, CO, USA
+1. [Eleven-X](https://eleven-x.com/) - Waterloo, ON, Canada
 
 If you'd like to add your name to the list, please [let us know](https://www.openmobilityfoundation.org/get-in-touch/).  
 
