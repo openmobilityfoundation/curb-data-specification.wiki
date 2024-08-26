@@ -33,7 +33,7 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 
 ## Action Items and Decisions
 
-1. ...
+1. Get your [OMF Summit early bird tickets](https://www.openmobilityfoundation.org/omf-summit-2024/) through the end of August
 
 ## Minutes
 
