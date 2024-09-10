@@ -25,7 +25,7 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
    * Seattle, CurbIQ
    * Minneapolis, Umojo
    * San Jose, Umojo
-   * PDOT?
+   * PBOT?
    * SFMTA?
 
 ## **Organizers**
