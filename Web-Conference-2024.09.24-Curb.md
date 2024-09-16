@@ -22,7 +22,6 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 * First CDS Learnings from SMART - Mitch Vars, OMF
    * SMART Status and Implementation Reports - Em Burnett, OMF
    * Capturing SMART Learnings in GitHub - Mitch Vars, OMF
-   * Seattle, CurbIQ
    * Minneapolis, Umojo
    * San Jose, Umojo
    * PBOT?
