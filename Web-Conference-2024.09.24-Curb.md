@@ -24,8 +24,7 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
    * Capturing SMART Learnings in GitHub - Mitch Vars, OMF
    * Minneapolis, Umojo
    * San Jose, Umojo
-   * PBOT?
-   * SFMTA?
+   * SFMTA
 
 ## **Organizers**
 
