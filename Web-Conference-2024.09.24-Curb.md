@@ -19,6 +19,8 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 
 * Welcome (5 mins) 
 * Announcements (5 mins)
+   * SMART Status and Implementation Reports - Em Burnett, OMF
+   * OMF Summit - Angela Giacchetti, OMF
 * First CDS Learnings from SMART - Mitch Vars, OMF
    * SMART Status and Implementation Reports - Em Burnett, OMF
    * Capturing SMART Learnings in GitHub - Mitch Vars, OMF
@@ -28,8 +30,8 @@ https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
 
 ## **Organizers**
 
-- Hosts: Jacob Larson, Omaha
-- Note Taker: TBD
+- Hosts: Mitch Vars, OMF
+- Note Taker: Mitch Vars, OMF
 - Facilitator: Mitch Vars, OMF
 - Outreach: Mitch Vars, OMF
 
