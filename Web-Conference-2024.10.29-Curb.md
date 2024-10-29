@@ -12,7 +12,7 @@
 
 * Welcome (5 mins) 
 * Announcements (5 mins)
-* Modeled Curbside Data in Seattle (15 mins)
+* Presentation: Modeled Curbside Data in Seattle (15 mins) w/ Turnstone
 * Review current state and finish work on Curb Objects #[123](https://github.com/openmobilityfoundation/curb-data-specification/issues/123) - Curb IQ
 
 ## **Organizers**
