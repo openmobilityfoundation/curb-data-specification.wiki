@@ -13,7 +13,11 @@
 * Welcome (5 mins) 
 * Announcements (5 mins)
 * Presentation: Modeled Curbside Data in Seattle (15 mins) w/ Turnstone
-* Review current state and finish work on Curb Objects #[123](https://github.com/openmobilityfoundation/curb-data-specification/issues/123) - Curb IQ (30 mins)
+* Review current state and finish work on Curb Objects - Curb IQ (30 mins)
+   * Issue #[123](https://github.com/openmobilityfoundation/curb-data-specification/issues/123)
+   * PR #[126](https://github.com/openmobilityfoundation/curb-data-specification/pull/126)
+   * Related: Define devices (like Computer-Vision cameras) #[147](https://github.com/openmobilityfoundation/curb-data-specification/issues/147), Zone relation (1-to-1 or 1-to-many) #[152](https://github.com/openmobilityfoundation/curb-data-specification/issues/152)
+
 
 ## **Organizers**
 
