@@ -28,9 +28,10 @@
 
 ## Action Items and Decisions
 
-1. Remove custom attributes from Curb Objects (could come in 1.2 if it's needed)
-1. Update curb object ids description in zones to specify it is area of influence
-1. Update curb zone id description in Objects to specify it is location of the object at which zone
+1. Remove custom _Object Type Attributes_ from Curb Objects (could come later in 1.2 if it's needed)
+1. Update curb object ids description in **Zones** to specify it is about the object's area of influence
+1. Update curb zone id description in **Objects** to specify it is closest location of the object at the zone 
+1. Keep curb events object id in **Events** as is so each object get its own event and details when needed
 1. Get your [OMF Summit tickets](https://www.openmobilityfoundation.org/omf-summit-2024/) 
 
 ## Minutes
@@ -75,7 +76,7 @@ Object Type Attributes
 - 3 options
    - Allow anyone to determine their own key value pairs - Later if we define them, everyone's made up values will break 
    - If we require and define each attribute, then make a change later, that's a breaking change. And it's going to complex to define each of these
-   - Do an MVP and don't include attributes in 1.1, 
+   - Do an MVP and don't include attributes in 1.1 
 - A bit of scope creep for OMF/CDS
 - CurbIQ, Umojo, Turnstone - eliminate the custom attributes table, there are other priorities for CDS than the time involved for this, MVP here
 - 1.1 could not include custom attributes, then we can add them in 1.2 and it would not be breaking.
