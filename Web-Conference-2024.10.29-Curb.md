@@ -22,14 +22,16 @@
 ## **Organizers**
 
 - Hosts: Jacob Larson, Omaha
-- Note Taker: TBD
+- Note Taker: Michael Schnuerle, OMF
 - Facilitator: Michael Schnuerle, OMF
 - Outreach: Michael Schnuerle, OMF
 
 ## Action Items and Decisions
 
+1. Remove custom attributes from Curb Objects (could come in 1.2 if it's needed)
+1. Update curb object ids description in zones to specify it is area of influence
+1. Update curb zone id description in Objects to specify it is location of the object at which zone
 1. Get your [OMF Summit tickets](https://www.openmobilityfoundation.org/omf-summit-2024/) 
-1. ...
 
 ## Minutes
 
@@ -51,7 +53,7 @@
 - Hardware based sensing, not always practical, manage hardware, cost, staff time. Instead USDOT SMART grant data driven approach
 - Future - SDOT record of truth, SMART is helping what's possible
 
-**Curb Objects **
+**Curb Objects**
 
 - **Goal**: Consensus on how curb objects are added to CDS 1.1
 - Are there custom object fields for each type of object?
