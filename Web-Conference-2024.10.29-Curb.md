@@ -32,6 +32,7 @@
 1. Update curb object ids description in **Zones** to specify it is about the object's area of influence
 1. Update curb zone id description in **Objects** to specify it is closest location of the object at the zone 
 1. Keep curb events object id in **Events** as is so each object get its own event and details when needed
+1. Leave your feedback on the Curb Object proposal ASAP before we merge it to the 'dev' branch: #[126](https://github.com/openmobilityfoundation/curb-data-specification/pull/126)
 1. Get your [OMF Summit tickets](https://www.openmobilityfoundation.org/omf-summit-2024/) 
 
 ## Minutes
