@@ -28,7 +28,7 @@
 
 ## Action Items and Decisions
 
-1. Remove custom _Object Type Attributes_ from Curb Objects (could come later in 1.2 if it's needed)
+1. Remove proposed custom _Object Type Attributes_ from Curb Objects (could come later in 1.2 if it's needed)
 1. Update curb object ids description in **Zones** to specify it is about the object's area of influence
 1. Update curb zone id description in **Objects** to specify it is closest location of the object at the zone 
 1. Keep curb events object id in **Events** as is so each object get its own event and details when needed
