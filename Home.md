@@ -103,9 +103,6 @@ Private Sector:
 1. [Univrses](https://univrses.com/) - Stockholm, Sweden
 1. [Urban Radar](https://urbanradar.io/)- Reims, France
 1. [Tranzito](https://tranzito.org) - Alameda, CA, USA
-1. [Google Maps](https://mapsplatform.google.com/) - New York, NY, USA
-1. [Smarking](https://www.smarking.com/) - San Francisco, CA, USA
-1. [DataGovs](https://datagovs.com/) - Miami, FL, USA
 1. [Numina](https://numina.co/) - Brooklyn, NY, USA
 1. [YCurb](https://www.ycurb.ai/) - San Francisco, CA, USA
 1. [INRIX](https://inrix.com/) - Kirkland, WA, USA
