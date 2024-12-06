@@ -17,6 +17,7 @@
    * CDS [Curb Objects](https://github.com/openmobilityfoundation/curb-data-specification/pull/126) Update
 * Presentation: TBD (10 mins)
 * Event Payment Methods - #[157](https://github.com/openmobilityfoundation/curb-data-specification/issues/157) (20 mins) 
+* Your Curb Plans and Goals for 2025 (10 mins)
 
 ## **Organizers**
 
