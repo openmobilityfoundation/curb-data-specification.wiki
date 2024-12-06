@@ -11,10 +11,10 @@
 
 * Welcome (5 mins) 
 * Announcements (15 mins)
-   * OMF Summit Recap
+   * [OMF Summit Recap](https://www.openmobilityfoundation.org/5-key-takeaways-2024-omf-summit/)
    * 2025 Conferences
-   * CDS 1.0.1 Patch
-   * CDS Curb Objects Update
+   * CDS [1.0.1 Patch](https://github.com/openmobilityfoundation/curb-data-specification/milestone/6)
+   * CDS [Curb Objects](https://github.com/openmobilityfoundation/curb-data-specification/pull/126) Update
 * Presentation: TBD (10 mins)
 * Event Payment Methods - #[157](https://github.com/openmobilityfoundation/curb-data-specification/issues/157) (20 mins) 
 
