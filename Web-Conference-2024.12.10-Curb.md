@@ -17,7 +17,7 @@
    * CDS 1.0.1 Patch
    * CDS Curb Objects Update
 * Presentation: TBD (10 mins)
-* Event Payment Types (20 mins)
+* Event Payment Types - #[157](https://github.com/openmobilityfoundation/curb-data-specification/issues/157) (20 mins) 
 
 ## **Organizers**
 
