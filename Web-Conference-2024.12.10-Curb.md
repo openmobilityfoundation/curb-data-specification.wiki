@@ -22,7 +22,7 @@
 ## **Organizers**
 
 - Hosts: Kenya Wheeler, SFMTA
-- Note Taker: TBD
+- Note Taker: Brian Hamlin, SDOT
 - Facilitator: Michael Schnuerle, OMF
 - Outreach: Michael Schnuerle, OMF
 
