@@ -32,7 +32,7 @@
 
 ## Minutes
 
-- X Attendees
+- 41 Attendees
 - [OMF Slides](https://docs.google.com/presentation/d/1e0nrw4fK80vCEhC8BS1h1FOer-dProFAJaAQsOr_NHA/edit?usp=sharing)
 - [Recording](https://us02web.zoom.us/rec/share/z1H-z7zbMWP-fTkwCyysWqUcNCzMnBj3MscLINQnkbWujiMwcDR-HqxVBk61Kmoy.nwaDI8RqVgBHP1Iz) - Password `QGM0&&Mx`
 
