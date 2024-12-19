@@ -30,9 +30,9 @@
 
 1. Let OMF know what conferences you will be attending
 1. Provide comments of latest branch of [Curb Objects](https://github.com/openmobilityfoundation/curb-data-specification/pull/126)
-1. Open github discussion re: OGC 
+1. Open github discussion re: OGC (Open Geospatial Consortium)
 1. Create list of potential payment options and a list of use cases for payment methods on github [#157](https://github.com/openmobilityfoundation/curb-data-specification/issues/157)
-1. Adjust the next WG meeting to not overlap with TRB
+1. Adjust the next Jan 7 WG meeting to not overlap with TRB
 
 
 ## Minutes
@@ -76,4 +76,4 @@
 
 
 ### Wrap Up
- - Next meeting will be adjusted after the holidays in January to not overlap with TRB. Be on the lookout!
+ - Next meeting will be adjusted after the holidays on January 7 to not overlap with TRB. Be on the lookout!
