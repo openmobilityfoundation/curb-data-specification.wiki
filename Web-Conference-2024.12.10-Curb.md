@@ -76,4 +76,4 @@
 
 
 ### Wrap Up
- - Next meeting will be adjusted after the holidays on January 7 to not overlap with TRB. Be on the lookout!
+ - Next meeting will be adjusted so it won't be after the holidays on January 7 to not overlap with TRB. Be on the lookout! Now scheduled for Jan 28.
