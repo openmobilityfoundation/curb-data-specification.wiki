@@ -35,7 +35,7 @@
 
 ## Minutes
 
-- ## Attendees
+- [XX] Attendees
 - OMF Slides
 - Recording - Password: 
 
