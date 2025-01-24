@@ -16,6 +16,10 @@
   
 
 * Discussion of Current GitHub Issues/PRs
+   * [#145 Data Structure Challenge](https://github.com/openmobilityfoundation/curb-data-specification/issues/145)
+   *  [#146 Add Additional Field to Events API for Computer-Vision based systems](https://github.com/openmobilityfoundation/curb-data-specification/issues/146)
+   * [#148 Establish between 1-3 Standardized Naming Schemas for Zone Names](https://github.com/openmobilityfoundation/curb-data-specification/issues/148)
+   * [#149 There is no way to provide double parking event locations in the Events API with exact location](https://github.com/openmobilityfoundation/curb-data-specification/issues/149)
 
 
 
