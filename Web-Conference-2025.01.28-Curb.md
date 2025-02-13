@@ -30,6 +30,7 @@
 ## Action Items and Decisions
 
 1. Let OMF know what conferences you will be attending in 2025
+2. Leave feedback/comments on the GitHub issues listed above
 
 
 ## Minutes
