@@ -23,7 +23,7 @@
 ## **Organizers**
 
 - Hosts: Kenya Wheeler, SFMTA
-- Note Taker: Brian Hamlin, SDOT
+- Note Taker: Mitch Vars, OMF
 - Facilitator: Mitch Vars, OMF
 - Outreach: Mitch Vars, OMF
 
