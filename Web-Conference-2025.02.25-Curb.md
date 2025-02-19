@@ -16,11 +16,17 @@
  
 * Seattle Webmaps and CDS APIs - Bryan Hamlin, SDOT - Michael Schnuerle, OMF (15 mins)
 * Discussion of Current GitHub Issues/PRs - Mitch Vars (30 mins)
-  * [#96 Add Connected Work Zones (former WZDx) reference](https://github.com/openmobilityfoundation/curb-data-specification/pull/96)
-  * [#136 Clarify designated_period_except definition](https://github.com/openmobilityfoundation/curb-data-specification/pull/136) 
-  * [#140 Add event_time query parameter to events endpoint](https://github.com/openmobilityfoundation/curb-data-specification/pull/140)
-  * [#158 Add Payment Channel and Method to Curb Events](https://github.com/openmobilityfoundation/curb-data-specification/pull/158/files) 
+
+
   * [#171 Added linestring geom to curb zone](https://github.com/openmobilityfoundation/curb-data-specification/pull/171)
+  * [#158 Add Payment Channel and Method to Curb Events](https://github.com/openmobilityfoundation/curb-data-specification/pull/158/files)
+  * [#140 Add event_time query parameter to events endpoint](https://github.com/openmobilityfoundation/curb-data-specification/pull/140) 
+  * [#136 Clarify designated_period_except definition](https://github.com/openmobilityfoundation/curb-data-specification/pull/136) 
+  * [#96 Add Connected Work Zones (former WZDx) reference](https://github.com/openmobilityfoundation/curb-data-specification/pull/96)
+
+
+
+
    
 
 ## **Organizers**
