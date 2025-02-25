@@ -10,9 +10,8 @@
 **APIs, Webmaps and GitHub Pull Request Review**
 
 * Welcome (5 mins) 
-* Announcements (10 mins)
-   * 2025 Conferences
-   * SMART Collab Update
+* Announcements (5 mins)
+   * Upcoming Events
  
 * Seattle Webmaps and CDS APIs - Bryan Hamlin, SDOT - Jacob Malleau, CurbIQ - Michael Schnuerle, OMF (15 mins)
 * Discussion of Current GitHub Issues/PRs - Mitch Vars (30 mins)
