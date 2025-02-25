@@ -14,7 +14,7 @@
    * 2025 Conferences
    * SMART Collab Update
  
-* Seattle Webmaps and CDS APIs - Bryan Hamlin, SDOT - Michael Schnuerle, OMF (15 mins)
+* Seattle Webmaps and CDS APIs - Bryan Hamlin, SDOT - Jacob Malleau, CurbIQ - Michael Schnuerle, OMF (15 mins)
 * Discussion of Current GitHub Issues/PRs - Mitch Vars (30 mins)
 
 
