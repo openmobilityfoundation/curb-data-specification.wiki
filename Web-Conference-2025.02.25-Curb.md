@@ -38,7 +38,7 @@
 
 ## Minutes
 
-- [53] Attendees
+- 53 Attendees
 - [OMF Slides](https://docs.google.com/presentation/d/16SfaYxdSmUAALqj-tdAExVJD6iZHKYDyrcaR8_aYs1k/edit?usp=sharing)
 - [Recording](https://us02web.zoom.us/rec/share/pf3yMrTJNx-eq7unfJRAVcgWA5AlBlcwOkCsRY4dsLIWk_ZPdvDruMsOfAPkFPiw.IlnbRgcp8b_EHRuS) - Password: `2%^rVHWD`
 
