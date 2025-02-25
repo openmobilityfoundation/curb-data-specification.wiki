@@ -45,8 +45,8 @@
 ## Minutes
 
 - [XX] Attendees
-- [OMF Slides]()
-- [Recording]()
+- OMF Slides - coming soon
+- Recording - coming soon
 - Password: ` `
 
 ### Notes
