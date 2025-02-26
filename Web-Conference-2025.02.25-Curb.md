@@ -26,7 +26,7 @@
 ## **Organizers**
 
 - Hosts: Jacob Larson, Omaha
-- Note Taker: 
+- Note Taker: Mitch Vars, OMF
 - Facilitator: Mitch Vars, OMF
 - Outreach: Mitch Vars, OMF
 
