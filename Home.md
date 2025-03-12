@@ -213,7 +213,7 @@ Elected April 22, 2024
 1. [Rick Neubauer](https://github.com/rneubauer), CEO, Umojo
 1. [James Barr](https://github.com/jamesian-barr), COO, Turnstone
 1. [Jacob Malleau](https://github.com/jacobmalleau), Product Manager, CurbIQ
-1. Vishay Nihalani, Director of Product Management, Waymo
+1. Matt Thrasher, Senior Product Manager, Waymo
 1. [Michael Schwartz](https://github.com/mschwartzie), General Manager, Ride Report, INRIX
 1. Hayley Coleman Halphen, Head of Deployment, Urban Radar
 
