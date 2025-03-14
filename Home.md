@@ -109,6 +109,7 @@ Private Sector:
 1. [AppyWay](https://appyway.com/) - London, England
 1. [Modii](https://www.modii.co/) - Denver, CO, USA
 1. [Eleven-X](https://eleven-x.com/) - Waterloo, ON, Canada
+1. [AglaiaSense](https://aglaiasense.com/) - Fremont, CA 
 
 If you'd like to add your name to the list, please [let us know](https://www.openmobilityfoundation.org/get-in-touch/).  
 
