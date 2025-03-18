@@ -216,7 +216,7 @@ Elected April 22, 2024
 1. [Jacob Malleau](https://github.com/jacobmalleau), Product Manager, CurbIQ
 1. Matt Thrasher, Senior Product Manager, Waymo
 1. [Michael Schwartz](https://github.com/mschwartzie), General Manager, Ride Report, INRIX
-1. Hayley Coleman Halphen, Head of Deployment, Urban Radar
+1. Hernan Mejia, Head of Deployment, Urban Radar
 
 # Summary
 
