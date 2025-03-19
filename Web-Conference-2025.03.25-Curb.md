@@ -7,17 +7,17 @@
 
 ## **Agenda**
 
-Coming Soon
-
 * Welcome (5 mins) 
 * Announcements (5 mins)
    * Upcoming Events
+* LPR for enforcement and occupancy - SFMTA (15 mins)
 * Discussion of Current GitHub Issues/PRs - Mitch Vars (30 mins)
+  * Real-time availability data in the Curbs API
   * [#136 Clarify designated_period_except definition](https://github.com/openmobilityfoundation/curb-data-specification/pull/136) 
 
 ## **Organizers**
 
-- Hosts: 
+- Hosts: Jacob Larson - Omaha, Kenya Wheeler - SFMTA
 - Note Taker: Mitch Vars, OMF
 - Facilitator: Mitch Vars, OMF
 - Outreach: Mitch Vars, OMF
