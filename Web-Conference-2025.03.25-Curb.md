@@ -12,8 +12,10 @@
    * Upcoming Events
 * LPR for enforcement and occupancy - SFMTA (15 mins)
 * Discussion of Current GitHub Issues/PRs - Mitch Vars (30 mins)
-  * Real-time availability data in the Curbs API
-  * [#136 Clarify designated_period_except definition](https://github.com/openmobilityfoundation/curb-data-specification/pull/136) 
+  * Real-time availability data in the Curbs API 
+  * Edge Cases for Parking Policies
+  * Designating Driveways in CDS
+
 
 ## **Organizers**
 
