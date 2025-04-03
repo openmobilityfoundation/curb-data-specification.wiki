@@ -206,7 +206,7 @@ Elected April 22, 2024
 1. [Elias Khoury](https://github.com/alkhoury-elias), On-Street Parking Manager, City of San Jose
 1. [David Harrison](https://github.com/DHarrison-CDOT), Curbside Management & Shared Mobility Section Manager, City of Charlotte (Department of Transportation)
 1. Laurent Gauthier, Conseiller principal, méthode et recherche, Agence de mobilité durable, Montréal
-1. [Matt Warfield](https://github.com/mattawarfield)/Sam Brenner, New Mobility Director, City of Boston Streets
+1. Sam Brenner, New Mobility Director, City of Boston Streets
 1. Zackary Campos, Transportation Planning Associate II, LADOT
 1. [Kenya Wheeler](https://github.com/sfmta0kw) (**co-chair**), Principal Transportation Planner, SFMTA 
  
