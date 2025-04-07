@@ -12,5 +12,8 @@
 * [Pilot Project Guide](https://docs.google.com/document/d/1Mb1wpy4AFJ1MLvDpSIJsii4_1j2JC16NxNUVPI5BMNM/edit?usp=sharing)
 * [Curbs Use Cases](https://github.com/openmobilityfoundation/curb-data-specification/wiki/CDS-Curbs-Use-Cases)
 
+**1.1.0 Release**
+* [Release 1.1.0 Plan](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Release-1.1.0)
+
 **1.0.0 Release**
 * [Release 1.0.0 Plan](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Release-1.0.0)
