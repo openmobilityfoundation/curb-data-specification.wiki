@@ -10,6 +10,7 @@
 * [Policy Language Guidance](https://github.com/openmobilityfoundation/governance/blob/main/technical/OMF-CDS-Policy-Language-Guidance.md)
 * [Architectural Decisions](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Curb-Architectural-Decisions)
 * [Pilot Project Guide](https://docs.google.com/document/d/1Mb1wpy4AFJ1MLvDpSIJsii4_1j2JC16NxNUVPI5BMNM/edit?usp=sharing)
+* [Getting Started Guide](https://docs.google.com/document/d/1fHG6w7bzNN6Bf0asWHzAYIENVcUbEc2aRYRl7wVXtMc/edit?usp=sharing)
 * [Curbs Use Cases](https://github.com/openmobilityfoundation/curb-data-specification/wiki/CDS-Curbs-Use-Cases)
 
 **1.1.0 Release**
