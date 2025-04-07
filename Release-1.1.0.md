@@ -2,7 +2,7 @@
 
 - Release Notes TBD
 - Release PR TBD
-- 1.1.0 Milestone: [Issues and Pull Requests](https://github.com/openmobilityfoundation/curb-data-specification/milestone/2)
+- 1.1.0 Milestone: [Issues and Pull Requests](https://github.com/openmobilityfoundation/curb-data-specification/milestone/4)
 - [Working Group Meetings](https://github.com/openmobilityfoundation/curb-data-specification/wiki#meeting-agendas)
 
 ## Version
