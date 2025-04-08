@@ -13,7 +13,7 @@ According to our semantic versioning, this is a [minor release](https://github.c
 
 The 1.1.0 minor release will include the following features.
 
-**General***
+**General**
 
 - Connected Work Zone support #[96](https://github.com/openmobilityfoundation/curb-data-specification/pull/96)
 
