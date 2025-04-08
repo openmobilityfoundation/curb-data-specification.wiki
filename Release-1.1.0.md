@@ -15,11 +15,11 @@ The 1.1.0 minor release will include the following features.
 
 **General***
 
-...
+- Connected Work Zone support #[96](https://github.com/openmobilityfoundation/curb-data-specification/pull/96)
 
 **New Features**
 
-...
+- Curb Objects #[126](https://github.com/openmobilityfoundation/curb-data-specification/pull/126)
 
 **Curbs API**
 
