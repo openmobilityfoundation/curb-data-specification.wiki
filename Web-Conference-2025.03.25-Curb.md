@@ -26,8 +26,9 @@
 
 ## Action Items and Decisions
 
-- ...
-
+- Umojo will open GitHub issue for real time availability change suggestions
+- Need issue for capturing special regulations in parking policy
+- Need issue for driveways breaking up zones
 
 ## Minutes
 
