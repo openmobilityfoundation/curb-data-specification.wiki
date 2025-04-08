@@ -26,15 +26,17 @@
 
 ## Action Items and Decisions
 
-
+- ...
 
 
 ## Minutes
 
-- XX Attendees
+- 37 Attendees
 - [OMF Slides](https://docs.google.com/presentation/d/155LKBN-DHXKXHev7ZMSD7aDYV8rjpHjukwYTdsM2pt4/edit?usp=sharing)
 - [Recording](https://us02web.zoom.us/rec/share/yhA4-K7bW2vBT_8mdG6JYtKgZG20uk3kY6X4bVFHM6jHYMeCI_n9WCxXRf0ow__I.3kTfkeGWcgv8JRMR) - Password: D&YjYpk8
+
 ### Notes
+
 #### Curb Working Group Intro and Announcements
 
 -   Kenya Wheeler (KW) opened the meeting and introduced CDS
@@ -112,14 +114,6 @@
 
 -   CDS Zones are not supposed to span alleys or driveways so there's no way currently to apply a rules ( no stopping) to a driveway or alleyway.
 
-...
-
-
-
-
-
-
-
-
 ### Wrap Up
+
  - Next meeting April 22, 2025
