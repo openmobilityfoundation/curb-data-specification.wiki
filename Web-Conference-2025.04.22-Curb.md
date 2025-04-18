@@ -23,8 +23,8 @@
 
 - Hosts: Jacob Larson - Omaha, Kenya Wheeler - SFMTA
 - Note Taker: Mitch Vars, OMF
-- Facilitator: Mitch Vars, OMF
-- Outreach: Mitch Vars, OMF
+- Facilitator: Michael Schnuerle, OMF
+- Outreach: Michael Schnuerle, OMF
 
 ## Action Items and Decisions
 
