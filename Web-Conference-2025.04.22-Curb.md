@@ -11,7 +11,13 @@
 
 * Welcome (5 mins) 
 * Announcements (5 mins)
-* Pushing Real Time Events (15 mins)
+   * [CDS 1.1 Release](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Release-1.1.0)
+   * CDS [Steering Committee](https://github.com/openmobilityfoundation/curb-data-specification/wiki#steering-committee) Elections
+   * Seattle's [public CDS APIs](https://www.seattle.gov/transportation/projects-and-programs/programs/parking-program/seattle-smart-grant-digital-commercial-vehicle-permit-project-maps-and-data)
+* Pushing Real Time Events (15 mins) w/ CurbIQ
+   * Publishing events via "push" #[99](https://github.com/openmobilityfoundation/curb-data-specification/issues/99)
+   * Event types for real time enforcement #[173](https://github.com/openmobilityfoundation/curb-data-specification/issues/173)
+   * New Metric Type to Handle Additional Demand Sources  #[174](https://github.com/openmobilityfoundation/curb-data-specification/issues/174)
 
 ## **Organizers**
 
