@@ -26,16 +26,16 @@ The 1.1.0 minor release will include the following features.
 
 - Name and description in Policy and Rule #[175](https://github.com/openmobilityfoundation/curb-data-specification/pull/175)
 - Add a currency field for Rates #[120](https://github.com/openmobilityfoundation/curb-data-specification/issues/120)
-- Add more Curb Zone Availability info #[97](https://github.com/openmobilityfoundation/curb-data-specification/issues/97]
-- Add linestring geometry to curb zone #[171](https://github.com/openmobilityfoundation/curb-data-specification/issues/171]
+- Add more Curb Zone Availability info #[97](https://github.com/openmobilityfoundation/curb-data-specification/issues/97)
+- Add linestring geometry to curb zone #[171](https://github.com/openmobilityfoundation/curb-data-specification/issues/171)
 
 **Events API**
 
 - Add Payment Channel and Method #[158](https://github.com/openmobilityfoundation/curb-data-specification/pull/158)
 - Provide double parking event locations #[149](https://github.com/openmobilityfoundation/curb-data-specification/issues/149)
-- Define geometry for event_location Point #[129](https://github.com/openmobilityfoundation/curb-data-specification/issues/129]
-- Publishing events via Push mechanism #[99](https://github.com/openmobilityfoundation/curb-data-specification/issues/99]
-- Add start and end time as query parameters to the Events API #[107](https://github.com/openmobilityfoundation/curb-data-specification/issues/107]
+- Define geometry for event_location Point #[129](https://github.com/openmobilityfoundation/curb-data-specification/issues/129)
+- Publishing events via Push mechanism #[99](https://github.com/openmobilityfoundation/curb-data-specification/issues/99)
+- Add start and end time as query parameters to the Events API #[107](https://github.com/openmobilityfoundation/curb-data-specification/issues/107)
 
 **Metrics API**
 
