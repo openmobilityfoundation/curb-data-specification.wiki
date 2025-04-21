@@ -28,6 +28,7 @@ The 1.1.0 minor release will include the following features.
 - Add a currency field for Rates #[120](https://github.com/openmobilityfoundation/curb-data-specification/issues/120)
 - Add more Curb Zone Availability info #[97](https://github.com/openmobilityfoundation/curb-data-specification/issues/97)
 - Add linestring geometry to curb zone #[171](https://github.com/openmobilityfoundation/curb-data-specification/issues/171)
+- Define unique constraint on Policy [#178](https://github.com/openmobilityfoundation/curb-data-specification/pull/178)
 
 **Events API**
 
