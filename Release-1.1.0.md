@@ -15,7 +15,7 @@ The 1.1.0 minor release will include the following features.
 
 **General**
 
-- Connected Work Zone support #[96](https://github.com/openmobilityfoundation/curb-data-specification/pull/96)
+- Linking to External Overlapping Data Sources (WZDz, CWZ, etc) #[96](https://github.com/openmobilityfoundation/curb-data-specification/pull/96)
 - New data providers #[167](https://github.com/openmobilityfoundation/curb-data-specification/pull/167)
 
 **New Features**
@@ -35,7 +35,7 @@ The 1.1.0 minor release will include the following features.
 - Provide double parking event locations #[149](https://github.com/openmobilityfoundation/curb-data-specification/issues/149)
 - Define geometry for event_location Point #[129](https://github.com/openmobilityfoundation/curb-data-specification/issues/129)
 - Publishing events via Push mechanism #[99](https://github.com/openmobilityfoundation/curb-data-specification/issues/99)
-- Add start and end time as query parameters to the Events API #[107](https://github.com/openmobilityfoundation/curb-data-specification/issues/107)
+- Add start and end time as query parameters #[107](https://github.com/openmobilityfoundation/curb-data-specification/issues/107)
 
 **Metrics API**
 
