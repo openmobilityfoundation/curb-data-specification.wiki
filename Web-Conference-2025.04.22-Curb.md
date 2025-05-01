@@ -27,7 +27,8 @@
 - Outreach: Michael Schnuerle, OMF
 
 ## Action Items and Decisions
-Continue discussion of open PRs on GitHub so we can get these completed in accordance with the release timeline.
+- Continue discussion of open PRs on GitHub so we can get these completed in accordance with the release timeline.
+- Deadlines: May 9th -  issue submissions May 31- PR submissions
  ...
 
 ## Minutes
@@ -37,27 +38,27 @@ Continue discussion of open PRs on GitHub so we can get these completed in accor
 - [Recording](https://us02web.zoom.us/rec/share/0xkRfup5gue1lW_5YtAfOw-W4RLM6utU2vPUzrzmcMnDMOyZFOe4GAmYV6MAzhNh.a7KGQrVxZk9Wyhmp) - Password: `@=1EcpBn`
 
 ### Notes
-Announcements -  Michael Schuerle (MS)
+### Announcements -  Michael Schuerle (MS)
 
 Open Mobility Mixer coming up in Louisville as well as other events on OMF calendar
 
-CDS 1.1 Release is coming soon
+**CDS 1.1 Release is coming soon**
 
 [Release plan](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Release-1.1.0) and deadlines.
 
-May 9th -  issue submission deadline
+- May 9th -  issue submission deadline
 
-May 31- PR deadline
+- May 31- PR deadline
 
-July '25 - Release Candidate Finalization
+- July '25 - Release Candidate Finalization
 
-CDS [Steering Committee](https://github.com/openmobilityfoundation/curb-data-specification/wiki#steering-committee) Elections - Call for nominations coming up. OMF members will receive email.
+**CDS [Steering Committee](https://github.com/openmobilityfoundation/curb-data-specification/wiki#steering-committee) Elections** - Call for nominations coming up. OMF members will receive email.
 
 Brain Hamlin ( BH) - Seattle's [public CDS APIs](https://www.seattle.gov/transportation/projects-and-programs/programs/parking-program/seattle-smart-grant-digital-commercial-vehicle-permit-project-maps-and-data) Web map and public facing APIs, including Events are now available for use. Event data will be backfilled with data from month of April by end of week. Documentation available. Looking for public feedback.
 
-Pushing Real Time Events (40 mins) w/ CurbIQ - Jacob Malleau (JM)
+**Pushing Real Time Events** (40 mins) w/ CurbIQ - Jacob Malleau (JM)
 
-Adding Enforcement Attributes to Demand Data [#179](https://github.com/openmobilityfoundation/curb-data-specification/pull/179)
+**Adding Enforcement Attributes to Demand Data** [#179](https://github.com/openmobilityfoundation/curb-data-specification/pull/179)
 
 (MS) Two related issues bundled in this PR, event types for realtime information and new metric to handle additional demand sources. Realtime info includes 3 new types of events: citation given, vehicle read, and vehicle flagged. Metrics for count of total events.
 
@@ -89,7 +90,7 @@ David Von Stroh (DVS) Should there be a place here to include citation categorie
 
 (MS) Citations could be separated from transactions etc with a new object for each. These could be optional and non-breaking. Intentionally left out of first version - Feel free to leave comments on PR.
 
-Publishing events via Push mechanism [#99](https://github.com/openmobilityfoundation/curb-data-specification/issues/99), Push Events Endpoint [#180](https://github.com/openmobilityfoundation/curb-data-specification/pull/180)
+**Publishing events via Push mechanism** [#99](https://github.com/openmobilityfoundation/curb-data-specification/issues/99), **Push Events Endpoint** [#180](https://github.com/openmobilityfoundation/curb-data-specification/pull/180)
 
 (MS) Ability to push event data has been talked about fir some time. We now have a PR to add an optional endpoint. Modeled after how this is done in MDS. 
 
