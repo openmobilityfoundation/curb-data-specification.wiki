@@ -7,7 +7,7 @@
 
 ## **Agenda**
 
-** CDS 1.1 Issue Review
+**CDS 1.1 Issue Review**
 
 * Welcome (5 mins) 
 * Announcements (15 mins)
