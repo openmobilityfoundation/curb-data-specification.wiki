@@ -194,6 +194,7 @@ To be an official user of CDS globally you will need to create a recognized [Dat
 - [2025-02-25](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2025.02.25-Curb) - **APIs, Webmaps and GitHub Pull Request Review** w/ Seattle
 - [2025-03-25](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2025.03.25-Curb) - **LPR for Enforcement and Occupancy Data Collection** w/ SFMTA
 - [2025-04-22](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2025.04.22-Curb) - **Pushing Real Time Events** w/ CurbIQ
+- [2025-05-20](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2025.05.20-Curb) - **CDS 1.1 Issue Review**
 
 # Steering Committee
 
