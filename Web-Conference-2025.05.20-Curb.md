@@ -12,6 +12,7 @@
 * Welcome (5 mins) 
 * Announcements (15 mins)
    * CDS [Steering Committee](https://github.com/openmobilityfoundation/curb-data-specification/wiki#steering-committee) Elections
+   * CDS 1.1 Overview
 * CDS 1.1 Issue Review (40 mins) 
    * Exception rules - [link](https://github.com/openmobilityfoundation/curb-data-specification/pull/136)
    * EV charging events - [link](https://github.com/openmobilityfoundation/curb-data-specification/issues/115)
