@@ -10,7 +10,7 @@
 **CDS 1.1 Issue Review**
 
 * Welcome (5 mins) 
-* Announcements (15 mins)
+* Announcements (10 mins)
    * CDS [Steering Committee](https://github.com/openmobilityfoundation/curb-data-specification/wiki#steering-committee) Elections
    * CDS 1.1 Overview
 * CDS 1.1 Issue Review (40 mins) 
@@ -33,7 +33,7 @@
 ## Minutes
 
 - X Attendees
-- [OMF Slides]()
+- [OMF Slides](https://docs.google.com/presentation/d/1NL-D9lAUNl2DaPDxh18ymjAKPowhNUvioREugrXY5gU/edit?usp=sharing)
 - [Recording]() - Password: ``
 
 ### Notes
