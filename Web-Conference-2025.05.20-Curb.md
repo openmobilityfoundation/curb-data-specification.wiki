@@ -17,12 +17,12 @@
    * Exception rules - [link](https://github.com/openmobilityfoundation/curb-data-specification/pull/136)
    * EV charging events - [link](https://github.com/openmobilityfoundation/curb-data-specification/issues/115)
    * Color - what do painting engineers use - [link](https://github.com/openmobilityfoundation/curb-data-specification/issues/168)
-   * PR for MDS alignment - [link](https://github.com/openmobilityfoundation/curb-data-specification/issues/17)
+   * MDS overlap, external data specs - [link](https://github.com/openmobilityfoundation/curb-data-specification/issues/17). [PR](https://github.com/openmobilityfoundation/curb-data-specification/pull/96)
 
 ## **Organizers**
 
-- Hosts: Jacob Larson - Omaha, Kenya Wheeler - SFMTA
-- Note Taker: Mitch Vars, OMF
+- Hosts: Michael Schnuerle, OMF
+- Note Taker: Michael Schnuerle, OMF
 - Facilitator: Michael Schnuerle, OMF
 - Outreach: Michael Schnuerle, OMF
 
@@ -32,9 +32,9 @@
 
 ## Minutes
 
-- X Attendees
+- 35 Attendees
 - [OMF Slides](https://docs.google.com/presentation/d/1NL-D9lAUNl2DaPDxh18ymjAKPowhNUvioREugrXY5gU/edit?usp=sharing)
-- [Recording]() - Password: ``
+- [Recording](https://us02web.zoom.us/rec/share/ZOieDD1YP2vp1N1BVvveJguBfwvYT0nCglmd92qZtitpw_VDZk3soiSAnAgpqMtj.ruQ7NJJnpZ48XP6C) - Password: `B#d9&c^r`
 
 ### Notes
 
