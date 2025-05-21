@@ -39,3 +39,30 @@
 ### Notes
 
 ...
+
+### Meeting Chat
+
+* 00:08:18	Michael Schnuerle (OMF):	Get started https://www.openmobilityfoundation.org/wp-content/uploads/2024/10/Getting-Started-with-CDS.pdf
+* 00:08:38	Michael Schnuerle (OMF):	Events http://openmobilityfoundation.org/2025-calendar/
+* 00:09:44	Michael Schnuerle (OMF):	Steering Committee nominations https://docs.google.com/forms/d/e/1FAIpQLSeGgn6mi4iE_e5sCFOK9kyiTybck4XfdUe-Ka-trMwSo_CQgQ/viewform
+* 00:12:25	Michael Schnuerle (OMF):	Release plan https://github.com/openmobilityfoundation/curb-data-specification/wiki/Release-1.1.0
+* 00:13:09	Brian Hamlin | Seattle DOT:	Thanks, Mitch!!
+* 00:13:19	Rick Neubauer (Umojo):	Thanks, Mitch!
+* 00:13:29	Kenya Wheeler, SFMTA (he/him):	Thank you, Mitch!
+* 00:13:44	Alex Demisch (SFMTA):	Thank you Mitch - great to get to know you and work with you!  See you around
+* 00:14:17	Christy Hirsch, Blue Systems:	yes, Mitch, your contributions are much appreciated!
+* 00:14:29	Brian Hamlin | Seattle DOT:	Angela was a powerhouse! She'll be missed
+* 00:14:56	Michael Schnuerle (OMF):	First issue: designated period exceptions https://github.com/openmobilityfoundation/curb-data-specification/pull/136
+* 00:16:24	Andrew Glass Hastings (OMF):	Thanks everyone for joining today! If you haven’t done so already, please change your name in Zoom to add your organization name.
+* 00:22:49	Michael Schnuerle (OMF):	Issue 2: EV charging https://github.com/openmobilityfoundation/curb-data-specification/issues/115
+* 00:28:49	John Lundstrom:	The guarantee is that the parking session will be able to contain the charging session from a timeline perspective.
+* The parking session will always be longer than the charging session.
+* Hopefully!
+* 00:33:45	John Lundstrom:	Correct, for our carshare service "EVIE" (agreed on the challenging like-sound for the word)
+* 00:34:54	Rick Neubauer (Umojo):	I believe most chargers work with OCPP (Open charge point protocol - Open Charge Alliance)
+* 00:36:27	Felix Mark (INRIX):	Good to know, thx Rick and Nathan.
+* 00:39:28	David Von Stroh:	under “activities” do we want to make a distinction between “travel” and “transit only travel” ?
+* 00:51:21	Michael Schnuerle (OMF):	Issue 4: Linking to external data sources in Curbs and Events: https://github.com/openmobilityfoundation/curb-data-specification/pull/96
+* 00:57:53	Michael Schnuerle (OMF):	Direct link to External Reference idea https://github.com/openmobilityfoundation/curb-data-specification/blob/feature-wzdx/data-types.md
+* 00:59:53	Brian Hamlin | Seattle DOT:	I need to jump but I hope I get to see some of you all in Louisville at IPMI!
+* 01:00:01	Michael Schnuerle (OMF):	Reacted to "I need to jump but I..." with 🥃
