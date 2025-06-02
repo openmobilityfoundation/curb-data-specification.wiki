@@ -74,6 +74,25 @@
 - Can have a Curbs Object sign type with the text attached to the curb
 - This needs a PR created
 
+#### Curb Color - [link](https://github.com/openmobilityfoundation/curb-data-specification/issues/168)
+
+- skipped for time
+
+#### MDS overlap, external data specs - [link](https://github.com/openmobilityfoundation/curb-data-specification/issues/17). [PR](https://github.com/openmobilityfoundation/curb-data-specification/pull/96)
+
+- New object to connect a curb zone or a curb event with any external data source
+- New data_types.md file, like we have for MDS, with common objects across APIs
+- MDS: url, MDS, trip_id, ids - for that Zone. Like Blue Systems in London example parking scooters in MDS trips and CDS Zones.
+- Charging: Event happening, can reference CDS Curbs API Object by id. And you can add a OCPI external feed at the same time.
+- MDS, CWZ, EV, etc. Any external overlap can be connected
+- Seattle - very specific overlap between specs
+- CWZ: a driving lane construction area is impacting a CDS Curb zone
+- **Add examples** in the PR to help understanding
+- SFMTA - would you remove the reference when over? For Events, it's a **moment in time**, recorded. For Curbs, it's **added then removed** when done, if real time is supported. 
+- Should reference **be in Curbs Policy object** (not zone?)
+- elevate this for more views and feedback, bring it to MDS WG meeting for 2.1 as well.
+- Need to specify that data feeds can be open **or** authenticated, or possibly have an **optional field** that states the feed is public or private to make it clear.
+
 ### Meeting Chat
 
 * 00:08:18	Michael Schnuerle (OMF):	Get started https://www.openmobilityfoundation.org/wp-content/uploads/2024/10/Getting-Started-with-CDS.pdf
