@@ -38,7 +38,23 @@
 
 ### Notes
 
-...
+#### Announcements
+
+- Event calendar
+- Steering Committee nominations open 
+- CDS 1.1 Issue deadline was May 9
+- CDS 1.1 PR is May 31
+- Goodbye to OMF staff Angela Giacchetti, and consultant Mitch Vars!
+
+#### Exception Rules - [link](https://github.com/openmobilityfoundation/curb-data-specification/pull/136)
+
+- `designated_period` string field
+- Add a new `designated_period_except` boolean field
+- user class exception in there now for permits, in there now, non breaking
+- Followup with Laurant to see if this meets his needs - not sure how to do the two layers of exceptions, possibly for breaking
+- Can keep these names as is, and keep it non breaking, but note to change names in 2.0 later
+- Populus is already using this change, basically as laid out. "Exception schedule" field so the whole rule does not apply at this time
+
 
 ### Meeting Chat
 
