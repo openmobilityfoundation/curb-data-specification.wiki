@@ -28,7 +28,7 @@
 
 ## Action Items and Decisions
 
-- ...
+- Leave comments on Exception rules PR #[187](https://github.com/openmobilityfoundation/curb-data-specification/pull/187)
 
 ## Minutes
 
@@ -54,7 +54,25 @@
 - Followup with Laurant to see if this meets his needs - not sure how to do the two layers of exceptions, possibly for breaking
 - Can keep these names as is, and keep it non breaking, but note to change names in 2.0 later
 - Populus is already using this change, basically as laid out. "Exception schedule" field so the whole rule does not apply at this time
+- New PR made for this at #[187](https://github.com/openmobilityfoundation/curb-data-specification/pull/187)
 
+#### EV charging events - [link](https://github.com/openmobilityfoundation/curb-data-specification/issues/115)
+
+- New charging start and charging end events
+- use **charging_start/charging_end and fueling_start/fueling_end** like in [MDS](https://github.com/openmobilityfoundation/mobility-data-specification/blob/dev/modes/car-share.md#event-types).
+- Umojo would add it, use OCP as separate EV spec
+- SFMTA would use it
+- This would be in Events
+- **For Metrics, need to add these events to events in spec calcs**
+- Associated with a parking session ID in CDS
+- Add these events to event_session_id 
+- It's Electric supports parking and changing as separate events. Could add other event like idling (plugged in but not charging)
+- INRIX - could get charge state, or charge percent. Maybe from car, maybe add to CDS?
+- **New activity under Curbs API policy Activities? Yes, add to this list, Charging and Fueling**. Seen in Minneapolis
+- Many companies use OCCP/OCPI spec already. Maybe add this in the external reference field. Supports this and ChargePoint. ISO 5108 can support real time charging status, but not yet, to INRIX question, so this comes from car now.
+- Many cities need active charging to allow parking to happen in a charging session. MUTCD signage 'EVs Only' and 'EV Charging Only'. SFTMA has signage like this text, but not MUTCD compliant yet, demonstration sign. 
+- Can have a Curbs Object sign type with the text attached to the curb
+- This needs a PR created
 
 ### Meeting Chat
 
