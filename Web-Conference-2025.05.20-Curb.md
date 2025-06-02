@@ -31,7 +31,7 @@
 - Read summary and leave comments on:
    - Exception rules - [link](https://github.com/openmobilityfoundation/curb-data-specification/pull/187)
    - EV charging events - [link](https://github.com/openmobilityfoundation/curb-data-specification/issues/115)
-   - External data specs - [link](https://github.com/openmobilityfoundation/curb-data-specification/issues/17). [PR](https://github.com/openmobilityfoundation/curb-data-specification/pull/96)
+   - External data specs - [link](https://github.com/openmobilityfoundation/curb-data-specification/pull/96)
 
 ## Minutes
 
