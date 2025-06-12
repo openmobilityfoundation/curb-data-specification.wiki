@@ -12,12 +12,11 @@
 * Welcome (5 mins) 
 * Announcements (10 mins)
 * CDS 1.1 Issue Review (40 mins) 
-   * Custom city attributes - [link](https://github.com/openmobilityfoundation/curb-data-specification/issues/177) (external key url, data dictionary doc) - [PR](https://github.com/openmobilityfoundation/curb-data-specification/pull/182/files) - CurbIQ
-   * Enforcement Data in demand sources - [link](https://github.com/openmobilityfoundation/curb-data-specification/issues/174) - CurbIQ
-   * Color - hex and on Curbs Policy, patterns? (solid, dashed, dotted, diagonal, multicolor) - [link](https://github.com/openmobilityfoundation/curb-data-specification/issues/168) - Umojo
-   * Naming schema - [link](https://github.com/openmobilityfoundation/curb-data-specification/issues/148) - Umojo
+   * Custom city attributes - [link](https://github.com/openmobilityfoundation/curb-data-specification/issues/177) - [PR](https://github.com/openmobilityfoundation/curb-data-specification/pull/182/files) - CurbIQ
+   * Enforcement data - [link](https://github.com/openmobilityfoundation/curb-data-specification/issues/174) - CurbIQ
+   * Color - hex and patterns on Curbs Policy - [link](https://github.com/openmobilityfoundation/curb-data-specification/issues/168) - Umojo
+   * Zone naming schema and street address - [link](https://github.com/openmobilityfoundation/curb-data-specification/issues/148) - Umojo
    * Computer vision fields - [link](https://github.com/openmobilityfoundation/curb-data-specification/issues/146) - Umojo
-
 
 ## **Organizers**
 
