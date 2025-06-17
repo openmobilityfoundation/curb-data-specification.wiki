@@ -33,7 +33,7 @@
 
 - X Attendees
 - [OMF Slides](https://docs.google.com/presentation/d/18bLyfjBO_Ey08X3-JaaONY3NCDkEIHQQvJVtJnd-7do/edit?usp=sharing)
-- [Recording]() - Password: ``
+- [Recording](https://us02web.zoom.us/rec/share/ZueNlsj6EdOV0WwEOmzAFTRK_j5_X289f5tsvFqqODOPfEghYC0IIlRbW6voZqeH.-GBDx5c780zn-O24) - Password: `KyT#E0$.`
 
 ### Notes
 
