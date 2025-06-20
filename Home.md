@@ -199,7 +199,7 @@ To be an official user of CDS globally you will need to create a recognized [Dat
 
 # Steering Committee
 
-Elected April 22, 2024
+Elected June 20, 2025
 
 **Public Sector**
 
