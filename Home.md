@@ -203,24 +203,24 @@ Elected April 22, 2024
 
 **Public Sector**
 
-1. [Brian Hamlin](https://github.com/bhamlinSDOT) , Curbside Management Strategic Advisor, Seattle DOT
-1. Tobias Marx, Parking Services Division Manager, City of Bend
-1. [Jacob Larson](https://github.com/jlarsonOmahaNE) (**co-chair**), Applications Analyst, City of Omaha Parking and Mobility
-1. [Elias Khoury](https://github.com/alkhoury-elias), On-Street Parking Manager, City of San Jose
-1. [David Harrison](https://github.com/DHarrison-CDOT), Curbside Management & Shared Mobility Section Manager, City of Charlotte (Department of Transportation)
-1. Laurent Gauthier, Conseiller principal, méthode et recherche, Agence de mobilité durable, Montréal
-1. Sam Brenner, New Mobility Director, City of Boston Streets
-1. Zackary Campos, Transportation Planning Associate II, LADOT
+1. [Brian Hamlin](https://github.com/bhamlinSDOT), Strategic Advisor, Seattle DOT
+1. [Jacob Larson](https://github.com/jlarsonOmahaNE) (**co-chair**), Applications Analyst, City of Omaha
+1. [Elias Khoury](https://github.com/alkhoury-elias), Parking & Downtown Operations - Division Manager, City of San Jose
+1. Olivier Audet, IT Solution Architect, Agence de mobilité durable de Montréal
+1. Sam Brenner, Transportation Technology Strategist, City of Boston
+1. Graham Rossmore, Transportation Planning Associate II, City of Los Angeles
 1. [Kenya Wheeler](https://github.com/sfmta0kw) (**co-chair**), Principal Transportation Planner, SFMTA 
+1. John Lundstrom, Project Manager, City of Minneapolis
  
 **Private Sector**
 
 1. [Rick Neubauer](https://github.com/rneubauer), CEO, Umojo
-1. [James Barr](https://github.com/jamesian-barr), COO, Turnstone
-1. [Jacob Malleau](https://github.com/jacobmalleau), Product Manager, CurbIQ
-1. Matt Thrasher, Senior Product Manager, Waymo
-1. [Michael Schwartz](https://github.com/mschwartzie), General Manager, Ride Report, INRIX
-1. Hernan Mejia, Head of Deployment, Urban Radar
+1. [Jacob Malleau](https://github.com/jacobmalleau), Head of Product, CurbIQ
+1. [Michael Schwartz](https://github.com/mschwartzie), General Manager, INRIX
+1. Christy Hirsch, Head of Growth, Blue Systems
+1. Michael Danko, Product Owner, Passport
+1. Wei Cheng, CEO, JC-Techs Corp
+
 
 # Summary
 
