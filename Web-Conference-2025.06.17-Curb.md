@@ -69,7 +69,19 @@
 **Enforcement data** - [link](https://github.com/openmobilityfoundation/curb-data-specification/issues/174)
 
 - List of event types proposed: vehicle detected, vehicle violation, citation given.
-- 
+- Adding total events sum Metrics as part of this.
+- Each event type captures all event attributes
+- Events have actual parking cost. What else?
+   - Muni code captured
+   - rate/fee
+   - Enforcement object array of key values?
+   - violation name
+- Value in tracking enforcement and violation data? Umojo: super important. Minneapolis: needs it. CurbIQ: applies to curb Objects too
+- These new key values would be optional, as part of citation/violation event
+- SFMTA includes citation number (ticket id)
+- San Jose enforcement action may not be a citation, could be warning, tow, booting, logged. New enforcement action field to capture
+- Populus location info for citations with GPS - but info comes from cameras or sensors to make it more accurate and connect to zone.
+- Action: add enforcement object and new fields.
 
 **Color** - hex and patterns on Curbs Policy - [link](https://github.com/openmobilityfoundation/curb-data-specification/issues/168)
 
