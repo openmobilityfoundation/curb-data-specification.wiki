@@ -37,7 +37,51 @@
 
 ### Notes
 
-...
+#### IPMI and OMF Happy Hour
+
+- Event with Passport in Louisville
+- Over 300 people attended from 100 cities and companies
+- Created our own OMF cocktail, the Old Mobility Fashioned
+- OMF hosted a bike ride around the city on an infrastructure tour
+- Lots of great sessions, where members and non members talked about CDS at a lot of sessions, very well attended sessions
+- Milwaukee is NACTO next year
+- Minneapolis is IPMI next year
+
+#### CDS 1.1 is coming
+
+- Shooting for release draft by end of July
+
+#### New data in CDS 1.1
+
+**Custom city attributes** - [link](https://github.com/openmobilityfoundation/curb-data-specification/issues/177) - [PR](https://github.com/openmobilityfoundation/curb-data-specification/pull/182/files) 
+
+- Place to put data now, can become new fields in future release as needed
+- Added link to URL for data dictionary in metadata
+   - Action: change from Optional to Conditionally Required if providing custom attributes
+- block face info, custom city fields, historic ids/data
+- Allows Seattle to crosswalk during transition period between current system and CDS for vendors and staff
+- Lets you close the loop on data systems
+- Proposed just on Zones for now. Add to Policies? Objects? Spaces?
+- Allows capture during gaps before next CDS version, or capture unique data from vendors
+- A way to elevate commonly used fields?
+- Action: add to Space, Areas, too. Capture custom fields known to be coming
+
+**Enforcement data** - [link](https://github.com/openmobilityfoundation/curb-data-specification/issues/174)
+
+- List of event types proposed: vehicle detected, vehicle violation, citation given.
+- 
+
+**Color** - hex and patterns on Curbs Policy - [link](https://github.com/openmobilityfoundation/curb-data-specification/issues/168)
+
+- 
+
+**Zone naming schema** and street address - [link](https://github.com/openmobilityfoundation/curb-data-specification/issues/148) 
+
+- 
+
+**Computer vision fields** - [link](https://github.com/openmobilityfoundation/curb-data-specification/issues/146) 
+
+- Adding computer vision array of key value pairs, helps with naming
 
 
 #### Chat
