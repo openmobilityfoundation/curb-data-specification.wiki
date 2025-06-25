@@ -85,7 +85,16 @@
 
 **Color** - hex and patterns on Curbs Policy - [link](https://github.com/openmobilityfoundation/curb-data-specification/issues/168)
 
-- 
+* Umojo wants to document with what's possible with ESRI colors and patterns
+* Create a PR to add an array of curb_color key value string pairs that contain needed color info, possibly based on ESRI options:
+   * primary_color (hex value), _required_
+   * pattern_type (solid, long_dash, short_dash, dot, etc),
+   * secondary_color (hex value),
+   * primary_border_color (hex value),
+   * secondary_border_color (hex value),
+   * zone_type_acronym (is this in color or another field in the object outside of color in Policy?)
+* Does this array go in Curbs or in Policy (Policy is what was discussed)
+
 
 **Zone naming schema** and street address - [link](https://github.com/openmobilityfoundation/curb-data-specification/issues/148) 
 
