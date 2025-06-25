@@ -27,7 +27,12 @@
 
 ## Action Items and Decisions
 
-- ...
+- Action: Curb IQ add custom attributes to PR to Space, Areas, too. Capture custom fields known to be coming
+   - Action: change from Optional to Conditionally Required, if providing custom attributes
+- Action: CurbIQ in PR add enforcement object and new fields.
+- Action: Umojo make Policy addition PR with new curb_color object
+- Action: Umojo create new PR to add `street_number` to Zones. Maybe `address_number` is a better term to align with Canada too, and make sure description is clear.
+- Action: Umojo to make an Events object with a new Computer Vision object with all optional key value pairs in JSON
 
 ## Minutes
 
@@ -64,7 +69,7 @@
 - Proposed just on Zones for now. Add to Policies? Objects? Spaces?
 - Allows capture during gaps before next CDS version, or capture unique data from vendors
 - A way to elevate commonly used fields?
-- Action: add to Space, Areas, too. Capture custom fields known to be coming
+- Action: Curb IQ add custom attributes to PR to Space, Areas, too. Capture custom fields known to be coming
 
 **Enforcement data** - [link](https://github.com/openmobilityfoundation/curb-data-specification/issues/174)
 
@@ -81,7 +86,7 @@
 - SFMTA includes citation number (ticket id)
 - San Jose enforcement action may not be a citation, could be warning, tow, booting, logged. New enforcement action field to capture
 - Populus location info for citations with GPS - but info comes from cameras or sensors to make it more accurate and connect to zone.
-- Action: add enforcement object and new fields.
+- Action: CurbIQ in PR add enforcement object and new fields.
 
 **Color** - hex and patterns on Curbs Policy - [link](https://github.com/openmobilityfoundation/curb-data-specification/issues/168)
 
@@ -94,16 +99,22 @@
    * secondary_border_color (hex value),
    * zone_type_acronym (is this in color or another field in the object outside of color in Policy?)
 * Does this array go in Curbs or in Policy (Policy is what was discussed)
-
+* Action: Umojo make Policy addition PR with new curb_color object
 
 **Zone naming schema** and street address - [link](https://github.com/openmobilityfoundation/curb-data-specification/issues/148) 
 
-- 
+- Should be added to the Zone as a new field
+- Add `street_number` to Zones
+- Will use existing `name` to create any custom short name schema needed per city/vendor
+- Japan names things differently though
+- In EU, street number means something different. House name is the term. Canada civic number is the address number....
+- Caution against using reverse geocode to find street address with TIGER, or Google, TomTom, etc. Not always up to date or aligned with most recent city data. Geocoding is tricky. 
+- Action: Umojo create new PR to add `street_number` to Zones. Maybe `address_number` is a better term to align with Canada too, and make sure description is clear.
 
 **Computer vision fields** - [link](https://github.com/openmobilityfoundation/curb-data-specification/issues/146) 
 
 - Adding computer vision array of key value pairs, helps with naming
-
+- Action: Umojo to make an Events object with a new Computer Vision object with all optional key value pairs in JSON
 
 #### Chat
 
