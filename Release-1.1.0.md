@@ -41,7 +41,6 @@ The 1.1.0 minor release will include the following features.
 **Metrics API**
 
 - New Metric Type to Handle Additional Demand Sources #[174](https://github.com/openmobilityfoundation/curb-data-specification/issues/174)
-- Update Occupancy Percent formula #[112](https://github.com/openmobilityfoundation/curb-data-specification/issues/112)
 
 ## Timeline
 
@@ -64,7 +63,7 @@ The 1.1.0 minor release will include the following features.
 | 🟡 | May 31 | Pull Request Submission Deadline |
 | 🟡 | May 9 | Issue Submission Deadline |
 | 🟡 | Mar 2024 - Jul 2025 | Decisions and Consensus |
-| 🟡 | Oct 2024 - Jun 2025 | Implementation and Coding |
+| ✅ | Oct 2024 - Jun 2025 | Implementation and Coding |
 
 ### Planning
 
