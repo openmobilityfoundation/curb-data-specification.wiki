@@ -35,7 +35,7 @@ The 1.1.0 minor release will include the following features.
 - Add Payment Channel and Method #[158](https://github.com/openmobilityfoundation/curb-data-specification/pull/158)
 - Provide double parking event locations #[149](https://github.com/openmobilityfoundation/curb-data-specification/issues/149)
 - Define geometry for event_location Point #[129](https://github.com/openmobilityfoundation/curb-data-specification/issues/129)
-- Publishing events via Push mechanism #[99](https://github.com/openmobilityfoundation/curb-data-specification/issues/99)
+- Publishing events via Push mechanism #[99](https://github.com/openmobilityfoundation/curb-data-specification/issues/99), #[180](https://github.com/openmobilityfoundation/curb-data-specification/pull/180)
 - Add start and end time as query parameters #[107](https://github.com/openmobilityfoundation/curb-data-specification/issues/107)
 
 **Metrics API**
