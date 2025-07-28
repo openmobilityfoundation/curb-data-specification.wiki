@@ -26,7 +26,9 @@
 
 ## Action Items and Decisions
 
-- ...
+- Update linestring draft to clarify "polygon preferred, linestring acceptable" (in progress)
+- For Push Events, clarify deduplication using Event ID in spec ([done](https://github.com/openmobilityfoundation/curb-data-specification/pull/180/commits/46a35721f420e8607f14abb2f210e6ce7ee86d92))
+- Some final PRs already discussed added by July 16
 
 ## Minutes
 
@@ -76,7 +78,7 @@ Conversation:
 
 **Other issues**
 
-- Rick, Umojo: PRs added tomorrow, May 16. Can add them to 1.1, but if they need discussion then it might be a 1.2 release, which would be faster than 1.1. Probably before a 2.0.
+- Rick, Umojo: PRs added tomorrow, July 16. Can add them to 1.1, but if they need discussion then it might be a 1.2 release, which would be faster than 1.1. Probably before a 2.0.
 - Rick on zones with street number in addition to street name, updated tomorrow. Using TIGER. 
    - Make sure to name it appropriately, per comments at last meeting.
 
