@@ -26,7 +26,7 @@
 
 ## Action Items and Decisions
 
-- Update linestring draft to clarify "polygon preferred, linestring acceptable" (in progress)
+- Update linestring draft to clarify "polygon preferred, linestring acceptable" ([done](https://github.com/openmobilityfoundation/curb-data-specification/pull/171/commits/019c1188e542360765ddec3ff2e1ec1612e39510))
 - For Push Events, clarify deduplication using Event ID in spec ([done](https://github.com/openmobilityfoundation/curb-data-specification/pull/180/commits/46a35721f420e8607f14abb2f210e6ce7ee86d92))
 - Some final PRs already discussed added by July 16
 
