@@ -7,7 +7,7 @@
 
 ## **Agenda**
 
-**CDS 1.1 Draft Review**
+**CDS 1.1 Draft Review** - [Release Draft](https://github.com/openmobilityfoundation/curb-data-specification/pull/197) - [all changes](https://github.com/openmobilityfoundation/curb-data-specification/pull/197/files) - [browsable dev branch](https://github.com/openmobilityfoundation/curb-data-specification/tree/dev)
 
 * Welcome (5 mins) 
 * Announcements (5 mins)
