@@ -52,10 +52,12 @@ The 1.1.0 minor release will include the following features.
 | | Date | Name |
 |---|---|---|
 | 🟥 | Jan 2026 | Start next release work |
-| 🟥 | Sep 2025 | Official Release Approved |
-| 🟥 | Sep 2025 | Board Review and Approval |
-| 🟥 | Aug 2025 | Technology Council Recommend to Board |
-| 🟥 | Aug 2025 | Technology Council Review |
+| 🟥 | Oct 30 2025 | Release launched |
+| 🟥 | Oct 14 2025 | Official Release Approved |
+| 🟥 | Oct 1 2025 | Board Review and Approval |
+| 🟥 | Sep 2025 | Technology Council Recommend to Board |
+| 🟥 | Aug/Sep 2025 | Technology Council Review |
+| 🟥 | Aug 26 2025 | Steering Committee Approval |
 
 ### Development
 
