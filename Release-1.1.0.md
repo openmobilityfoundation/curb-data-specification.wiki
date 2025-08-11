@@ -29,6 +29,7 @@ The 1.1.0 minor release will include the following features.
 - Add more Curb Zone Availability info #[97](https://github.com/openmobilityfoundation/curb-data-specification/issues/97)
 - Add linestring geometry to curb zone #[171](https://github.com/openmobilityfoundation/curb-data-specification/issues/171)
 - Define unique constraint on Policy [#178](https://github.com/openmobilityfoundation/curb-data-specification/pull/178)
+- Add color options to Policy in the Curbs API #[195](https://github.com/openmobilityfoundation/curb-data-specification/pull/195)
 
 **Events API**
 
@@ -37,6 +38,8 @@ The 1.1.0 minor release will include the following features.
 - Define geometry for event_location Point #[129](https://github.com/openmobilityfoundation/curb-data-specification/issues/129)
 - Publishing events via Push mechanism #[99](https://github.com/openmobilityfoundation/curb-data-specification/issues/99), #[180](https://github.com/openmobilityfoundation/curb-data-specification/pull/180)
 - Add start and end time as query parameters #[107](https://github.com/openmobilityfoundation/curb-data-specification/issues/107)
+- Vehicle properties and computer vision fields #[196](https://github.com/openmobilityfoundation/curb-data-specification/pull/196)
+- Adding Enforcement Attributes to Demand Data #[179](https://github.com/openmobilityfoundation/curb-data-specification/pull/179)
 
 **Metrics API**
 
