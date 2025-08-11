@@ -1,7 +1,7 @@
 # 1.1.0 Release Plan
 
 - Release Notes TBD
-- Release PR TBD
+- [Release Draft](https://github.com/openmobilityfoundation/curb-data-specification/pull/197) - changes](https://github.com/openmobilityfoundation/curb-data-specification/pull/197/files) - [browsable dev branch](https://github.com/openmobilityfoundation/curb-data-specification/tree/dev)
 - 1.1.0 Milestone: [Issues and Pull Requests](https://github.com/openmobilityfoundation/curb-data-specification/milestone/4)
 - [Working Group Meetings](https://github.com/openmobilityfoundation/curb-data-specification/wiki#meeting-agendas)
 
