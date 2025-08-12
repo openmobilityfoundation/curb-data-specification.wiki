@@ -7,7 +7,7 @@
 
 ## **Agenda**
 
-**CDS 1.1 Draft Review** - [Milestone](https://github.com/openmobilityfoundation/curb-data-specification/milestone/4) - [Release Draft](https://github.com/openmobilityfoundation/curb-data-specification/pull/197) (leave [comments](https://github.com/openmobilityfoundation/curb-data-specification/pull/197#previewable-comment-form-component-f03f97eb-25f7-4818-876c-5aa6031aba08-title)) - [all changes](https://github.com/openmobilityfoundation/curb-data-specification/pull/197/files) - [browsable dev branch](https://github.com/openmobilityfoundation/curb-data-specification/tree/dev)
+**CDS 1.1 Draft Review** - [Milestone](https://github.com/openmobilityfoundation/curb-data-specification/milestone/4) - [Release Draft](https://github.com/openmobilityfoundation/curb-data-specification/pull/197) (leave [comments](https://github.com/openmobilityfoundation/curb-data-specification/pull/197#previewable-comment-form-component-f03f97eb-25f7-4818-876c-5aa6031aba08-title)) - [all changes](https://github.com/openmobilityfoundation/curb-data-specification/pull/197/files) - [browsable dev branch](https://github.com/openmobilityfoundation/curb-data-specification/tree/dev) 
 
 * Welcome (5 mins) 
 * Announcements (5 mins)
@@ -16,7 +16,7 @@
    * Vehicle properties and computer vision fields #[196](https://github.com/openmobilityfoundation/curb-data-specification/pull/196) - [change](https://github.com/openmobilityfoundation/curb-data-specification/tree/feature-computer-vision/events#curb-event)
    * Add color options to Policy in the Curbs API #[195](https://github.com/openmobilityfoundation/curb-data-specification/pull/195) - [change](https://github.com/openmobilityfoundation/curb-data-specification/tree/feature-policy-colors/curbs#policy-color)
    * Adding Enforcement Attributes to Demand Data #[179](https://github.com/openmobilityfoundation/curb-data-specification/pull/179) - change [1](https://github.com/openmobilityfoundation/curb-data-specification/tree/jacobmalleau-enforcementimprovements/events#event-type) [2](https://github.com/openmobilityfoundation/curb-data-specification/blob/jacobmalleau-enforcementimprovements/data-types.md#enforcement)
-   * Add Payment Channel and Method to Curb Events #[158](https://github.com/openmobilityfoundation/curb-data-specification/pull/158) 
+   * Add Payment Channel and Method to Curb Events #[158](https://github.com/openmobilityfoundation/curb-data-specification/pull/158) - [change](https://github.com/populus-ai/curb-data-specification/tree/event-payment-type/events#payment-channel)
 
 ## **Organizers**
 
