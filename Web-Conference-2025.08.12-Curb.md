@@ -33,7 +33,9 @@
 
 - 36 Attendees
 - [OMF Slides](https://docs.google.com/presentation/d/1eAUi5Z-O9lZ_lPHjTI_ClirWn6A-lthIhMST4D0zw7o/edit?usp=sharing)
-- [Recording](https://us02web.zoom.us/rec/share/RE3tTAYXD4Nj4uKv0zfmBsl8B7b0L0sGDtYt3C9w8zq49nBxd8UN4Kx_Kh6WPVyp.2nDInJQd1ETefWoN) - Password: `8p+h70cG`
+- Recording
+   - [Introduction](https://us02web.zoom.us/clips/share/NsZTxB6nR7G8Fu9nnweHKA) (5 mins)
+   - [Presentation and Review](https://us02web.zoom.us/clips/share/jIW6bmXERe2Zz6HEjlknuQ) (50 mins)
 
 ### Notes
 
