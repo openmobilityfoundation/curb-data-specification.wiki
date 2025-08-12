@@ -14,7 +14,7 @@
 * Presentation: INRIX and SFMTA - Curb Objects (10 mins)
 * CDS 1.1 Draft Review (40 mins) 
    * Vehicle properties and computer vision fields #[196](https://github.com/openmobilityfoundation/curb-data-specification/pull/196) - [change](https://github.com/openmobilityfoundation/curb-data-specification/tree/feature-computer-vision/events#curb-event)
-   * Add color options to Policy in the Curbs API #[195](https://github.com/openmobilityfoundation/curb-data-specification/pull/195) 
+   * Add color options to Policy in the Curbs API #[195](https://github.com/openmobilityfoundation/curb-data-specification/pull/195) - [change](https://github.com/openmobilityfoundation/curb-data-specification/tree/feature-policy-colors/curbs#policy-color)
    * Adding Enforcement Attributes to Demand Data #[179](https://github.com/openmobilityfoundation/curb-data-specification/pull/179)
    * Add Payment Channel and Method to Curb Events #[158](https://github.com/openmobilityfoundation/curb-data-specification/pull/158) 
 
