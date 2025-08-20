@@ -41,6 +41,9 @@
 
 **INRIX and SFTMA presentation**
 
+- Showing details of CDS implementation
+- Introducing details of drafted Right of Way specification 
+
 **CDS 1.1 Release Plan and dates**
 - https://github.com/openmobilityfoundation/curb-data-specification/wiki/Release-1.1.0
 - [Milestone](https://github.com/openmobilityfoundation/curb-data-specification/milestone/4) 
