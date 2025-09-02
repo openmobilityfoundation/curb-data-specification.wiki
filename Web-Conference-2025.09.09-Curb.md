@@ -7,7 +7,7 @@
 
 ## **Agenda**
 
-**CDS 1.1 Preview** - [Milestone](https://github.com/openmobilityfoundation/curb-data-specification/milestone/4) - [Release Draft](https://github.com/openmobilityfoundation/curb-data-specification/pull/197) (leave [comments](https://github.com/openmobilityfoundation/curb-data-specification/pull/197#previewable-comment-form-component-f03f97eb-25f7-4818-876c-5aa6031aba08-title)) - [all changes](https://github.com/openmobilityfoundation/curb-data-specification/pull/197/files) - [browsable dev branch](https://github.com/openmobilityfoundation/curb-data-specification/tree/dev) 
+**CDS 1.1 Preview** - [Milestone](https://github.com/openmobilityfoundation/curb-data-specification/milestone/4) - [Release Draft](https://github.com/openmobilityfoundation/curb-data-specification/pull/197) - [all changes](https://github.com/openmobilityfoundation/curb-data-specification/pull/197/files) - [browsable dev branch](https://github.com/openmobilityfoundation/curb-data-specification/tree/dev) 
 
 * Welcome (5 mins) 
 * Announcements (5 mins)
