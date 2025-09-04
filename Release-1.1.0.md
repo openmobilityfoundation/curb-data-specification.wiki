@@ -57,14 +57,15 @@ The 1.1.0 minor release will include the following features.
 | 🟥 | Oct 1 2025 | Board Review and Approval |
 | 🟥 | Sep 2025 | Technology Council Recommend to Board |
 | 🟥 | Aug/Sep 2025 | Technology Council Review |
-| 🟥 | Aug 26 2025 | Steering Committee Approval |
+| 🟡 | Sep 2025 | Steering Committee Approval |
 
 ### Development
 
 | | Date | Name |
 |---|---|---|
-| 🟥 | Aug | Release Candidate ready |
-| 🟡 | Aug 2025 | RC Finalization |
+| 🟡 | Sep | Release Candidate ready |
+| ✅ | Aug 26 | WGSC Checkpoint: Review |
+| ✅ | Aug 2025 | RC Finalization |
 | ✅ | May 31 | Pull Request Submission Deadline |
 | ✅ | May 9 | Issue Submission Deadline |
 | ✅ | Mar 2024 - Jul 2025 | Decisions and Consensus |
