@@ -11,7 +11,7 @@
 
 * Welcome (5 mins) 
 * Announcements (5 mins)
-* CDS 1.1 Preview (45 mins) 
+* CDS 1.1 Release Candidate Review (45 mins) 
 
 ## **Organizers**
 
@@ -27,7 +27,7 @@
 ## Minutes
 
 - X Attendees
-- [OMF Slides]()
+- [OMF Slides](https://docs.google.com/presentation/d/13spr_kkYr9egCNnsuYGV7phrv9O3R8JHu2_9c6jFs_M/edit?usp=sharing)
 - Recording - Password ``
 
 ### Notes
