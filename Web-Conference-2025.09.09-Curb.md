@@ -7,11 +7,11 @@
 
 ## **Agenda**
 
-<img src="https://i.imgur.com/TfV95Vw.png" width="150" align="right" />
+<img src="https://i.imgur.com/TfV95Vw.png" width="150" align="right" padding-left="15px" />
 
 **CDS 1.1 Release Candidate Review** - [Milestone](https://github.com/openmobilityfoundation/curb-data-specification/milestone/4) - [Release Draft](https://github.com/openmobilityfoundation/curb-data-specification/pull/200) - [all changes](https://github.com/openmobilityfoundation/curb-data-specification/pull/200/files) - [browsable dev branch](https://github.com/openmobilityfoundation/curb-data-specification/tree/release-1.1.0) 
 
-The new CDS release add curb objects, enforcement data and metrics, payment method details, real-time activity tracking, connecting to external data sources, more vehicles properties, computer vision fields, curb color schemes, and lots of other new details and features.
+_The new CDS release add curb objects, enforcement data and metrics, payment method details, real-time activity tracking, connecting to external data sources, more vehicles properties, computer vision fields, curb color schemes, and lots of other new details and features._
 
 * Welcome (5 mins) 
 * Announcements (5 mins)
