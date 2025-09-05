@@ -9,7 +9,7 @@
 
 <img src="https://i.imgur.com/TfV95Vw.png" width="150" align="right" />
 
-**CDS 1.1 Preview** - [Milestone](https://github.com/openmobilityfoundation/curb-data-specification/milestone/4) - [Release Draft](https://github.com/openmobilityfoundation/curb-data-specification/pull/200) - [all changes](https://github.com/openmobilityfoundation/curb-data-specification/pull/200/files) - [browsable dev branch](https://github.com/openmobilityfoundation/curb-data-specification/tree/release-1.1.0) 
+**CDS 1.1 Release Candidate Review** - [Milestone](https://github.com/openmobilityfoundation/curb-data-specification/milestone/4) - [Release Draft](https://github.com/openmobilityfoundation/curb-data-specification/pull/200) - [all changes](https://github.com/openmobilityfoundation/curb-data-specification/pull/200/files) - [browsable dev branch](https://github.com/openmobilityfoundation/curb-data-specification/tree/release-1.1.0) 
 
 * Welcome (5 mins) 
 * Announcements (5 mins)
