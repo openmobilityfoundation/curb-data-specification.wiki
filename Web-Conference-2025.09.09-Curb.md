@@ -38,7 +38,29 @@ _The new version of CDS is ready to go through the OMF's approval process, and a
 
 ### Notes
 
-...
+#### Release Candidate Review
+
+- Thank you to the MDS member steering committee, and USDOT OMF SMART Grant Collaborative cities and vendors
+- Over 170 individual commits for the release so far on GitHub
+
+#### Feature overview
+
+- See slides and recording for details of overview
+
+#### Feature details and questions
+
+- Curb Objects
+- Enforcement
+- Payment Methods
+- Real time push Events
+- External References
+
+- Policy Color
+   - How many combos are around? Fields are optional. Pulled from Seattle to start and other cities too to cover 99% of what's out there. Colors are not defined, each city can define their own. Not a finite combination of colors. 
+- Vehicle Properties
+- (Michael having internet connection issues...)
+- Computer Vision - edge detection, so need confidence levels. One confidence level for plates, most other vehicle fields get a level. Vehicle properties will be broken out into their own Vehicle objects in a future breaking release, like 2.0.
+- Curb Polylines
 
 #### Chat
 
