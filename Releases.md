@@ -22,7 +22,7 @@ The most recently approved and recommended OMF release.
 
 | Version | Type | Details | Target Release | Status             |
 |---------|------|---------|----------------|--------------------|
-| **1.1.0**  | _Minor_   | [Release Plan](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Release-1.1.0) | 2025 | In Development   |
+| **1.1.0**  | _Minor_   | [Release Plan](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Release-1.1.0) | November 2025 | In Approval |
 | **2.0.0**  | **Major**   | Release Plan TBD | 2026 | In Planning   |
 
 ### Past Releases
@@ -39,14 +39,14 @@ _Key:_
 
 ## Under development
 
-TBD
+[CDS 1.1](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Release-1.1.0)
 
 ## Upcoming
 
-TBD
+[CDS 1.1](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Release-1.1.0)
 
 ## Recommended CDS Releases
 
 Below is a list of all currently recommended CDS versions. See the [release guidelines](https://github.com/openmobilityfoundation/governance/blob/main/technical/ReleaseGuidelines.md#ongoing-version-support) for more details around maintenance and upgrading.
 
-TBD
+- [CDS 1.0](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Release-1.0.0)
