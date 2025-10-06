@@ -117,7 +117,7 @@ To be an official user of CDS globally you will need to create a recognized [Dat
  
 # Meeting Agendas
 
-- [2025-10-07](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2025.10.07-Curb) - **CDS 1.1 Upgrade Resources** w/ Sony and San Jose
+- 2025-10-07 - **CANCELLED** for release approval
 - [2025-09-09](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2025.09.09-Curb) - **CDS 1.1 Preview**
 - [2025-08-12](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2025.08.12-Curb) - **CDS 1.1 Draft Review** w/ INRIX and SFMTA Curb Objects
 - [2025-07-15](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2025.07.15-Curb) - **Final CDS 1.1 Items**
