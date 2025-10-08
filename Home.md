@@ -208,7 +208,7 @@ Elected June 20, 2025
 **Public Sector**
 
 1. [Brian Hamlin](https://github.com/bhamlinSDOT), Strategic Advisor, Seattle DOT
-1. [Jacob Larson](https://github.com/jlarsonOmahaNE) (**co-chair**), Applications Analyst, City of Omaha
+1. Brandon Patocka, Engineering Technician, City of Omaha
 1. [Elias Khoury](https://github.com/alkhoury-elias), Parking & Downtown Operations - Division Manager, City of San Jose
 1. Olivier Audet, IT Solution Architect, Agence de mobilité durable de Montréal
 1. Sam Brenner, Transportation Technology Strategist, City of Boston
