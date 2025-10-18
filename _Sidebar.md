@@ -14,7 +14,9 @@
 * [Curbs Use Cases](https://github.com/openmobilityfoundation/curb-data-specification/wiki/CDS-Curbs-Use-Cases)
 
 **1.1.0 Release**
-* [Release 1.1.0 Plan](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Release-1.1.0)
+* [Release Plan](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Release-1.1.0)
+* [Meetings](https://github.com/openmobilityfoundation/curb-data-specification/wiki/1.1.0-Release-Planning-Meetings)
 
 **1.0.0 Release**
-* [Release 1.0.0 Plan](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Release-1.0.0)
+* [Release Plan](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Release-1.0.0)
+* [Meetings](https://github.com/openmobilityfoundation/curb-data-specification/wiki/1.0.0-Release-Planning-Meetings)
