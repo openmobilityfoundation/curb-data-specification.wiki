@@ -17,6 +17,7 @@ The most recently approved and recommended OMF release.
 * [Release Notes](https://github.com/openmobilityfoundation/curb-data-specification/releases/tag/1.0.0) 
 * [Github Issues and Pull Requests](https://github.com/openmobilityfoundation/curb-data-specification/milestone/1)
 * [Release Plan](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Release-1.0.0)
+* [Meetings](https://github.com/openmobilityfoundation/curb-data-specification/wiki/1.0.0-Release-Planning-Meetings)
 
 ### Future Releases
 
@@ -39,7 +40,8 @@ _Key:_
 
 ## Under development
 
-[CDS 1.1](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Release-1.1.0)
+- [CDS 1.1](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Release-1.1.0)
+- [1.1 Meetings](https://github.com/openmobilityfoundation/curb-data-specification/wiki/1.1.0-Release-Planning-Meetings)
 
 ## Upcoming
 
