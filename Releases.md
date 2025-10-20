@@ -21,22 +21,26 @@ The most recently approved and recommended OMF release.
 
 ### Future Releases
 
-| Version | Type | Details | Target Release | Status             |
-|---------|------|---------|----------------|--------------------|
-| **1.1.0**  | _Minor_   | [Release Plan](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Release-1.1.0) | November 2025 | In Approval |
-| **2.0.0**  | **Major**   | Release Plan TBD | 2026 | In Planning   |
+| | Version | Type | Details | Target Release | Status             |
+|-|---------|------|---------|----------------|--------------------|
+|🟡| **1.1.0**  | _Minor_   | [Release Plan](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Release-1.1.0) | November 2025 | In Approval |
+|🟥| **2.0.0**  | **Major**   | Release Plan TBD | 2026 | In Planning   |
+
+- ✅ Complete
+- 🟡 In Progress
+- 🟥 Not Started
 
 ### Past Releases
 
 | | Version | Type | Released   | Status             |
 |-|---------|------|------------|--------------------|
-| ✅ | **1.0.0**  | **Major**   | [2022-04-29](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Release-1.0.0) | Approved |
+| ✅ | **1.0.1**   | **Major**   | [2022-04-29](https://github.com/openmobilityfoundation/curb-data-specification/releases/tag/1.0.0) ([patch 1](https://github.com/openmobilityfoundation/curb-data-specification/releases/tag/1.0.1)) | Approved |
 
 _Key:_ 
 
-- ✅ Complete
-- 🟡 In Progress
-- 🟥 Not Started
+- ✅ Current Release (Recommended)
+- 🟡 Supported (less than 2 years old)
+- 🟥 Deprecated (older than 2 years)
 
 ## Under development
 
@@ -45,7 +49,7 @@ _Key:_
 
 ## Upcoming
 
-[CDS 1.1](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Release-1.1.0)
+CDS 2.0
 
 ## Recommended CDS Releases
 
