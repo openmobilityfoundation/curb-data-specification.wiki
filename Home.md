@@ -26,7 +26,7 @@
 
 # Goal
 
-Build tools to help cities better manage and operate their curb space, and support curb management policy experimentation, innovation, and scaling.  Read the [About CDS Page](https://www.openmobilityfoundation.org/about-cds/) and the [Scope of Work](https://docs.google.com/document/d/1yY5pRiiei8seVxXOmcYiqCA7wx7DueeatJnjbZoV3hU/) for full details.
+Build tools to help cities better manage and operate their curb space, and support curb management policy experimentation, innovation, and scaling.  Read the current [About CDS Page](https://www.openmobilityfoundation.org/about-cds/) and the original 2021 [Scope of Work](https://docs.google.com/document/d/1yY5pRiiei8seVxXOmcYiqCA7wx7DueeatJnjbZoV3hU/) for full details.
 
 # Work Products
 
