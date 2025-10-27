@@ -46,18 +46,17 @@ _Key:_
 
 ## Under development
 
-- [CDS 1.1](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Release-1.1.0)
-- [1.1 Meetings](https://github.com/openmobilityfoundation/curb-data-specification/wiki/1.1.0-Release-Planning-Meetings)
+- TBD
 
 ## Upcoming
 
-CDS 2.0
+- CDS 2.0
 
 ## Recommended CDS Releases
 
 Below is a list of all currently recommended CDS versions. See the [release guidelines](https://github.com/openmobilityfoundation/governance/blob/main/technical/ReleaseGuidelines.md#ongoing-version-support) for more details around maintenance and upgrading.
 
-- [CDS 1.0](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Release-1.0.0)
+- [CDS 1.1](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Release-1.1.0)
 
 ## Older Releases
 
