@@ -42,6 +42,7 @@ Build tools to help cities better manage and operate their curb space, and suppo
 - [Slide Deck](https://docs.google.com/presentation/d/1XF1Z-_1uLHq5WL98kMIfg43xLRxLZ1ZpBkGnZBPV-j0/edit?usp=sharing): OMF & CDS overview in presentation format, with links to key resources
 - [One-Pager](https://docs.google.com/document/d/1XfGKTd1fR9WOXDky1MKjAD3AQT79Sqac2xZGdELPC3w/edit?usp=sharing): OMF & CDS overview, ready to print and share
 - [Release 1.0.0](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Release-1.0.0) - 2022
+- [Release 1.1.0](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Release-1.1.0) - 2025
 
 # CDS Releases
 
