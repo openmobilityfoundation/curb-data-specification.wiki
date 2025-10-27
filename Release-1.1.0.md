@@ -1,6 +1,8 @@
 # 1.1.0 Release Plan
 
-- Release Notes TBD
+> Released 2025-10-27
+
+- [Release Notes](https://github.com/openmobilityfoundation/curb-data-specification/releases/tag/1.1.0)
 - [Release Draft](https://github.com/openmobilityfoundation/curb-data-specification/pull/200) - [all changes](https://github.com/openmobilityfoundation/curb-data-specification/pull/200/files) - [browsable dev branch](https://github.com/openmobilityfoundation/curb-data-specification/tree/dev) - [leave comments](https://github.com/openmobilityfoundation/curb-data-specification/pull/200#previewable-comment-form-component-63646227-99b5-4a97-bade-c12e7a9649bb-title)
 - 1.1.0 Milestone: [Issues and Pull Requests](https://github.com/openmobilityfoundation/curb-data-specification/milestone/4)
 - [Working Group Meetings](https://github.com/openmobilityfoundation/curb-data-specification/wiki#meeting-agendas)
@@ -11,7 +13,7 @@ According to our semantic versioning, this is a [minor release](https://github.c
 
 ## Features
 
-The 1.1.0 minor release will include the following features.
+The 1.1.0 minor release includes the following features.
 
 **General**
 
@@ -51,10 +53,10 @@ The 1.1.0 minor release will include the following features.
 
 | | Date | Name |
 |---|---|---|
-| 🟥 | Jan 2026 | Start next release work |
-| 🟥 | Oct 30 2025 | Release launched |
-| 🟥 | Oct 14 2025 | Official Release Approved |
-| 🟡 | Oct 1 2025 | Board Review |
+| 🟡 | Jan 2026 | Start next release work |
+| ✅ | Oct 27 2025 | Release launched |
+| ✅ | Oct 14 2025 | Official Release Approved |
+| ✅ | Oct 1 2025 | Board Review |
 | ✅ | Sep 25 2025 | Technology Council Recommend to Board |
 | ✅ | Sep 17 2025 | Technology Council Review |
 | ✅ | Sep 15 2025 | Steering Committee Approval |
