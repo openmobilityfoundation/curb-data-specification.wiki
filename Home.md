@@ -198,7 +198,8 @@ See our [CDS Releases](https://github.com/openmobilityfoundation/curb-data-speci
    - Dec 2021 - CDS work finished
    - Apr - Aug 2022 - Work on next release and feedback on 1.0 and pilot projects
 3. **CDS 1.0 Release Candidate Launch** - Jan 25 2022
-4. **[CDS 1.0 Released](https://github.com/openmobilityfoundation/curb-data-specification)** - Apr 29 2022
+4. **CDS 1.0 Released** - Apr 29 2022 (patch Dec 9 2024)
+5. **[CDS 1.1 Released](https://github.com/openmobilityfoundation/curb-data-specification)** - Oct 27 2025
 
 ## Discovery Phase Meetings
 
