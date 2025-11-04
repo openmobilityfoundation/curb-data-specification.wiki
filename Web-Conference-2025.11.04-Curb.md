@@ -30,7 +30,7 @@ _The new version of CDS is approved and live. Adds curb objects, enforcement dat
 
 ## Minutes
 
-- 48 Attendees
+- 38 Attendees
 - [OMF Slides](https://docs.google.com/presentation/d/1GskA60sWj-5mJ3GJXJDWM7WkMmGAZc1tjZs4HbYB0R4/edit?usp=sharing)
 - [Recording]() - Password ``
 
