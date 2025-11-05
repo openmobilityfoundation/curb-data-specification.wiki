@@ -51,7 +51,7 @@ _The new version of CDS is approved and live. Adds curb objects, enforcement dat
 - [OMF Slides](https://docs.google.com/presentation/d/1GskA60sWj-5mJ3GJXJDWM7WkMmGAZc1tjZs4HbYB0R4/edit?usp=sharing)
 - [Recording](https://us02web.zoom.us/rec/share/OIj1pAlnKY-fT2H2ixEvfHUl4xHfAiIzfHr4QlViH7dimZG7Dj6eTyMQDI8SmzEF.bus_Qg9k63rHx-8z) - Password `tEC7h@s7`
 
-### Notes
+## Notes
 
 Implementing CDS doesn’t require planners, engineers, or policymakers to be coding experts. The key is setting clear goals, working with the right technical partners, and aligning data needs with mobility, parking, and curb management objectives. Often, someone in the agency already has experience with or working knowledge of other specifications and can guide the process with help from an existing ecosystem of vendors.
 
@@ -64,7 +64,7 @@ In practice, planners, engineers, and policymakers define the “what” and “
 - [OpenAPI](https://github.com/openmobilityfoundation/cds-openapi) work for CDS 1.1 will start soon in the 1.1 branch, and we welcome your help along with OMF and Passport
 - Going from v1.0 to v1.1 does not include any breaking changes
 
-## SAMPLE CONTRACT LANGUAGE
+## Sample contract language
 
 This provides resources that guide cities in writing CDS into their operating policy, permits, 
 tenders, or RFPs. The Open Mobility Foundation has created sample language for cities to use based on existing policy documents and feedback from its members. The sample language offers a starting point while creating flexibility for cities to customize the language based on their local requirements.
@@ -85,7 +85,7 @@ For public agencies preparing for an upcoming annual contract renewal, specify M
 
 Cities should specify a Service Level Agreement (SLA) to establish technical performance expectations. This should include, a minimum, data availability and response time (e.g., how long it takes to return data) [[LINK](https://github.com/openmobilityfoundation/governance/blob/main/technical/OMF-CDS-Policy-Language-Guidance.md#service-level-agreement-guidance)].
 
-#### Chat
+## Chat
 
 * 00:07:18	Daniel Patterson:	Daniel Patterson - returning. Congratulations for the 1.1 release! 
 * I’ve been freelancing (data engineering) for the past year with transportation and land development firms. I’ll be joining Parametrix as a Senior Geospatial Engineer alongside David VS. Happy to be here.
