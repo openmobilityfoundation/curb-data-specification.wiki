@@ -26,13 +26,16 @@ _The new version of CDS is approved and live. Adds curb objects, enforcement dat
 
 ## Action Items and Decisions
 
-- ...
+- [Get to know CDS 1.1](https://www.openmobilityfoundation.org/announcing-cds-1-1-a-smarter-more-connected-future-for-the-curb/) and explore the Release and notes
+- [Share the resources](https://docs.google.com/presentation/d/1GskA60sWj-5mJ3GJXJDWM7WkMmGAZc1tjZs4HbYB0R4/edit?slide=id.g39fd168ff1d_0_0#slide=id.g39fd168ff1d_0_0) as needed
+- Speak with your team or partners on how the new features in CDS 1.1 might be useful in upcoming projects and/or how to [prepare to upgrade](https://github.com/openmobilityfoundation/governance/blob/main/technical/OMF-CDS-Policy-Language-Guidance.md)
+- [Invite OMF](https://www.openmobilityfoundation.org/get-in-touch/) for a deep-dive with your team on CDS 1.1, including more detailed information on use cases and impactful technical changes
 
 ## Minutes
 
 - 38 Attendees
 - [OMF Slides](https://docs.google.com/presentation/d/1GskA60sWj-5mJ3GJXJDWM7WkMmGAZc1tjZs4HbYB0R4/edit?usp=sharing)
-- [Recording]() - Password ``
+- [Recording](https://us02web.zoom.us/rec/share/OIj1pAlnKY-fT2H2ixEvfHUl4xHfAiIzfHr4QlViH7dimZG7Dj6eTyMQDI8SmzEF.bus_Qg9k63rHx-8z) - Password `tEC7h@s7`
 
 ### Notes
 
@@ -40,4 +43,23 @@ _The new version of CDS is approved and live. Adds curb objects, enforcement dat
 
 #### Chat
 
-...
+* 00:07:18	Daniel Patterson:	Daniel Patterson - returning. Congratulations for the 1.1 release! 
+* I’ve been freelancing (data engineering) for the past year with transportation and land development firms. I’ll be joining Parametrix as a Senior Geospatial Engineer alongside David VS. Happy to be here.
+* 00:07:32	Michael Schnuerle:	Project Showcase https://docs.google.com/document/d/1YfYOA38MQgMVf7f4-tE6W4UC5deRbC1GO2MFjNud0Uc/edit#heading=h.fxlnztjxsmgo
+* 00:21:57	Brian Hamlin | Seattle DOT:	I think having Objects now is going to be a game changer
+* 00:25:06	Elias Khoury - San Jose DOT:	i see us converting our curb regulation signage inventory to CDS
+* 00:25:24	John Lundstrom (Minneapolis PW):	Objects are a vital component of our approach to an evergreen curb map, but Minneapolis is going to try and utilize nearly every new feature of 1.1 to both recommend changes moving forward and to test their limits.
+* 00:25:45	Brian Hamlin | Seattle DOT:	Can confirm that I am not a very technical person but I know enough now to be able to work with the people that actually are when it comes to curb data
+* 00:27:31	Loan Nguyen, ParkClear:	Hi Everyone, we're a mobile parking app that converts confusing street sign rules into simple yes/no answers. We are piloting Los Angeles to help people save time and money, while promoting responsible parking. 
+* https://parkclear.co  demo below
+* https://youtu.be/he5S1xkU1vk
+* 00:29:09	John Lundstrom (Minneapolis PW):	Replying to "Hi Everyone, we're a..." 
+*  This looks quite close to features I have been wanting to advance in Minneapolis. I'd be happy to setup a conversation.
+* 00:31:03	Michael Schnuerle:	Blog announcement https://www.openmobilityfoundation.org/announcing-cds-1-1-a-smarter-more-connected-future-for-the-curb/
+* 00:33:13	Loan Nguyen, ParkClear:	Replying to "Hi Everyone, we're a..."
+* We’d love to connect! Please kindly share contact
+* 00:34:40	Michael Danko (Passport):	Going from v1.0 to v1.1 does not include any breaking changes.
+* 00:37:10	John Lundstrom (Minneapolis PW):	Replying to "Hi Everyone, we're a..." 
+*  John.lundstrom@minneapolismn.gov is the best way to reach me!
+* 00:47:22	Brian Hamlin | Seattle DOT:	That sounds like something Philly is cooking up
+* 00:49:43	John Lundstrom (Minneapolis PW):	Thank you!
