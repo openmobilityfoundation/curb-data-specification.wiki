@@ -26,7 +26,7 @@ _The new version of CDS is approved and live. Adds curb objects, enforcement dat
 
 ## Action Items and Decisions
 
-- [Get to know CDS 1.1](https://www.openmobilityfoundation.org/announcing-cds-1-1-a-smarter-more-connected-future-for-the-curb/) and explore the Release and notes
+- [Get to know CDS 1.1](https://www.openmobilityfoundation.org/announcing-cds-1-1-a-smarter-more-connected-future-for-the-curb/) and explore the [release](https://github.com/openmobilityfoundation/curb-data-specification) and [notes](https://github.com/openmobilityfoundation/curb-data-specification/releases/tag/1.1.0)
 - [Share the resources](https://docs.google.com/presentation/d/1GskA60sWj-5mJ3GJXJDWM7WkMmGAZc1tjZs4HbYB0R4/edit?slide=id.g39fd168ff1d_0_0#slide=id.g39fd168ff1d_0_0) as needed
 - Speak with your team or partners on how the new features in CDS 1.1 might be useful in upcoming projects and/or how to [prepare to upgrade](https://github.com/openmobilityfoundation/governance/blob/main/technical/OMF-CDS-Policy-Language-Guidance.md)
 - [Invite OMF](https://www.openmobilityfoundation.org/get-in-touch/) for a deep-dive with your team on CDS 1.1, including more detailed information on use cases and impactful technical changes
@@ -39,7 +39,12 @@ _The new version of CDS is approved and live. Adds curb objects, enforcement dat
 
 ### Notes
 
-...
+- Yes CDS 1.1 is live on the [main GitHub](https://github.com/openmobilityfoundation/curb-data-specification) page now
+   - Other branches will be cleaned up soon, and `dev` and release branches will remain
+- In early 2026 we will start gathering your ideas for the next release, and the Curb Collaborative 2.0 will help drive changes
+   - See the [CDS Releases](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Releases) page to keep up to date, and subscribe to our mailing list
+- [OpenAPI](https://github.com/openmobilityfoundation/cds-openapi) work for CDS 1.1 will start soon in the 1.1 branch, and we welcome your help along with OMF and Passport
+- Going from v1.0 to v1.1 does not include any breaking changes
 
 #### Chat
 
