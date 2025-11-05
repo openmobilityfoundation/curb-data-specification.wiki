@@ -53,12 +53,37 @@ _The new version of CDS is approved and live. Adds curb objects, enforcement dat
 
 ### Notes
 
+Implementing CDS doesn’t require planners, engineers, or policymakers to be coding experts. The key is setting clear goals, working with the right technical partners, and aligning data needs with mobility, parking, and curb management objectives. Often, someone in the agency already has experience with or working knowledge of other specifications and can guide the process with help from an existing ecosystem of vendors.
+
+In practice, planners, engineers, and policymakers define the “what” and “why,” while vendors or IT teams manage the technical “how.”
+
 - Yes CDS 1.1 is live on the [main GitHub](https://github.com/openmobilityfoundation/curb-data-specification) page now
    - Other branches will be cleaned up soon, and `dev` and release branches will remain
 - In early 2026 we will start gathering your ideas for the next release, and the Curb Collaborative 2.0 will help drive changes
    - See the [CDS Releases](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Releases) page to keep up to date, and subscribe to our mailing list
 - [OpenAPI](https://github.com/openmobilityfoundation/cds-openapi) work for CDS 1.1 will start soon in the 1.1 branch, and we welcome your help along with OMF and Passport
 - Going from v1.0 to v1.1 does not include any breaking changes
+
+## SAMPLE CONTRACT LANGUAGE
+
+This provides resources that guide cities in writing CDS into their operating policy, permits, 
+tenders, or RFPs. The Open Mobility Foundation has created sample language for cities to use based on existing policy documents and feedback from its members. The sample language offers a starting point while creating flexibility for cities to customize the language based on their local requirements.
+
+**RFP Guidance**
+
+For public agencies using an RFP, RFI, RFQ, tender, etc. to procure vendors for a project, consider specifying CDS as part of the evaluation process. [[LINK](https://github.com/openmobilityfoundation/governance/blob/main/technical/OMF-CDS-Policy-Language-Guidance.md#rfp-guidance)].
+
+**Policy Guidance**
+
+Cities can ask mobility providers to stay up to date with the latest CDS releases by incorporating language into the city’s operating, policy, tender, or RFP [[LINK](https://github.com/openmobilityfoundation/governance/blob/main/technical/OMF-CDS-Policy-Language-Guidance.md#policy-guidance)].
+
+**Contract Renewal**
+
+For public agencies preparing for an upcoming annual contract renewal, specify MDS as part of a requirement for renewal [[LINK](https://github.com/openmobilityfoundation/governance/blob/main/technical/OMF-CDS-Policy-Language-Guidance.md#contract-renewal-guidance)].
+
+**Service Level Agreement Guidance**
+
+Cities should specify a Service Level Agreement (SLA) to establish technical performance expectations. This should include, a minimum, data availability and response time (e.g., how long it takes to return data) [[LINK](https://github.com/openmobilityfoundation/governance/blob/main/technical/OMF-CDS-Policy-Language-Guidance.md#service-level-agreement-guidance)].
 
 #### Chat
 
