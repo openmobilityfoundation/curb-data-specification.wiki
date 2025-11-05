@@ -31,6 +31,20 @@ _The new version of CDS is approved and live. Adds curb objects, enforcement dat
 - Speak with your team or partners on how the new features in CDS 1.1 might be useful in upcoming projects and/or how to [prepare to upgrade](https://github.com/openmobilityfoundation/governance/blob/main/technical/OMF-CDS-Policy-Language-Guidance.md)
 - [Invite OMF](https://www.openmobilityfoundation.org/get-in-touch/) for a deep-dive with your team on CDS 1.1, including more detailed information on use cases and impactful technical changes
 
+## Resources for CDS 1.1
+
+1. [Website](https://www.openmobilityfoundation.org/about-cds/): CDS overview with links to key resources
+1. [Intro Slide Deck](https://docs.google.com/presentation/d/1aIrD5xLvtFTnpWROz1zsk2C2drzvlPf_GKpSyG6y28I/edit?usp=sharing): OMF & CDS overview in presentation format, with links to key resources
+1. [One-Pager](https://docs.google.com/document/d/1XfGKTd1fR9WOXDky1MKjAD3AQT79Sqac2xZGdELPC3w/edit?usp=sharing): OMF & CDS overview, ready to print and share
+1. [GitHub Repository](https://github.com/openmobilityfoundation/curb-data-specification): Find the CDS 1.1 code release and review related discussion and contributions
+1. [Open API](https://github.com/openmobilityfoundation/cds-openapi): digital schema for checking your work against CDS specifications. In development.
+1. [Policy Language](https://github.com/openmobilityfoundation/governance/blob/main/technical/OMF-CDS-Policy-Language-Guidance.md): Sample policy language and guidance for cities that wish to write CDS into their operating policy, permits, tenders, and RFPs
+1. [Privacy Guidance](https://docs.google.com/document/d/1nujWaj1ScxQ-1I9_BGrMKZ_mV_8mbk8tG_C21CQO7Cw/edit#): Guidance related to the collection and handling of potentially sensitive information related to CDS
+1. [Getting Started Guide](https://www.openmobilityfoundation.org/wp-content/uploads/2024/10/Getting-Started-with-CDS.pdf): help structure a successful curb program with key questions and recommendations during each phase of the program’s development
+1. [Launch Meeting](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2025.11.04-Curb): Meeting of public working group reviewing the new features, upgrade resources
+1. [Launch Slides](https://docs.google.com/presentation/d/1GskA60sWj-5mJ3GJXJDWM7WkMmGAZc1tjZs4HbYB0R4/edit?usp=sharing): See our slides from this meeting outlining the major features in more details and with helpful diagrams
+1. [Blog Post](https://www.openmobilityfoundation.org/announcing-cds-1-1-a-smarter-more-connected-future-for-the-curb/): Overview of the release with info, features, and resources in a shareable form
+
 ## Minutes
 
 - 38 Attendees
