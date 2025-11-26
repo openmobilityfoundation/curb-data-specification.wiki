@@ -7,11 +7,15 @@
 
 ## **Agenda**
 
-**2025 Showcase**: Boston, JC Techs, TBD
+**2025 Showcase**: Boston, JC Techs
 
 * Welcome (5 mins) 
 * Announcements (5 mins)
-* 2025 Showcase (45 mins) - Boston, JC Techs, TBD
+* 2025 Showcase (45 mins) 
+   * Boston
+   * JC Techs
+   * TBD...
+   * _Your projects_
 
 ## **Organizers**
 
