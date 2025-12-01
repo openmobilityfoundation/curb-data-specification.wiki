@@ -35,7 +35,7 @@ Time permitting, we will also allow attendees to share links to their CDS projec
 ## Minutes
 
 - X Attendees
-- [OMF Slides]()
+- [OMF Slides](https://docs.google.com/presentation/d/1moW7LNOpEcpLl1kJ1wxEZG5p5KQIlIcz80i2stmdpCM/edit?usp=sharing)
 - [Recording]() - Password ``
 
 ## Notes
