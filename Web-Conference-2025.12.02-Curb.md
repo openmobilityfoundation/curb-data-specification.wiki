@@ -7,7 +7,7 @@
 
 ## **Agenda**
 
-**2025 Showcase**: Boston, JC-Techs
+**2025 Showcase**: Boston, JC-Techs, CurbIQ
 
 We will have presentations on CDS use in 2025 by Boston, and JC-Techs. We have room for one more 10-15 minute presentation, so if you have not presented to the Curb working group yet and have a project that you'd like to showcase that uses CDS, please email me by Monday and we can talk about getting you on this agenda. Priority is for OMF members, but all are welcome. 
 
@@ -18,7 +18,7 @@ Time permitting, we will also allow attendees to share links to their CDS projec
 * 2025 Showcase (45 mins) 
    * Boston
    * JC-Techs
-   * TBD...
+   * CurbIQ - LA, Seattle
    * _Your projects_
 
 ## **Organizers**
