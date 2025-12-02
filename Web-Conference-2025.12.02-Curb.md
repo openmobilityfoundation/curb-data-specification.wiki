@@ -34,9 +34,9 @@ Time permitting, we will also allow attendees to share links to their CDS projec
 
 ## Minutes
 
-- X Attendees
+- 51 Attendees
 - [OMF Slides](https://docs.google.com/presentation/d/1moW7LNOpEcpLl1kJ1wxEZG5p5KQIlIcz80i2stmdpCM/edit?usp=sharing)
-- [Recording]() - Password ``
+- [Recording](https://us02web.zoom.us/rec/share/zi30SAZxOjODnkqZai6W2elqq0U7tNG33_MUpxkVa4TrML6gxBPq7bmHr8pX7d-d.A9mmpqhVyW5OB_0f) - Password `b&z70z@P`
 
 ## Notes
 
