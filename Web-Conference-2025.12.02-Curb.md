@@ -30,7 +30,7 @@ Time permitting, we will also allow attendees to share links to their CDS projec
 
 ## Action Items and Decisions
 
-- ...
+- Use CDS 1.1 in 2026!
 
 ## Minutes
 
@@ -40,7 +40,7 @@ Time permitting, we will also allow attendees to share links to their CDS projec
 
 ## Notes
 
-...
+Presentations by each city and company in agenda, plus an update from INRIX. See recording for details!
 
 ## Chat
 
