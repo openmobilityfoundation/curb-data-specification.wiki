@@ -22,7 +22,7 @@
 
 ## Action Items and Decisions
 
-- ...
+- See slides and watch recording for details from Boston, CurbIQ, Seattle, Montréal, Los Angeles, Minneapolis, INRIX, and SFMTA.
 
 ## Minutes
 
@@ -32,7 +32,7 @@
 
 ## Notes
 
-...
+Terrific presentations by all. See slides and recording for details!
 
 ## Chat
 
