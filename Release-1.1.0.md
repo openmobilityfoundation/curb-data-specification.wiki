@@ -53,7 +53,7 @@ The 1.1.0 minor release includes the following features.
 
 | | Date | Name |
 |---|---|---|
-| 🟡 | Jan 2026 | Start next release work |
+| 🟡 | Jan-Mar 2026 | Start next release work |
 | ✅ | Oct 27 2025 | Release launched |
 | ✅ | Oct 14 2025 | Official Release Approved |
 | ✅ | Oct 1 2025 | Board Review |
