@@ -9,6 +9,8 @@
 
 **Implementation Pain Points** with the WGSC
 
+The steering committee members and participants will talk about pain points in the implementation journey from curb data creation to CDS API endpoint pipeline.
+
 * Welcome (5 mins) 
 * Announcements (5 mins)
 * Implementation: Pain Points Panel (45 mins) 
