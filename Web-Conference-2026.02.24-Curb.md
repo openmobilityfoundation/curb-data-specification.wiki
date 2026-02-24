@@ -38,6 +38,10 @@ The steering committee members and participants will talk about pain points in t
 
 ## Chat
 
+<details>
+
+<summary>Click to view meeting chat</summary>
+
 * 00:04:43	Andrew Glass Hastings (OMF):	As a reminder hover your mouse over your picture/name and click the three dots, then rename.
 * 00:05:44	Michael Schnuerle (OMF):	Agenda for today https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2026.02.24-Curb
 * 00:06:27	MARIETTA GELFORT:	Marietta Gelfort, Arlington County Transportation, Engineering and Operations; First meeting for me
@@ -110,13 +114,13 @@ The steering committee members and participants will talk about pain points in t
 * 01:00:56	Duncan Balmbra:	many thanks all.
 * 01:01:20	Kenya Wheeler, SFMTA (He/Him):	Thanks everyone!
 
+</details>
+
 ## Transcript 
 
 <details>
 
-<summary>Tips for collapsed sections</summary>
-
-### Click to view full meeting transcript
+<summary>Click to view full meeting transcript</summary>
 
 1
 00:00:30.020 --> 00:00:33.090
