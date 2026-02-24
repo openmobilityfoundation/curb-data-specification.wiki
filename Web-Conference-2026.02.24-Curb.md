@@ -112,7 +112,11 @@ The steering committee members and participants will talk about pain points in t
 
 ## Transcript 
 
-WEBVTT
+<details>
+
+<summary>Tips for collapsed sections</summary>
+
+### Click to view full meeting transcript
 
 1
 00:00:30.020 --> 00:00:33.090
@@ -1746,3 +1750,4 @@ Michael Schnuerle (OMF): Thanks to our steering committee as well.
 00:57:22.590 --> 00:57:23.740
 Michael Schnuerle (OMF): See you all later.
 
+</details>
