@@ -26,6 +26,15 @@ The steering committee members and participants will talk about pain points in t
 
 - Review recording and notes and [open a CDS Issue](https://github.com/openmobilityfoundation/curb-data-specification/issues) with things you'd like to see updated or improved.
 
+## Minutes
+
+- 52 Attendees
+- [OMF Slides](https://docs.google.com/presentation/d/1bYT1_WES0IKS6jtUd3mNjjLXcQzbDhTP8oRqoRseh1g/edit?usp=sharing)
+- [Recording](https://us02web.zoom.us/rec/share/PxqSib7zH-tDFqMUPYRK9r94oqy5Ixk4xpJfeNWFj1n_A35QrS0_1jJh5E8BNTRX.Z2_YWvNY2FaGEJ-U) - Password `d?7y4gVw`
+
+## Notes
+
+
 **Key Comments**
 
 Omaha
@@ -66,15 +75,7 @@ Policy/Zone changes
    - How do you handle temp events/closures (you attach a high priority policy, then remove it later, or set time frame)
    - Maybe a change could be an audit trail system that tracks changes to policies, so you don't need a new ID each time?
 
-## Minutes
-
-- 52 Attendees
-- [OMF Slides](https://docs.google.com/presentation/d/1bYT1_WES0IKS6jtUd3mNjjLXcQzbDhTP8oRqoRseh1g/edit?usp=sharing)
-- [Recording](https://us02web.zoom.us/rec/share/PxqSib7zH-tDFqMUPYRK9r94oqy5Ixk4xpJfeNWFj1n_A35QrS0_1jJh5E8BNTRX.Z2_YWvNY2FaGEJ-U) - Password `d?7y4gVw`
-
-## Notes
-
-...
+See the full meeting transcript below, and recording, for more nuanced and detailed discussion of these topics. 
 
 ## Chat
 
