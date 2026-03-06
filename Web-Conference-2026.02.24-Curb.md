@@ -26,6 +26,46 @@ The steering committee members and participants will talk about pain points in t
 
 - ...
 
+**Key Comments**
+
+Omaha
+
+- What data and infrastructure do cities 'own' internally?
+- Who to partner with for CDS Events and Metrics once Curbs are done?
+- Change management - commitment to to payment providers, and occupancy info to the public
+
+San Jose 
+
+- Worried about vendor dependency. 
+- Wish vendors could output as CDS to expedite integrations. 
+- Systems integrations and ETL are hard and costly. 
+
+Montreal 
+
+- Gathering and maintining data is an issue. 
+- They have custom attributes in a lot of places (can leverage new CDS feature for this)
+- Would like to see off street parking, both garage and surface, better supported in CDS *
+
+AppyWay
+
+- Working on hard task of physical documentation of city policies into digital maps and CDS
+
+Curb IQ
+
+- Would like to see more info on highlighting the benefits of using CDS. 
+- Make it clear why everyone in the ecosystem should use CDS
+- Getting started with CDS is hard. You have to inventory and code the curb. Effort for city with vendors.
+   - City needs digital infrastructure setup for this to serve CDS. 
+   - Very different than MDS, where you don't need anything to get started. 
+   - If there was a ROW spec, it would be more like CDS with very large up front city costs.
+- CDS started with loading zones, ad now has moved to all curb elements and uses more clearly.
+- Could really focus on how to do one important thing: paid parking
+
+Policy/Zone changes
+- Right now CDS works like MDS Policy, where a change to a policy or zone requires a new zone
+   - How do you handle temp events/closures (you attach a high priority policy, then remove it later, or set time frame)
+   - Maybe a change could be an audit trail system that tracks changes to policies, so you don't need a new ID each time?
+
 ## Minutes
 
 - 52 Attendees
