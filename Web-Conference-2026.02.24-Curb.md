@@ -24,7 +24,7 @@ The steering committee members and participants will talk about pain points in t
 
 ## Action Items and Decisions
 
-- ...
+- Review recording and notes and [open a CDS Issue](https://github.com/openmobilityfoundation/curb-data-specification/issues) with things you'd like to see updated or improved.
 
 **Key Comments**
 
