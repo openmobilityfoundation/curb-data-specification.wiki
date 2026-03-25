@@ -7,21 +7,13 @@
 
 ## **Agenda**
 
-**OMF Curb Collaborative 2**
+**CDS in Action: Curb Collaborative Showcase**
 
-The steering committee members and participants will talk about pain points in the implementation journey from curb data creation to CDS API endpoint pipeline.
+This Curb Working Group will feature:
+* Lessons from the first class of the Curb Collaborative
+* An introduction to the 2026 Curb Collaborative
+* Highlights from several members of the 2026 Curb Collaborative and the ways they plan to use CDS.
 
-* Welcome (5 mins) 
-* Announcements (5 mins)
-* Curb Collaborative 2 (45 mins)
-   * Share Final Report
-   * Key lessons-learned
-   * City panel
-   * Announce new Collaborative
-   * Share common city themes 
-   * Connection to the Working Group and CDS
-
-## Action Items and Decisions
 
 - ...
 
