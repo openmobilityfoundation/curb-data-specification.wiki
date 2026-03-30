@@ -14,13 +14,10 @@ This Curb Working Group will feature:
 * An introduction to the 2026 Curb Collaborative
 * Highlights from several members of the 2026 Curb Collaborative and the ways they plan to use CDS.
 
-
-- ...
-
 ## Minutes
 
 - X Attendees
-- [OMF Slides]()
+- [OMF Slides](https://docs.google.com/presentation/d/1cgEbcqm0H_HqGK4gc6Y6waw19_iQb4VQ8KLsg9_kYvc/edit?usp=sharing)
 - [Recording]() - Password ``
 
 ## Notes
