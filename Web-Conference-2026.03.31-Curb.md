@@ -18,7 +18,7 @@ This Curb Working Group will feature:
 
 - X Attendees
 - [OMF Slides](https://docs.google.com/presentation/d/1cgEbcqm0H_HqGK4gc6Y6waw19_iQb4VQ8KLsg9_kYvc/edit?usp=sharing)
-- [Recording]() - Password ``
+- [Recording](https://us02web.zoom.us/rec/share/IZASc-YmIN801zG4W2vWxAiOwHAuJwRfqimsJ6403zS2HmKHXC60_qsg0ZCRp5gY.Vx4HC6jESpUGgk3Y) - Password `yf?yjf$3`
 
 ## Notes
 
