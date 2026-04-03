@@ -16,13 +16,13 @@ This Curb Working Group will feature:
 
 ## Minutes
 
-- X Attendees
+- 74 Attendees
 - [OMF Slides](https://docs.google.com/presentation/d/1cgEbcqm0H_HqGK4gc6Y6waw19_iQb4VQ8KLsg9_kYvc/edit?usp=sharing)
 - [Recording](https://us02web.zoom.us/rec/share/IZASc-YmIN801zG4W2vWxAiOwHAuJwRfqimsJ6403zS2HmKHXC60_qsg0ZCRp5gY.Vx4HC6jESpUGgk3Y) - Password `yf?yjf$3`
 
 ## Notes
 
-...
+See the recording and slides, chat and transcript, for details of the presentations and discussions of how OMF Curb Collaborative cities are using CDS and use cases for digital curb and public space management.
 
 ## Chat
 
