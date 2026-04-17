@@ -17,13 +17,13 @@ Define a list of detailed curb use cases where CDS can be applied, for various c
    - What worked in MDS
 - More Use Cases from You (20 mins)
 
-Resources:
+Meeting Resources:
 
 - [CDS use cases](https://github.com/openmobilityfoundation/curb-data-specification/wiki/CDS-Use-Cases) at 2022 launch
 - [MDS Use Case Database](https://airtable.com/app0XurVVjbou23uI/shrPf4QvORkjZmHIs/tblzFfU6fxQm5Sdhm)
 - MDS use case [blog post](https://www.openmobilityfoundation.org/whats-possible-with-mds/)
 
-Will help us get to a list of [example CDS policy templates](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-Policy-Examples) like in MDS, and solve for this [CDS issue](https://github.com/openmobilityfoundation/curb-data-specification/issues/205) about best practices for modeling common use cases in CDS.
+This work will help us get to a list of [example CDS policy templates](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-Policy-Examples) like in MDS, and solve for this [CDS issue](https://github.com/openmobilityfoundation/curb-data-specification/issues/205) about best practices for modeling common use cases in CDS.
 
 ## Minutes
 
