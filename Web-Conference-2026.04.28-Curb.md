@@ -28,7 +28,7 @@ This work will help us get to a list of [example CDS policy templates](https://g
 ## Minutes
 
 - X Attendees
-- [OMF Slides]()
+- [OMF Slides](https://docs.google.com/presentation/d/1bXWJ9FfB7RmA_VyoI3kT5tKRRoweC-Z1qRzq5hooVeg/edit?usp=sharing)
 - [Recording]() - Password ``
 
 ## Notes
