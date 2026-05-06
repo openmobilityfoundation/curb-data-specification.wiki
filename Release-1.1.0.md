@@ -6,6 +6,7 @@
 - [Release Draft](https://github.com/openmobilityfoundation/curb-data-specification/pull/200) - [all changes](https://github.com/openmobilityfoundation/curb-data-specification/pull/200/files) - [browsable dev branch](https://github.com/openmobilityfoundation/curb-data-specification/tree/dev) - [leave comments](https://github.com/openmobilityfoundation/curb-data-specification/pull/200#previewable-comment-form-component-63646227-99b5-4a97-bade-c12e7a9649bb-title)
 - 1.1.0 Milestone: [Issues and Pull Requests](https://github.com/openmobilityfoundation/curb-data-specification/milestone/4)
 - [Working Group Meetings](https://github.com/openmobilityfoundation/curb-data-specification/wiki#meeting-agendas)
+- [Web page](https://www.openmobilityfoundation.org/announcing-cds-1-1-a-smarter-more-connected-future-for-the-curb/)
 
 ## Version
 
@@ -14,6 +15,16 @@ According to our semantic versioning, this is a [minor release](https://github.c
 ## Features
 
 The 1.1.0 minor release includes the following features.
+
+**Summary**
+
+* Curb Objects: Define the physical and digital assets that make up the curb — from signs and meters to EV chargers and bike corrals — for a clearer, more consistent picture of curb infrastructure and usage.
+* Enforcement: Capture when and where violations or citations occur, including double parking, to help cities measure compliance and target problem areas.
+* Payment Methods: Track multiple payment types, methods, and transaction IDs to support flexible, transparent pricing and easy integration across vendors.
+* Real-Time Events: Share activity data with agencies as it happens, enabling more responsive, data-driven management of dynamic curb zones.
+* External References: Connect CDS data fields with any related standard such as WZDx, CWZ, GBFS, GTFS, and MDS, expanding interoperability across the mobility ecosystem.
+* Computer Vision & Vehicle Properties: Reflect advances in camera-based sensing and automated detection by expanding recordable vehicle attributes — from identifiers and propulsion types to size and permit details — for richer operational insight, including confidence levels for edge detection.
+* Additional Features: Includes upgrades like custom attributes, policy and curb color, event tracking metrics, and more details in curb, policies, rules and events.
 
 **General**
 
