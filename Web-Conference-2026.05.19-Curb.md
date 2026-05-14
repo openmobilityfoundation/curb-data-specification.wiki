@@ -7,29 +7,30 @@
 
 ## **Agenda**
 
-**DS Use Case Review and Priorities** 
+**CDS Use Case Review and Priorities** 
 
-Define a list of detailed curb use cases where CDS can be applied, for various curb goals from cities.
+Review curb use cases where CDS can be applied, and ask group to help prioritize and elevate most common use cases.
 
 - Welcome (5 mins)
 - Announcements (5 mins)
-- CDS 1.1 OpenAPI (10 mins)
--  (20 mins)
+- CDS 1.1 OpenAPI work (10 mins)
+- Review CDS draft use cases (20 mins)
+- Discussion and voting to prioritize most common use cases (20 mins)
 
-Meeting Pre-work:
+**Meeting Pre-work**
 
 OpenAPI review for CDS 1.1
-- draft started, review and share your updates:
+- Draft started, review and share your updates
 - https://github.com/openmobilityfoundation/cds-openapi/pull/19	
 
 CDS use cases
-- 
+- Review draft CDS use cases (link TBD) 
 
 MDS Resources:
 - [MDS Use Case Database](https://airtable.com/app0XurVVjbou23uI/shrPf4QvORkjZmHIs/tblzFfU6fxQm5Sdhm)
 - MDS use case [blog post](https://www.openmobilityfoundation.org/whats-possible-with-mds/)
 
-This work will help us get to a list of [example CDS policy templates](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-Policy-Examples) like in MDS, and solve for this [CDS issue](https://github.com/openmobilityfoundation/curb-data-specification/issues/205) about best practices for modeling common use cases in CDS.
+This work will help us get to a list of example CDS policy templates [like in MDS](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-Policy-Examples), and solve for this [CDS issue](https://github.com/openmobilityfoundation/curb-data-specification/issues/205) about best practices for modeling most common use cases in CDS.
 
 ## Minutes
 
