@@ -24,9 +24,10 @@ OpenAPI review for CDS 1.1
 - https://github.com/openmobilityfoundation/cds-openapi/pull/19	
 
 CDS use cases
-- Review draft CDS use cases (link TBD) 
+- Review draft CDS use cases ([link](https://docs.google.com/document/d/1OzsDcslFvmRWi1qjETalQb8_8WQm_JQgz8cDkRBtPuA/edit?usp=sharing) to working doc) 
+- Review CDS use cases database ([link](https://airtable.com/appAdr9zIij7slDIu/shrqFSGKWSjXABbFZ/tblqLvonOtGMNyLal) to draft)
 
-MDS Resources:
+MDS example Resources:
 - [MDS Use Case Database](https://airtable.com/app0XurVVjbou23uI/shrPf4QvORkjZmHIs/tblzFfU6fxQm5Sdhm)
 - MDS use case [blog post](https://www.openmobilityfoundation.org/whats-possible-with-mds/)
 
