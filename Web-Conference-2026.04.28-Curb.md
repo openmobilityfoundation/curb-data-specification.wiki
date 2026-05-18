@@ -33,7 +33,7 @@ This work will help us get to a list of [example CDS policy templates](https://g
 
 ## Notes
 
-...
+The WG participants generated the goals and use cases below during the meeting. 
 
 **Goals - MentiMeter results**
 
