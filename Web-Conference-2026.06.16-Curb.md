@@ -9,8 +9,6 @@
 
 **SMART Stage 2 with Seattle & CDS 1.1 OpenAPI with Passport** 
 
-Review curb use cases where CDS can be applied, and ask group to help prioritize and elevate most common use cases.
-
 - Welcome (5 mins)
 - Announcements (5 mins)
 - CDS 1.1 OpenAPI work (20 mins)
