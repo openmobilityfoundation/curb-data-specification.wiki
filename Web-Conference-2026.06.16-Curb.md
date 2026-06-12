@@ -29,7 +29,7 @@ SMART Stage 2 with Seattle
 ## Minutes
 
 - X Attendees
-- [OMF Slides]()
+- [OMF Slides](https://docs.google.com/presentation/d/1jX2S0O_vQm1u0tgwXZPofsOhKqtcUdBcDiW8UOu1pRU/edit?usp=sharing)
 - [Recording]() - Password ``
 
 ## Notes
