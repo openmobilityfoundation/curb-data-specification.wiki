@@ -28,9 +28,9 @@ SMART Stage 2 with Seattle
 
 ## Minutes
 
-- X Attendees
+- 56 Attendees
 - [OMF Slides](https://docs.google.com/presentation/d/1jX2S0O_vQm1u0tgwXZPofsOhKqtcUdBcDiW8UOu1pRU/edit?usp=sharing)
-- [Recording]() - Password ``
+- [Recording](https://us02web.zoom.us/rec/share/JcbFsBBsrFVdVqJ-D233O8Mex2P4faQ3aSLM0cr5HGuYQV7-lKTeuPR6D44og21E.3wYMG9X_oDR0nqKx) - Password `PJ4+5KTK`
 
 ## Notes
 
