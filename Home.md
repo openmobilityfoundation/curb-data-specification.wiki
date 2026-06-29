@@ -144,7 +144,7 @@ Elected June 20, 2025
 1. [Jacob Malleau](https://github.com/jacobmalleau), Head of Product, CurbIQ
 1. [Michael Schwartz](https://github.com/mschwartzie), General Manager, INRIX
 1. Anna Ward, Partnerships & Government Relations Manager, Blue Systems
-1. [Michael Danko](https://github.com/michael-danko-passport), Product Owner, Passport
+1. [Michael Danko](https://github.com/MichaelWDanko), Product Owner, Passport
 1. Wei Cheng, CEO, JC-Techs Corp
 
 
