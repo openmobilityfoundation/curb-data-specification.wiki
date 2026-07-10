@@ -1,5 +1,3 @@
-# CDS Examples
-
 This page presents a series of [CDS](https://github.com/openmobilityfoundation/curb-data-specification) examples to use as templates.
 
 References the latest version of CDS, which is CDS 1.x. 
