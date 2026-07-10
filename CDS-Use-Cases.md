@@ -4,7 +4,7 @@ In this document the [Working Group Steering Committee](https://github.com/openm
 
 ## Examples
 
-For specific examples and templates for each CDS API and specific uses cases, see the [CDS Examples](https://github.com/openmobilityfoundation/curb-data-specification/wiki/CDS-Examples) page. 
+For specific examples and templates for each CDS API and specific uses cases, see the [CDS Examples](https://github.com/openmobilityfoundation/curb-data-specification/wiki/CDS-Examples) page, and our [Use Case Database](https://airtable.com/appAdr9zIij7slDIu/shrqFSGKWSjXABbFZ).
 
 ## Share Curb Zones Publicly
 
