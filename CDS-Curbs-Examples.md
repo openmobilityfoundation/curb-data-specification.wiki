@@ -1,6 +1,6 @@
 # CDS Curbs Examples
 
-This file presents a series of CDS [Curbs](https://github.com/openmobilityfoundation/curb-data-specification/tree/main/curbs) endpoint examples to use as templates.
+This file presents a series of CDS [Curbs](https://github.com/openmobilityfoundation/curb-data-specification/tree/main/curbs) endpoint examples to use as templates. See the [CDS Examples](https://github.com/openmobilityfoundation/curb-data-specification/wiki/CDS-Examples) page for other endpoints and use cases.
 
 ## Table of Contents
 
