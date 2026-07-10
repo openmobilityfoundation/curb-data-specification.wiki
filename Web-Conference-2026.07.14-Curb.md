@@ -18,6 +18,8 @@
 
 Use Case Examples
 - Two prior meetings talked about creating CDS Use Cases and examples of how to implement them
+   - [2026-05-19](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2026.05.19-Curb) - CDS Use Case Review and Priorities
+   - [2026-04-28](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2026.04.28-Curb) - Defining CDS Use Cases
 - [Use Case Database](https://airtable.com/appAdr9zIij7slDIu/shrqFSGKWSjXABbFZ) draft
 - [Use Case Examples](https://github.com/openmobilityfoundation/curb-data-specification/wiki/CDS-Use-Cases) new page
 
