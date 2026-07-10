@@ -1,6 +1,6 @@
 # CDS Events Examples
 
-This file presents a series of CDS [Events](https://github.com/openmobilityfoundation/curb-data-specification/tree/main/events) endpoint examples to use as templates.
+This file presents a series of CDS [Events](https://github.com/openmobilityfoundation/curb-data-specification/tree/main/events) endpoint examples to use as templates. See the [CDS Examples](https://github.com/openmobilityfoundation/curb-data-specification/wiki/CDS-Examples) page for other endpoints and use cases.
 
 ## Table of Contents
 
