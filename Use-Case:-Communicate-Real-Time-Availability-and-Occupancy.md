@@ -1,5 +1,3 @@
-# Use Case: Communicate Real Time Availability and Occupancy
-
 _Note: this is a specific implementation of use case from the [CDS Examples](https://github.com/openmobilityfoundation/curb-data-specification/wiki/CDS-Examples) page._
 
 This example supports the CDS use case "Communicate real time availability and occupancy." It shows
