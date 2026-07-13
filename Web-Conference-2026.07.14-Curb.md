@@ -30,8 +30,8 @@ SMART Stage 2 with Minneapolis
 
 ## Minutes
 
+- [OMF Slides](https://docs.google.com/presentation/d/1mSYWth6l-IEMu4qJhBCSTIJP0iAXs0iVZ3i5u21xM-c/edit?usp=sharing)
 - X Attendees
-- [OMF Slides]()
 - [Recording]() - Password ``
 
 ## Notes
