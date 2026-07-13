@@ -11,3 +11,4 @@ References the latest version of CDS, which is CDS 1.x.
 Some [use cases](https://github.com/openmobilityfoundation/curb-data-specification/wiki/CDS-Use-Cases) span multiple endpoints, so have their own pages describing the details.
 
 - [Communicate Real Time Availability and Occupancy](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Use-Case:-Communicate-Real-Time-Availability-and-Occupancy)
+- [On-street EV Charging and Usage Tracking](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Use-Case:-On%E2%80%90street-EV-charging-and-usage-tracking)
