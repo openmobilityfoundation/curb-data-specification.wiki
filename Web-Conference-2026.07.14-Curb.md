@@ -1,4 +1,4 @@
-### CDS Working Group 
+### Curb Working Group 
 
 * **Monthly** on Tuesday at 9am PT, 12pm ET, 5/6pm CET - _open to the public_
 * **Zoom Registration and Join Link:** https://us02web.zoom.us/meeting/register/tZ0lcuCgrjwsHNyZRagmc86b12iCmWGBHfjq
