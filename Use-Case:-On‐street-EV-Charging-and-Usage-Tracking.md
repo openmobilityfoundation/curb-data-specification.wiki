@@ -6,13 +6,13 @@ This example supports the CDS use case "On-street EV charging and usage tracking
 
 ## Curb Policy
 
-EV only parking policy and rules.
+EV only parking policy and rules. 4 hour max stay, with 1 hour no return. For electric vehicles. Small vehicles not allowed. $2 an hour flat rate.
 
 ```json
 {
   "curb_policy_id": "b02b3c99-3475-451d-a1d7-c3ef438db5fe",
   "name": "Rules for parking an electric vehicle (EV) in a curb space with a charging station.",
-  "description": "4 hour max stay, with 1 hour no return, for electric vehicles, no including small vehicles, at $2 an hour flat rate.",
+  "description": "4 hour max stay, with 1 hour no return. For electric vehicles. Small vehicles not allowed. $2 an hour flat rate.",
   "published_date": 1643130000000,
   "priority": 1,
   "rules": [
