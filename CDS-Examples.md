@@ -20,7 +20,7 @@ Some [use cases](https://github.com/openmobilityfoundation/curb-data-specificati
 - Regulate dynamic flex/smart zoning of multiple uses per day 
 
 **Pricing and Revenue** 
-- Price the curb correctly 
+- [Price the curb correctly](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Use-Case:-Pricing-the-Curb-Correctly) 
 
 **Strategy & Performance** 
 - Calculate KPIs: Turnover, occupancy, sessions, events, dwell time
