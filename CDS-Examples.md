@@ -35,9 +35,12 @@ Some [use cases](https://github.com/openmobilityfoundation/curb-data-specificati
 
 This work is being done by the public Working Group and OMF Member Steering Committee. Here are some background links for reference.
 
-- [2026-07-14 Use Case Examples](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2026.07.14-Curb)
+Public working group meetings with slides and recordings:
+- [2026-07-14 Use Case Examples](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2026.07.14-Curb) - 
 - [2026-05-19 CDS Use Case Review and Priorities](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2026.05.19-Curb) 
 - [2026-04-28 Defining CDS Use Cases](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2026.04.28-Curb) 
+
+Issues and Discussion
 - [Issue #205](https://github.com/openmobilityfoundation/curb-data-specification/issues/205) - CDS Policy Modeling Standard: One Policy = One Rule vs. One Policy with Multiple Rules
 
 
