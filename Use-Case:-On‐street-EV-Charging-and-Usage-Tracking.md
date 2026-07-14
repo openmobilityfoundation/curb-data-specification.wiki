@@ -12,7 +12,7 @@ EV only parking policy and rules.
 {
   "curb_policy_id": "b02b3c99-3475-451d-a1d7-c3ef438db5fe",
   "name": "Rules for parking an electric vehicle (EV) in a curb space with a charging station.",
-  "description": "4 hour max stay, with 1 hour no return, ",
+  "description": "4 hour max stay, with 1 hour no return, for electric vehicles, no including small vehicles, at $2 an hour flat rate.",
   "published_date": 1643130000000,
   "priority": 1,
   "rules": [
@@ -25,13 +25,16 @@ EV only parking policy and rules.
       "no_return": 60,
       "no_return_unit": "minutes",
       "user_classes_except": [
-        combustion, bicycle, bus, cargo_bicycle, moped, scooter
+        "combustion", "bicycle", "bus", "cargo_bicycle", "moped", "scooter"
       ],
       "purposes": [
-        parking, service_vehicles, taxi, valet
+        "parking", "service_vehicles", "taxi", "valet"
       ],
       "rate": [
-        {}
+        {
+          "rate": 2,
+          "rate_unit": "hour"
+        }
       ]
     }
   ],
