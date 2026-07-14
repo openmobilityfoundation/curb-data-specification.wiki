@@ -11,27 +11,24 @@ EV only parking policy and rules.
 ```json
 {
   "curb_policy_id": "b02b3c99-3475-451d-a1d7-c3ef438db5fe",
-  "name": "string",
-  "description": "string",
+  "name": "Rules for parking an electric vehicle (EV) in a curb space with a charging station.",
+  "description": "4 hour max stay, with 1 hour no return, ",
   "published_date": 1643130000000,
-  "priority": 0,
+  "priority": 1,
   "rules": [
     {
       "name": "string",
       "description": "string",
       "activity": "parking",
-      "max_stay": 0,
-      "max_stay_unit": "second",
-      "no_return": 0,
-      "no_return_unit": "second",
-      "user_classes": [
-        null
-      ],
+      "max_stay": 240,
+      "max_stay_unit": "minutes",
+      "no_return": 60,
+      "no_return_unit": "minutes",
       "user_classes_except": [
-        null
+        combustion, bicycle, bus, cargo_bicycle, moped, scooter
       ],
       "purposes": [
-        null
+        parking, service_vehicles, taxi, valet
       ],
       "rate": [
         {}
@@ -41,46 +38,7 @@ EV only parking policy and rules.
   "time_spans": [
     {
       "start_date": 1643130000000,
-      "end_date": 1643130000000,
-      "days_of_week": [
-        null
-      ],
-      "days_of_month": [
-        null
-      ],
-      "weeks_of_month": [
-        null
-      ],
-      "months": [
-        null
-      ],
-      "time_of_day_start": "string",
-      "time_of_day_end": "string",
-      "designated_period": "string",
-      "designated_period_except": true
-    }
-  ],
-  "data_source_operator_id": [
-    "55b617b9-730e-485e-83de-5e1a35fdc352"
-  ],
-  "policy_color": {
-    "primary_color": "string",
-    "primary_pattern_type": "solid",
-    "primary_border_color": "string",
-    "primary_border_pattern_type": "solid",
-    "secondary_color": "string",
-    "secondary_border_color": "string",
-    "secondary_border_pattern_type": "solid"
-  },
-  "external_references": [
-    {
-      "reference_url": "https://example.com/wzdx/road-events",
-      "name": "WZDx",
-      "public": true,
-      "identifier_name": "RoadEventFeature",
-      "ids": [
-        "road_event_feature_1234"
-      ]
+      "end_date": 1649130000000,
     }
   ]
 }
