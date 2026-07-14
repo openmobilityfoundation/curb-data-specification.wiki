@@ -385,3 +385,45 @@ Create an EV charging event and transaction.
   ]
 }
 ```
+
+### Metrics Session 
+
+Turning this event into a session in Metrics
+
+```json
+{
+  "session_type": "parking",
+  "event_session_id": "b81ad47b-76c8-44b9-8c45-3655880d887a",
+  "event_id_start": "c7d99cd9-387d-4a57-872b-844234319ba0",
+  "event_id_end": "801eb3f4-3c11-4432-8896-0f2bd66be2db",
+  "event_location_start_latitude": -180,
+  "event_location_start_longitude": -180,
+  "event_location_end_latitude": -180,
+  "event_location_end_longitude": -180,
+  "event_time_start": 1643130000000,
+  "event_time_end": 1643130000000,
+  "curb_zone_id": "1897ba21-d26b-4e9a-b61b-d4e6712c8a45",
+  "curb_area_ids": [
+    "497f6eca-6276-4993-bfeb-53cbbbba6f08"
+  ],
+  "curb_space_id": "182c227b-ca22-4250-a08c-0b1d60c1dadc",
+  "curb_object_id": "55e9452a-5b45-463a-b891-f0ea32fc0eaf",
+  "vehicle_length": 0,
+  "vehicle_type": "bicycle"
+}
+```
+
+## Aggregate Metric
+
+Sample of aggregated counts and calculations of usage at this EV charging station. 
+
+```json
+{
+  "curb_place_type": "area",
+  "curb_place_id": "3dff0d35-b1c0-40e1-8246-2e24b6871b69",
+  "metric_type": "total_sessions",
+  "date": "2023-04-30",
+  "hour": 23,
+  "value": 100
+}
+```
