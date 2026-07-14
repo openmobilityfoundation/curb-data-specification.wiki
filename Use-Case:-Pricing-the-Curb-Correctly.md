@@ -53,8 +53,10 @@ Each example is a response from the CDS server. Identifiers, locations, and time
 across all of them, so the zones, spaces, and policies cross-reference.
 
 ## 1. `GET /curbs/zones`: both corridors in one collection
-
-## Additional Responses being generated
+## 2. `GET /curbs/policies`: applied across both corridors
+## 2. `GET /metrics/aggregates`: for the past month across both corridors for comparison
+## 2. `GET /curbs/policies`: generate new policy with adjusted rate for Corridor B, as well as removing the current policy on those zones.
+## 2. `GET /metrics/aggregates`: for the latest month across both corridors for comparison to see how rate changes adjusted behaviour.
 
 # Other Applications
 
