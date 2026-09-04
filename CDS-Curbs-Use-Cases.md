@@ -2,6 +2,10 @@ The [Curb Data Specification](https://github.com/openmobilityfoundation/curb-dat
 
 In this document the [Working Group Steering Committee](https://github.com/openmobilityfoundation/curb-data-specification/wiki#steering-committee) outlines a few real-world use cases, and how to use the CDS APIs and endpoints to make them happen.
 
+## CDS Examples
+
+See the [CDS Examples page](https://github.com/openmobilityfoundation/curb-data-specification/wiki/CDS-Examples) for specific use case examples, and detailed CDS example code.
+
 ## Share Curb Zones Publicly
 
 A city would like to publish their commercial curb zones publicly for any potential curb users to understand curb locations and regulations.
