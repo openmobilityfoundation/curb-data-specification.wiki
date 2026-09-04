@@ -24,11 +24,11 @@ Zones 2 and 3 offer free parking outside of their stated regulations.
 
 All zones get the base level paid and unrestricted parking policies (priority = 99) that apply to this paid area. Then, we layer on zone-specific policies for No parking (Zone 1, priority 1) and CVLZ (Zone 2, priority 20). These policies have higher priority when the times overlap.  
 
-Zone 1: There is always a no parking policy (red) with higher priority than the baseline parking policy (blue, green). 
+Zone 1: There is always a no parking policy with higher priority than the baseline parking policy. 
 
-Zone 2: On Monday to Friday from 6 am to 1 pm, there is a Commercial Vehicle Loading policy (yellow) that is higher priority than the baseline parking policy. At all other days/times, the baseline parking policy (blue, green) applies. 
+Zone 2: On Monday to Friday from 6 am to 1 pm, there is a Commercial Vehicle Loading policy that is higher priority than the baseline parking policy. At all other days/times, the baseline parking policy applies. 
 
-Zone 3: There are no extra policies for this zone, so the baseline parking policy (blue, green) always applies. 
+Zone 3: There are no extra policies for this zone, so the baseline parking policy always applies. 
 
 ```json
  { 
