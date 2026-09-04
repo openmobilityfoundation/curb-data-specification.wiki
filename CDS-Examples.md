@@ -17,7 +17,7 @@ Some [use cases](https://github.com/openmobilityfoundation/curb-data-specificati
 - Rideshare pick up points for event uses
 
 **Dynamic Zones & Flexible Usage**
-- Regulate dynamic flex/smart zoning of multiple uses per day 
+- [Regulate dynamic flex/smart zoning of multiple uses per day](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Use-Case:-Regulate-dynamic-flex-smart-zoning-of-multiple-uses-per-day) 
 
 **Pricing and Revenue** 
 - [Price the curb correctly](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Use-Case:-Pricing-the-Curb-Correctly) 
