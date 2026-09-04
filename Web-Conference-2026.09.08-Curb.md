@@ -11,7 +11,7 @@
 
 - Welcome & Announcements (10 mins)
 - Use Case Followup (15 mins)
-- LAZ Parking (15 mins)
+- LAZ and Dynamic Curb Management (15 mins)
 - Show and Tell - bring a link or slide about your use of CDS! (15 mins)
 
 **Meeting Pre-work**
