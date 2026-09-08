@@ -25,7 +25,7 @@ Use Case Links
 
 ## Minutes
 
-- [OMF Slides]()
+- [OMF Slides](https://docs.google.com/presentation/d/1nWkwl9LOov4onACMxnCDg-DQ9EAtZdJOTnYQ-TwoztA/edit?usp=sharing)
 - X Attendees
 - [Recording]() - Password ``
 
