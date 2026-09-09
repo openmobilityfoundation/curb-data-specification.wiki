@@ -26,8 +26,8 @@ Use Case Links
 ## Minutes
 
 - [OMF Slides](https://docs.google.com/presentation/d/1nWkwl9LOov4onACMxnCDg-DQ9EAtZdJOTnYQ-TwoztA/edit?usp=sharing)
-- X Attendees
-- [Recording]() - Password ``
+- 65 Attendees
+- [Recording](https://us02web.zoom.us/rec/share/ouE8EyAO6bvTWV6F7wca66F9lcsjWb7s1Ra36TkmJ-3EoM-v_AXvAwu_1gtuXc3Y.0AsIqAGxka96s0w9) - Password `7Gu%agx^`
 
 ## Action Items
 
