@@ -125,27 +125,30 @@ See the [CDS Releases](https://github.com/openmobilityfoundation/curb-data-speci
 
 # Steering Committee
 
-Elected June 20, 2025
+Elected Sept 12, 2026
 
 **Public Sector**
 
-1. [Brian Hamlin](https://github.com/bhamlinSDOT), Strategic Advisor, Seattle DOT
+1. [Brian Hamlin](https://github.com/bhamlinSDOT), Curbside Management Strategic Advisor, Seattle Department of Transportation
 1. Brandon Patocka, Engineering Technician, City of Omaha
 1. [Elias Khoury](https://github.com/alkhoury-elias), Parking & Downtown Operations - Division Manager, City of San Jose
 1. Olivier Audet, IT Solution Architect, Agence de mobilité durable de Montréal
-1. Sam Brenner, Transportation Technology Strategist, City of Boston
 1. Graham Rossmore, Transportation Planning Associate II, City of Los Angeles
 1. [Kenya Wheeler](https://github.com/sfmta0kw) (**co-chair**), Principal Transportation Planner, SFMTA 
-1. John Lundstrom, Project Manager, City of Minneapolis
+1. John Lundstrom, Project Manager - Curbside Infrastructure and Technology, City of Minneapolis
+1. Christopher Shelley, Smart Cities Senior Program Manager, City of Philadelphia
  
 **Private Sector**
 
-1. [Rick Neubauer](https://github.com/rneubauer), CEO, Umojo
+1. [Rick Neubauer](https://github.com/rneubauer), Founder and CEO, Umojo
 1. [Jacob Malleau](https://github.com/jacobmalleau), Head of Product, CurbIQ
-1. [Michael Schwartz](https://github.com/mschwartzie), General Manager, INRIX
-1. Anna Ward, Partnerships & Government Relations Manager, Blue Systems
+1. [Michael Schwartz](https://github.com/mschwartzie), General Manager, City Software, INRIX
+1. Anna Ward, Senior Manager of Strategic Partnerships, Blue Systems
 1. [Michael Danko](https://github.com/MichaelWDanko), Product Owner, Passport
 1. Wei Cheng, CEO, JC-Techs Corp
+1. Eliot Mueting, Director of Solutions Engineering, Populus
+1. Dan Migala, Chief Impact Officer, LAZ Parking
+1. Dan Hubert, CEO and Founder, AppyWay
 
 
 # Summary
