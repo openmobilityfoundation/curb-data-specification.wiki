@@ -95,7 +95,7 @@ Private Sector:
 17. [Populus](https://www.populus.ai/) - San Francisco, CA, USA
 1. [Vianova](https://www.vianova.io/) - Paris, France
 1. [Automotus](https://www.automotus.co/) - Los Angeles, CA, USA
-1. [Blue Systems](https://www.bluesystems.ai/) - Paris, France
+1. [Blue Systems](https://www.bluesystems.ai/) - Los Angeles, California
 1. [CurbIQ](https://curbiq.io/) - Toronto, ON, Canada
 1. [Passport](https://www.passportinc.com/) - Charlotte, NC, USA
 1. [Umojo](https://www.umojo.com/) - Chicago, IL, USA
