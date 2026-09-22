@@ -143,7 +143,6 @@ Elected Sept 12, 2026
 1. [Rick Neubauer](https://github.com/rneubauer), Founder and CEO, Umojo
 1. [Jacob Malleau](https://github.com/jacobmalleau), Head of Product, CurbIQ
 1. [Michael Schwartz](https://github.com/mschwartzie), General Manager, City Software, INRIX
-1. Anna Ward, Senior Manager of Strategic Partnerships, Blue Systems
 1. [Michael Danko](https://github.com/MichaelWDanko), Product Owner, Passport
 1. Wei Cheng, CEO, JC-Techs Corp
 1. Eliot Mueting, Director of Solutions Engineering, Populus
