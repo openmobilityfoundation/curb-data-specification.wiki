@@ -31,7 +31,7 @@ Use Case Links
 
 ## Action Items
 
-1. ...
+1. Continue work on Examples - WGSC
 
 ## Notes
 
