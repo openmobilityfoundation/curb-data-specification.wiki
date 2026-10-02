@@ -19,7 +19,7 @@
 
 **Meeting Pre-work**
 
-Review the issues above and leave comments
+Review the issues above and leave comments on GitHub.
 
 ## Minutes
 
