@@ -19,18 +19,13 @@
 
 **Meeting Pre-work**
 
-Use Case Links
-- Two prior meetings talked about creating CDS Use Cases and examples of how to implement them
-   - [2026-05-19](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2026.05.19-Curb) - CDS Use Case Review and Priorities
-   - [2026-04-28](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2026.04.28-Curb) - Defining CDS Use Cases
-- [Use Case Database](https://airtable.com/appAdr9zIij7slDIu/shrqFSGKWSjXABbFZ) draft
-- [Use Case Examples](https://github.com/openmobilityfoundation/curb-data-specification/wiki/CDS-Use-Cases) new page
+Review the issues above and leave comments
 
 ## Minutes
 
-- [OMF Slides](https://docs.google.com/presentation/d/1nWkwl9LOov4onACMxnCDg-DQ9EAtZdJOTnYQ-TwoztA/edit?usp=sharing)
-- 65 Attendees
-- [Recording](https://us02web.zoom.us/rec/share/ouE8EyAO6bvTWV6F7wca66F9lcsjWb7s1Ra36TkmJ-3EoM-v_AXvAwu_1gtuXc3Y.0AsIqAGxka96s0w9) - Password `7Gu%agx^`
+- [OMF Slides]()
+- X Attendees
+- [Recording]() - Password ``
 
 ## Action Items
 
@@ -38,7 +33,7 @@ Use Case Links
 
 ## Notes
 
-See recording and chat log.
+...
 
 ## Chat
 
