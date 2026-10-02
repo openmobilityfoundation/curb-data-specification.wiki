@@ -7,6 +7,8 @@
 
 ## **Agenda**
 
+‼️ moved one week later from October 6 to October 13! 🗓️
+
 **Curbs Issue Review** & city presentations
 
 - Welcome & Announcements (10 mins)
