@@ -27,7 +27,7 @@ Review the issues above and leave comments on GitHub.
 
 ## Minutes
 
-- [OMF Slides]()
+- [OMF Slides](https://docs.google.com/presentation/d/1pXYfEyRuRQfh-NpZzfBFgEIMTzjCK93DMJ1OR9T5TvY/edit?usp=sharing)
 - X Attendees
 - [Recording]() - Password ``
 
