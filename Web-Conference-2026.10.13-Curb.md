@@ -12,12 +12,14 @@
 **Curbs Issue Review** & city presentations
 
 - Welcome & Announcements (10 mins)
-- City Presentations (20 mins) - TBD
+- City Presentations (10 mins) - Umojo and Buffalo
 - Curbs Issue Review (30 mins)
    - [Curb Areas: nesting and non-zone membership](https://github.com/openmobilityfoundation/curb-data-specification/issues/209)
    - [Capacity for non-demarcated Curb Zones: two options for discussion](https://github.com/openmobilityfoundation/curb-data-specification/issues/208)
    - [Modeling a fire hydrant clearance on a no-stopping block](https://github.com/openmobilityfoundation/curb-data-specification/issues/207)
    - [Standardized Priority bands for Curb Policies](https://github.com/openmobilityfoundation/curb-data-specification/issues/206)
+   - [Add Query Parameters to Curbs APIs related to curb policies and rules](https://github.com/openmobilityfoundation/curb-data-specification/issues/212)
+   - [Feature Request: Create distinct activities for Goods Loading and Passenger Loading (and unloading)](https://github.com/openmobilityfoundation/curb-data-specification/issues/211)
 
 **Meeting Pre-work**
 
