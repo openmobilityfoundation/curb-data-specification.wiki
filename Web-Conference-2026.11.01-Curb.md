@@ -7,13 +7,14 @@
 
 ## **Agenda**
 
-** Critical Mass for Global CDS Adoption** w/ INRIX
+**Critical Mass for Global CDS Adoption** w/ INRIX
 
 - Welcome & Announcements (10 mins)
 - INRIX Global Parking Scorecard (20 mins) - INRIX
    - Q&A and Discussion (10 mins)
-- CDS MVP and Global Adoption (10 mins)
+- CDS MVP and Global Adoption (10 mins) - OMF
    - Discussion (10 mins)
+- [New issues](https://github.com/openmobilityfoundation/curb-data-specification/issues) Review (as time allows)
 
 ## Minutes
 
