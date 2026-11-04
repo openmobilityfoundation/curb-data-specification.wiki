@@ -28,7 +28,7 @@
 
 ## Notes
 
-See recoding, chat, and transcript.
+See recording, chat, and transcript.
 
 ## Chat
 
