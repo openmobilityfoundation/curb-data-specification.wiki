@@ -110,890 +110,1218 @@ See recoding, chat, and transcript.
 
 WEBVTT
 
-00:00:05.000 --> 00:00:11.000
-Hello, welcome everybody. Thanks for joining today's OMF MDS Working Group Meeting
+1
+00:00:05.630 --> 00:00:07.830
+Michael Schnuerle (OMF): Alright, good morning, good afternoon, everyone.
+
+2
+00:00:08.029 --> 00:00:15.219
+Michael Schnuerle (OMF): My name is Michael Schnuerle. I work for the Open Mobility Foundation. Nice to have you here today for our Curb working group meeting.
+
+3
+00:00:15.380 --> 00:00:23.960
+Michael Schnuerle (OMF): Today, we're going to talk about the idea, the concepts, how to reach critical mass for CDS adoption.
+
+4
+00:00:24.130 --> 00:00:30.389
+Michael Schnuerle (OMF): Globally, we have a great presentation that will kick us off from INRIX about that.
+
+5
+00:00:30.590 --> 00:00:31.710
+Michael Schnuerle (OMF): For now?
+
+6
+00:00:32.070 --> 00:00:36.619
+Michael Schnuerle (OMF): Set your name properly in the participant list, so make sure you're
+
+7
+00:00:36.790 --> 00:00:47.650
+Michael Schnuerle (OMF): Name is in there, which is… looks like everybody. And then if you can, edit your name and add your organization after your name so we know who you're representing.
+
+8
+00:00:47.890 --> 00:01:05.489
+Michael Schnuerle (OMF): If you're representing, for instance, the OMF, you can add OMF after your name. Mute yourself, but introduce yourself in the chat, say hi, whether it's your first time here, especially if it's your first time, but also if you've been here before, feel free to say something about yourself and share links.
+
+9
+00:01:06.630 --> 00:01:17.549
+Michael Schnuerle (OMF): Use the chat to let us know if you want to speak, but we will have, multiple Q&A and discussion times in this meeting, so we really want you to participate, so raise your hand.
+
+10
+00:01:17.660 --> 00:01:24.070
+Michael Schnuerle (OMF): And come off mute and share your ideas. This is a more, just…
+
+11
+00:01:24.230 --> 00:01:36.759
+Michael Schnuerle (OMF): There's gonna be more discussion happening in this than a typical working group meeting, and everyone's ideas are welcome. This meeting is being recorded, and we've published to the mailing list with notes.
+
+12
+00:01:37.640 --> 00:01:52.970
+Michael Schnuerle (OMF): Here's an overview of the agenda. We'll do this welcome, and then INRIX will talk about their global parking scorecards and other scorecards they have. And this gets into this concept of Curb data specification, minimal viable product.
+
+13
+00:01:53.250 --> 00:02:01.120
+Michael Schnuerle (OMF): What is the minimum amount of CDS you can do, then still have something be effective in your city?
+
+14
+00:02:01.270 --> 00:02:16.170
+Michael Schnuerle (OMF): And then discussion about global adoption, how to get more adoption, what are the methods for that. And then, if we have time at the end, we can talk about some new issues that were submitted. But I imagine we might not. Hopefully, we have a good discussion.
+
+15
+00:02:18.990 --> 00:02:36.649
+Michael Schnuerle (OMF): All right, the Curb Working Group this meeting you're in is organized, and the agendas are set by our steering committee. You can see all of our OMF member steering committee people from the public and private sector here on the right. Many of them are on the call right now, so thanks to you all for
+
+16
+00:02:36.690 --> 00:02:41.590
+Michael Schnuerle (OMF): volunteering to be part of this steering committee and being an OMF member.
+
+17
+00:02:43.410 --> 00:02:46.380
+Michael Schnuerle (OMF): Cds manages…
+
+18
+00:02:46.710 --> 00:03:04.070
+Michael Schnuerle (OMF): and defines Curb zones, so areas where activity can happen from different types of vehicles to things that are off-street or at the curb. Events can be tracked there, and those metrics can be used to refine the policies at those curb zones.
+
+19
+00:03:04.460 --> 00:03:08.189
+Michael Schnuerle (OMF): Everything is built open source and in the open and free to use.
+
+20
+00:03:08.740 --> 00:03:21.179
+Michael Schnuerle (OMF): We have a lot of people using CDS, here's some. If you're newly using CDS, let us know. You can put a link in the chat now, or send us an email, and we'll make sure to add you to our project showcase.
+
+21
+00:03:22.790 --> 00:03:28.540
+Michael Schnuerle (OMF): There's a lot of resources for CBS 1.1. These slides will be available, so all these are clickable.
+
+22
+00:03:28.630 --> 00:03:33.890
+Michael Schnuerle (OMF): Everything from one-pagers to the actual CDS 1.1 repository.
+
+23
+00:03:33.930 --> 00:03:50.949
+Michael Schnuerle (OMF): to, an open API schema if you're developing for CDS that was created by our steering committee, and especially Passport. Policy language guidance for how to write CDS into your tenders, policies, permits, RFPs, which is important for today's discussion.
+
+24
+00:03:51.070 --> 00:03:55.750
+Michael Schnuerle (OMF): Privacy, getting started guides, recordings, blog posts, etc.
+
+25
+00:03:57.480 --> 00:04:12.080
+Michael Schnuerle (OMF): We also have another data standard, MDS, and they work together to manage the public space, so MDS is about the locations of vehicles, their status, incidents that happen, and the trips they take, and CDS is about physical infrastructure.
+
+26
+00:04:12.080 --> 00:04:18.230
+Michael Schnuerle (OMF): and activity of those vehicles at those, defined CDS locations.
+
+27
+00:04:18.320 --> 00:04:31.010
+Michael Schnuerle (OMF): This will be part of the discussion today, too, because many of the lessons from MDS can be applied to CDS, which, you know, MDS, if you don't know, is used in over a thousand cities around the world.
+
+28
+00:04:32.540 --> 00:04:43.620
+Michael Schnuerle (OMF): There are more use cases, maybe, for MDS, more types of modes that you can see pictured here in the vehicle icons, and so it's been a little easier to adopt.
+
+29
+00:04:43.630 --> 00:04:56.540
+Michael Schnuerle (OMF): And used for a lot of different purposes, a little bit less of a city startup cost, in a way, to get started with MDS, and so many of those lessons, though, can be applied to CDS, and we'll talk about them later.
+
+30
+00:04:58.790 --> 00:05:12.240
+Michael Schnuerle (OMF): All right, some announcements. The first big announcement, this is a big deal for the Open Mobility Foundation. We have a new hire, Katelyn. I'll let Aylene introduce Katelyn.
+
+31
+00:05:15.350 --> 00:05:15.999
+Michael Schnuerle (OMF): If you can.
+
+32
+00:05:16.000 --> 00:05:29.930
+Aylene McCallum (OMF): do is say we're so welcome for Katelyn to be here, and I did actually want to hand it over to Katelyn to just, she can introduce herself and start getting used to talking to the working groups.
+
+33
+00:05:30.340 --> 00:05:55.169
+Katelyn Magney-Miller (OMF): Sure. Hello, everybody! Happy to be here. My name's Katelyn Magney-Miller. I started at the OMF yesterday, so I'm very new to the team, but was previously in, the autonomous vehicle space. More specifically, I led communications at Partners for Automated Vehicle Education, which, like the OMF, is a sort of public-private sector membership group working to educate the public on the potential for AV
+
+34
+00:05:55.170 --> 00:06:04.130
+Katelyn Magney-Miller (OMF): So, I'm really excited to be sort of expanding my scope and understanding of the broader mobility ecosystem, and excited to work with you all.
+
+35
+00:06:06.460 --> 00:06:11.500
+Michael Schnuerle (OMF): Thank you, Katelyn. Welcome, welcome to the OMF, and welcome to your first working group meeting.
+
+36
+00:06:11.850 --> 00:06:21.450
+Michael Schnuerle (OMF): We're excited. We have, as you know, we have a lot of reasons why we needed a communication and engagement manager, and a lot of ideas, and so…
+
+37
+00:06:21.600 --> 00:06:36.470
+Michael Schnuerle (OMF): Katelyn's going to help us execute on those and help us with our communications globally about what CDS and MDS can do, and the OMF can do for everyone on the call and others. And that's part of the discussion today in this meeting will be
+
+38
+00:06:36.470 --> 00:06:47.189
+Michael Schnuerle (OMF): communicating a little bit more about what CDS can do and how you can get started with it, even though, we haven't always done enough communications on that, so…
+
+39
+00:06:47.210 --> 00:06:49.339
+Michael Schnuerle (OMF): Welcome, Katelyn. Nice to have you.
+
+40
+00:06:50.990 --> 00:06:57.000
+Michael Schnuerle (OMF): We'd also like to thank our OMF members. Aylene, I'll let you maybe just do a quick
+
+41
+00:06:57.100 --> 00:06:59.529
+Michael Schnuerle (OMF): Talk about this, because there is a new member.
+
+42
+00:07:00.470 --> 00:07:10.990
+Aylene McCallum (OMF): There is a new member! So first, I just wanted to thank our Premier members, call them out individually, Blue Systems, Curb IQ, INRIX Passport, and Emojo.
+
+43
+00:07:10.990 --> 00:07:22.690
+Aylene McCallum (OMF): And then welcome our new member on the associate member page, which is ViaNova. And VNOVA probably sounds familiar because they used to be an OMF member, and they just recently returned to the OMF.
+
+44
+00:07:22.700 --> 00:07:32.169
+Aylene McCallum (OMF): So, thank you so much to all of our associate members, including VNOVA, returning to the OMF. I will also say and hint that we have
+
+45
+00:07:32.420 --> 00:07:45.710
+Aylene McCallum (OMF): at least 3 more new members that we're excited to be adding to this page, hopefully by the end of the year. We, just as a side note, we always, welcome and officially introduce our new members.
+
+46
+00:07:45.710 --> 00:08:04.469
+Aylene McCallum (OMF): Once they've paid their dues, so we're just waiting for some of that to happen behind the scenes, and then we're so excited to share those additional new members with you, hopefully by the end of the year. I did notice that there are a few non-members that have joined the working group. Of course you are welcome, I don't want to
+
+47
+00:08:04.470 --> 00:08:08.359
+Aylene McCallum (OMF): Suggest otherwise, but if you are curious.
+
+48
+00:08:08.360 --> 00:08:18.159
+Aylene McCallum (OMF): about OMF membership, feel free to reach out to me, and I'm happy to share a little bit more details to you, about that, but
+
+49
+00:08:18.160 --> 00:08:42.610
+Aylene McCallum (OMF): It's the work of our membership, and their investment in us that allows us to host meetings like this for you, and to make sure that the specifications continue to be relevant to the work and the needs of cities and tech companies that are providing these mobility solutions in our public right-of-way. So, thank you so much for your investment, and if you're not knowing
+
+50
+00:08:42.610 --> 00:08:44.679
+Aylene McCallum (OMF): OMF member yet, please…
+
+51
+00:08:44.740 --> 00:08:48.289
+Aylene McCallum (OMF): Feel free to reach out to me, and I can just share some information with you.
+
+52
+00:08:50.200 --> 00:08:55.710
+Michael Schnuerle (OMF): Great, thank you, Aylene, and thank you to our members, and to a new member Villanova, returning member.
+
+53
+00:08:56.300 --> 00:09:07.960
+Michael Schnuerle (OMF): We also want to point out we have an OMF calendar, I'll put it in the chat. You can view it on a webpage, you can subscribe to it on your mobile phone or desktop.
+
+54
+00:09:08.450 --> 00:09:24.360
+Michael Schnuerle (OMF): It's really useful, it has all these meetings, anything public, even some member meetings are listed for visibility, and then our conferences that we're attending as well are all on here, so if you want to know what the OMF's doing, feel free to subscribe to this calendar.
+
+55
+00:09:24.780 --> 00:09:33.969
+Michael Schnuerle (OMF): And then, we have been at a number of conferences in the last few months. Right now, Andrew, who's not on the call, is at Tomorrow Mobility in Barcelona.
+
+56
+00:09:34.060 --> 00:09:49.020
+Michael Schnuerle (OMF): presenting there and doing a lot of great work, especially around crash data with Amsterdam and the Netherlands, but a lot of other things as well. We have our OMF Summit coming up. Aylene can drop a link in the chat.
+
+57
+00:09:49.020 --> 00:09:56.640
+Michael Schnuerle (OMF): about the summit, in November, and then Polis in Europe and Brussels is coming up in early December.
+
+58
+00:09:58.850 --> 00:10:11.859
+Michael Schnuerle (OMF): All right, so now we're gonna kick it over to INRIX, Michael Schwartz, I believe, to talk about their INRIX Global Parking Scorecard. INRIX is a premier member of the OMF, and…
+
+59
+00:10:11.870 --> 00:10:25.600
+Michael Schnuerle (OMF): they… this is a way to get us thinking about global CDS adoption and a future conversation in this meeting about that. So, INRIX, please take it away.
+
+60
+00:10:30.440 --> 00:10:33.940
+Michael Schwartz, INRIX: Great. Thank you, Michael. Can everybody see my screen?
+
+61
+00:10:35.300 --> 00:10:39.120
+Michael Schnuerle (OMF): Yes, it's the slide view, not presenter view, but we can see.
+
+62
+00:10:39.120 --> 00:10:53.799
+Michael Schwartz, INRIX: Yeah, I'm gonna, I'm gonna… let me turn it to present to you. Just wanna make sure it's working. Thanks so much, and, excited to be here. This is, I think, an offshoot of a conversation we were having as part of the planning, committee
+
+63
+00:10:53.800 --> 00:11:17.590
+Michael Schwartz, INRIX: for the CDS working group. Really thinking about a lot of… there's been a lot of efforts to digitize Curbs and put stuff into CDS, and because we're sort of still in that phase, there's been a lot less discussion of, you know, how do you get the integrations going, who consumes this data, which is really what the API was intended for. And it just happened to sort of coincide with the fact that INRIX released its
+
+64
+00:11:17.590 --> 00:11:37.569
+Michael Schwartz, INRIX: large parking scorecard, which basically helps to show, you know, all the data we've collected, and we can talk a little bit more about how customers are using that data and integrating it into their day-to-day, week-to-week. So you can see there's a URL on the bottom there, INRIX.com backslash parking dash scorecard.
+
+65
+00:11:37.570 --> 00:12:02.519
+Michael Schwartz, INRIX: we can come back to this, but certainly when we get to it, if you all want to click around, it's definitely an interactive site that we'll get to. I'm going to just use a few slides to just give the background for how this data gets to be in the scorecard. And for those who don't know much about INRIX, it has a lot of its legacy based on its traffic scorecard, because that was sort of the original product, was basically which cities are the most congested globally, and there's a global traffic
+
+66
+00:12:02.520 --> 00:12:05.230
+Michael Schwartz, INRIX: work hard, that, has been…
+
+67
+00:12:05.230 --> 00:12:28.699
+Michael Schwartz, INRIX: I think created for at least about 15 years or so. Recently, we've been using some of our other products to create scorecards where we can kind of use the data that we have to kind of show interesting things. We decided to use our parking data to show, things about, like, where different prices are, use our availability model that talks about, you know, where is it harder to find a parking space, both on and off-street, that kind of thing, to kind of get it out there.
+
+68
+00:12:29.840 --> 00:12:35.869
+Michael Schwartz, INRIX: I just kind of wanted to give a quick background on how we get this data. It originally was,
+
+69
+00:12:36.190 --> 00:13:00.239
+Michael Schwartz, INRIX: primarily a data-as-a-service model, really used for largely automaker, auto OEMs, for them to be able to, direct their, drivers to certain parking spaces or parking garages, sort of was the original use case, and I'll show you a little bit what that looks like in just a moment. The focus of where we collect the data is where it is hard, and that's a, you know, in quotes, but basically.
+
+70
+00:13:00.270 --> 00:13:25.069
+Michael Schwartz, INRIX: it's not that useful to have your data mapped from, again, the enterprise and automaker side in a place where parking is not contested. You know you can always drive and just find a parking space, and maybe it's free. You know, it's nice to know that inventory from the public sector side, but for a driver, you know, they don't really need a lot of advanced information. So, a lot of our stuff is really, you know, closer to city centers or places where, you know, it's a little bit harder to find that space, or it's helpful
+
+71
+00:13:25.070 --> 00:13:48.860
+Michael Schwartz, INRIX: to have that information. And so throughout this process, we've developed a data collection, validation, and mapping process at scale. So you can see, you know, these big numbers on here. We've got, you know, 65,000 miles of Curb digitized, more than 360,000 lots, and over 20, almost 22,000 cities where we have this parking data. So it's really, like, a global product.
+
+72
+00:13:48.860 --> 00:14:12.959
+Michael Schwartz, INRIX: Obviously, when we started this, you know, over 10 years ago, there was no CDS. Luckily, it was great when CDS was being created. We could both adapt what we had, but also help influence the spec based on some of the learnings that we had. And so that's why we're part of the initial membership to be pushing for CDS in those working groups. We put 121 cities in the scorecard. This is the place where we have
+
+73
+00:14:12.960 --> 00:14:31.399
+Michael Schwartz, INRIX: sort of what we call our… where basically our customers, and some of our partners have said, this is where, you know, the data is most useful, and we can kind of compare across different neighborhoods. And so, what we did with that is, we're going to look at downtowns in these areas, as well as some of the surrounding neighborhoods.
+
+74
+00:14:31.930 --> 00:14:34.760
+Michael Schwartz, INRIX: So just a really quick,
+
+75
+00:14:35.190 --> 00:15:00.100
+Michael Schwartz, INRIX: overview of how we collect this data. So we inventory the data. We always get this question, how do you do this? It's a variety of approaches, it's both human and AI-driven. We start with public data sources. So, you know, lots of cities will have, you know, whatever parking data sets they have on their website, or there'll be other things like that. That's the first place we start. Helps us kind of, like, understand, okay, what is out there. We then use satellite and street imagery, camera sensors where we have them, as well as some
+
+76
+00:15:00.100 --> 00:15:24.169
+Michael Schwartz, INRIX: you know, tools where people are using digital drive-by, that sort of thing. And finally, we actually do ground truth our data. We send people out into the field on a rotating basis, depending on the customer, gives some of the frequency of how long we're out there, but we basically check our data, both for what we call our static data, which is really what CDS largely is, is are the policies correct? Are the geometries correct? Do we have, you know, all the Curb
+
+77
+00:15:24.170 --> 00:15:40.459
+Michael Schwartz, INRIX: done correctly, as well as the off-street parking garages, as well as our dynamic data, which we basically run a model that gives a sense of how easy is it for a driver to find a parking space. Basically, what are the chances they're going to find a space on a given block?
+
+78
+00:15:40.460 --> 00:15:58.159
+Michael Schwartz, INRIX: And so, you can see this is a little bit of our ground truth here. This is the city of Boston. We break up the city into different, polygons or different areas, and then we basically do a random sample of blocks and make sure that we're able to sample enough blocks that we feel it's statistically significant, based on our,
+
+79
+00:15:58.260 --> 00:16:02.529
+Michael Schwartz, INRIX: our feedback. So we have over 3 million, observations to date.
+
+80
+00:16:04.000 --> 00:16:26.539
+Michael Schwartz, INRIX: And so, what this does is this helps feed what INRIX calls our last mile. So this allows, you know, enterprise customers, automakers, to be able to put this directly into their day-to-day operations. So they can say, you know, I'm going to a certain place, but more than that, I want to know how to park there. And I'm actually going to take just a moment to show you a demo of what that looks like in our
+
+81
+00:16:26.540 --> 00:16:51.030
+Michael Schwartz, INRIX: parking nav here. So this is just a demo that, based on automakers. So this is in San Francisco, going to SF MoMA, the Modern Art Museum, and you can see this is the location, right? If you enter this into Google Maps, it's going to take you right to the front door. But then what we do… what automakers are able to do is you think about a head unit of a car, it would say, well, you know, where do you want to park? Do you want to park on the street? Do you want to park in a lot? Or I'll take anything that's closest.
+
+82
+00:16:51.230 --> 00:17:04.869
+Michael Schwartz, INRIX: do you want cheapest, your open spots, and then, you know, when you click on one, you can say, okay, I want this free on-street right here. You know, then from there, you can navigate to that spot, and when…
+
+83
+00:17:04.990 --> 00:17:29.180
+Michael Schwartz, INRIX: you know, it drives just like any other, you know, routing map, and as you get there, you're able to actually, you know, automakers have integrated our payment partners, and you can just go ahead and pay for the parking when you get there. So that's kind of, you know, what this use case looks like, and again, this is really… it needs to be at scale, right? So if you're a driver, or you're an automaker buying this, it can't just be one city, and so if you're thinking about CDS, you know, some of this information is here.
+
+84
+00:17:29.180 --> 00:17:37.280
+Michael Schwartz, INRIX: Obviously, we have off-street lots, which is slightly beyond the scope of CDS at this point, but I think we've already… we've talked a little bit about how we might integrate some of that.
+
+85
+00:17:37.480 --> 00:17:44.509
+Michael Schwartz, INRIX: So… I think most folks on here… let me just go back here…
+
+86
+00:17:44.510 --> 00:18:00.170
+Michael Schwartz, INRIX: have seen, you know, we then have a tool by which we visualize this data called Curb Analytics, and it's got basically all the on-and-off street data visualized, you know, at the… sometimes at the citywide scale, sometimes, not quite the full city scale.
+
+87
+00:18:00.220 --> 00:18:06.779
+Michael Schwartz, INRIX: And then, you know, down to that block level where you can really see the granularity of all that data.
+
+88
+00:18:07.160 --> 00:18:31.989
+Michael Schwartz, INRIX: And so this is really, you know, some of what I think is another sort of useful graphic that is for this group, is really about how do you create synergies between the public and private sector, right? So a lot of folks on this call, I don't know if you can see my mouse, are in the lower right corner, this data from cities, right? This is… you're building a CDS digital twin model of all your curves, and you want to send that out, you know, to these devices. So how do you make this useful for the folks
+
+89
+00:18:31.990 --> 00:18:56.970
+Michael Schwartz, INRIX: folks in the bottom left corner who may want to use this and integrate it into their products. And then, similarly, you know, when you're working with them, a lot of us have talked about, well, how do we get data off of those devices? And that's another sort of part of our business. Some of these are just, you know, MDS micromobility, but we do have some other data sources that INRIX uses. It brings that back to the cities to give them some analysis.
+
+90
+00:18:56.970 --> 00:19:07.619
+Michael Schwartz, INRIX: so that data feeds, say, our occupancy or availability model for parking, because we know we have floating vehicle data, GPS data, that tells us this is where people are parking, and we're able to use that to predict how
+
+91
+00:19:07.620 --> 00:19:21.259
+Michael Schwartz, INRIX: full or empty streets are in terms of our predictions for occupancy. And it kind of goes around like that. And so, I think the goal, in thinking about CDS at scale is how do you sort of make this whole ecosystem actually,
+
+92
+00:19:21.260 --> 00:19:31.699
+Michael Schwartz, INRIX: You know, enhance and give people some value that they would need to make their operations better, in addition to just having them say, hey, we built this spec, now you should just ingest it.
+
+93
+00:19:33.390 --> 00:19:46.569
+Michael Schwartz, INRIX: Okay, I'm gonna show just a few things on the scorecard, but I just wanted to very quickly go over a couple of definitions that are in it. So for each city, to normalize it, we basically took, what we sort of refer to as, like, kind of a
+
+94
+00:19:46.570 --> 00:20:11.420
+Michael Schwartz, INRIX: central piece, so we looked for a city hall in all these cities, or its equivalent. You'll see it's both North America and Europe, so… and, that ends up being… we were able to get something pretty consistent. And then, just because our data is inconsistent in terms of how much we've collected, we basically did a half-mile radius, or a one-mile diameter buffer, and that allowed us to do this sort of apples-to-apples comparison in terms of
+
+95
+00:20:11.420 --> 00:20:36.019
+Michael Schwartz, INRIX: what is the parking like in there? Availability, there's this metric you'll hear, it's a little wonky, because it's different than the way cities think about occupancy. Availability is, I'm driving, I'm going to a location, on this block, what is the probability that that driver is going to find at least one spot available? Can I find a parking space right now? There may be six parking spaces, there may be just one, but it's, you know, how… is there availability?
+
+96
+00:20:36.020 --> 00:20:57.330
+Michael Schwartz, INRIX: And then the final thing is cost. You'll see we'll do some comparisons with on- and off-street costs. Particularly for the lots, it's just important to know, we just took that sort of first hourly rate. We're doing an hourly rate, so, you know, a lot of lots have bulk rates, like daily, monthly, early bird specials, all that stuff. This is really just to do the apples to apples, just the hourly rate, so some of this may seem… may feel a little inflated.
+
+97
+00:20:57.950 --> 00:20:59.519
+Michael Schwartz, INRIX: So with that.
+
+98
+00:21:02.290 --> 00:21:09.730
+Michael Schwartz, INRIX: I'm gonna go over to the scorecard here. So when you click in, again, this is the URL, INRIX.com.
+
+99
+00:21:09.760 --> 00:21:23.229
+Michael Schwartz, INRIX: backslash parking dash scorecard, it pulls up what's essentially like a GIS story map, right? And it kind of gives you an overview of a lot of what we just talked about. You know, where… how much was collected, how was it collected,
+
+100
+00:21:23.230 --> 00:21:37.779
+Michael Schwartz, INRIX: And then gives you some, some, just overall metrics of, you know, what we've compared. So this is, the availability of the 121 cities, kind of tells a little story about, you know, where's it most available. These are kind of our highest
+
+101
+00:21:37.780 --> 00:21:46.120
+Michael Schwartz, INRIX: Availability, this is where it's hardest to find parking in the US. And again, this is within one mile of that city hall.
+
+102
+00:21:47.120 --> 00:22:05.199
+Michael Schwartz, INRIX: and just kind of shows you those things and jumps over to Europe. But I think probably what's, you know, more useful for this group, or something that would be useful for folks who are managing parking, is we went ahead and created a table, you know, that allows you to sift and sort. So you can kind of see, you know, where does my city
+
+103
+00:22:05.210 --> 00:22:13.329
+Michael Schwartz, INRIX: compare in here. You know, this is… it defaults to sorting by that availability metric, so this is the hardest, or this is the easiest to find parking.
+
+104
+00:22:13.340 --> 00:22:32.310
+Michael Schwartz, INRIX: You know, if you do it the other way, Nice, France, at least in downtown, is the hardest to find parking. And then you can see you've got these costs here. One really interesting finding we had on our webinar, where we talked with some policy experts, is there's this on-street to off-street ratio, so this is what is the cost to park on-street versus the
+
+105
+00:22:32.370 --> 00:22:42.969
+Michael Schwartz, INRIX: cost to park in an off-street garage for an hour. And interestingly, in North America, that ratio is really, really high. So, like, it'll often be
+
+106
+00:22:42.970 --> 00:23:06.650
+Michael Schwartz, INRIX: 5X, 10X, you know, to park in a garage. Let's see if we can go. So you can see Jersey City, $12.58 to park off-street, $1 on-street. Detroit has a very high ratio, but if you go the other way, it tends to be a lot of European cities, and there's some where it's actually cheaper to park off-street than it is on-street. So there's a lot of implications for policy. This is not a policy wonk discussion, but just kind of interesting.
+
+107
+00:23:06.650 --> 00:23:10.250
+Michael Schwartz, INRIX: Things. And then, you can
+
+108
+00:23:10.700 --> 00:23:34.110
+Michael Schwartz, INRIX: you know, this group is probably focused largely on North America. I think there may be some European members who are on, so I don't want to totally skew it that way. But you can go into, you know, any one of these cities. Let's just pick Seattle here, and it will pull up, you know, details. This is 34.9%. For all these things on the table, you can pick… this is weekday, midday, but you can have it adjust
+
+109
+00:23:34.110 --> 00:23:37.070
+Michael Schwartz, INRIX: Based on different time periods.
+
+110
+00:23:37.660 --> 00:23:54.750
+Michael Schwartz, INRIX: And then we actually have neighborhood maps, so you can actually compare different neighborhoods here. And you can see, you know, this is sort of for all cities, the median city is actually more available, that's probably including the European cities, but then you can see the distribution
+
+111
+00:23:54.820 --> 00:24:02.130
+Michael Schwartz, INRIX: Where there are some neighborhoods where it is much harder to park than others, and then you can actually go ahead and compare between
+
+112
+00:24:02.220 --> 00:24:14.980
+Michael Schwartz, INRIX: the different neighborhoods within that city. On the city's overview page, there's also… there is a global neighborhood scorecard, so if you have a certain neighborhood that you're looking at,
+
+113
+00:24:15.150 --> 00:24:19.309
+Michael Schwartz, INRIX: you know, you could say… let's say Hayes Valley… oops.
+
+114
+00:24:20.600 --> 00:24:37.509
+Michael Schwartz, INRIX: in San Francisco, you know, you can get a sense of where that stands in here, and you can compare it to, if you do it alphabetically, you can see how it compares to some of its peer cities or peer neighborhoods as you go through that way.
+
+115
+00:24:37.510 --> 00:24:45.640
+Michael Schwartz, INRIX: I'm not gonna click through a lot more, this kind of just gives you a sense of the overview, but I think have fun, hopefully it's a…
+
+116
+00:24:45.820 --> 00:24:49.910
+Michael Schwartz, INRIX: Ability to kind of take a look here at,
+
+117
+00:24:49.910 --> 00:25:14.300
+Michael Schwartz, INRIX: you know, what are some benchmarks? And I think, again, teeing up the sort of broader conversation around this is, you know, this is, again, this data is not super actionable, right? This is… this is sort of, like, aggregated data, it's at the neighborhood level, or at this one mile downtown, which is fairly arbitrary. As we think about the CDS API, and that's partly why we're able to just put this up here for free, right? Like, there's no…
+
+118
+00:25:14.510 --> 00:25:22.250
+Michael Schwartz, INRIX: We're not giving away any part of our business by doing this, this is just kind of interesting data. But, again, when we get into
+
+119
+00:25:22.250 --> 00:25:44.580
+Michael Schwartz, INRIX: you know, what do enterprise customers, delivery, which I think is, like, a huge, you know, freight is such a huge use case for this group, what they really want to see is, you know, what is the availability at that block level? You know, what are the chances they're going to be able to find that space? What are the rules around that? You know, how do they flag parking that is, you know, more legal and direct them in that way?
+
+120
+00:25:44.950 --> 00:25:52.779
+Michael Schwartz, INRIX: So yeah, I'm gonna pause there, and see… Michael, do we have time for Q&A now on this, before we…
+
+121
+00:25:52.780 --> 00:26:02.009
+Michael Schnuerle (OMF): Yes, yeah, we have time for Q&A, so I'll kick off the Q&A, but people feel free to raise your hand, ask questions, or put it in the chat.
+
+122
+00:26:02.100 --> 00:26:03.649
+Michael Schnuerle (OMF): Question I had is, like.
+
+123
+00:26:03.720 --> 00:26:17.519
+Michael Schnuerle (OMF): like, so we're talking about global CDS adoption. You're… in a way, here, you are showing global CDS adoption, because you have CDS in hundreds of cities around the world, or thousands, but,
+
+124
+00:26:17.520 --> 00:26:31.989
+Michael Schnuerle (OMF): The other question I had for you with your product, you'd mentioned analytics, and so when I think of analytics, I think of the CDS metrics part of it. Are you doing anything… you're doing a lot on the CDS Curbs API part.
+
+125
+00:26:31.990 --> 00:26:37.679
+Michael Schnuerle (OMF): at CDS, are you doing anything with the CDS events or CDS metrics side of CDS?
+
+126
+00:26:39.110 --> 00:27:03.440
+Michael Schwartz, INRIX: We… so we are taking in CDS events, from particularly camera sensor operators, and, you know, we have this occupancy model, right, that's predicted occupancy, but we call stuff coming from those camera sensors, we call that measured occupancy, because that's, you know, that's known 100% at that time, and we do surface that, you know, in our API as well, to say this is, you know, this is the occupancy level.
+
+127
+00:27:03.760 --> 00:27:09.610
+Michael Schwartz, INRIX: As it's known. The predicted occupancy, I think we have actually talked about this on a different
+
+128
+00:27:09.610 --> 00:27:32.700
+Michael Schwartz, INRIX: CDS group. It's hard to know exactly how to weave that into CDS itself. You know, we have a sort of augmentation of the CDS spec that is the INRIX spec that a lot of the, you know, our enterprise customers use, because they want that predicted modeling. And so we are talking about how to, you know, we do flag it as predicted versus measured occupancy. In terms of metrics.
+
+129
+00:27:32.780 --> 00:27:39.820
+Michael Schwartz, INRIX: Again, I think the… from a CDS standpoint, I think most of the time, you know.
+
+130
+00:27:40.130 --> 00:28:04.770
+Michael Schwartz, INRIX: people who are interacting with the API, they kind of want to know, like, what's happening right now? And, you know, what is… we kind of have this definition of a metric, like, here's the policy, here's whether you can park here or not, and then here's our predicted availability, or if we have it measured occupancy, we kind of share that, and that seems to be, for most customers, that's the general use case that they're interested in. I do think the metrics are…
+
+131
+00:28:04.820 --> 00:28:14.150
+Michael Schwartz, INRIX: interesting, and we do kind of visualize those through our Curb Analytics tools, but we have not kind of put them in the API, as we haven't really had that use case.
+
+132
+00:28:15.260 --> 00:28:17.959
+Michael Schnuerle (OMF): Yeah, that makes sense. Well, I'm glad you're using events.
+
+133
+00:28:18.070 --> 00:28:23.499
+Michael Schnuerle (OMF): That's interesting to hear. Alright, we have a question from Boston Harper?
+
+134
+00:28:24.300 --> 00:28:31.550
+Michael Schnuerle (OMF): Looking to see… can you also show the ratio of municipal off-street parking versus private garages?
+
+135
+00:28:32.100 --> 00:28:34.330
+Michael Schnuerle (OMF): In terms of availability and cost.
+
+136
+00:28:35.150 --> 00:28:59.119
+Michael Schwartz, INRIX: Yes, funny, we got that suggested in the webinar, too, and that will definitely be in the next update of the scorecard next year. We do… we do tag it of who owns, who owns the garages, and certainly, you know, in our Curb Analytics product, when you look at it, you click on it, and it can give you… you can filter it by private versus public. We just didn't surface it here. There's a lot of interesting questions of what percentage of penetration does it take
+
+137
+00:28:59.120 --> 00:29:11.530
+Michael Schwartz, INRIX: about the public sector for them to drive the market rate, right? I made this whole, discussion about how there's this off-street to on-street ratio. It's not clear whether the public sector can actually drive the policy
+
+138
+00:29:11.530 --> 00:29:29.049
+Michael Schwartz, INRIX: For that rate, because if there's enough private sector money, then it's just gonna kind of default to the market rate, as opposed to, maybe a public outcome or public good. But, to answer your question, we'll definitely… we definitely plan to surface it in next years, and if there's a specific question, I think we could probably surface some stuff, for you in Boston.
+
+139
+00:29:31.610 --> 00:29:32.660
+Michael Schnuerle (OMF): requested.
+
+140
+00:29:34.830 --> 00:29:40.620
+Michael Schnuerle (OMF): Or… about this parking scorecard, or how it overlaps with CDS.
+
+141
+00:29:44.650 --> 00:29:49.050
+Michael Schnuerle (OMF): I'll just make a comment while… if people are thinking of another question.
+
+142
+00:29:50.090 --> 00:30:05.950
+Michael Schnuerle (OMF): You know, thank you, Michael, for presenting. This is, like, you know, as a… as a member and part of the steering committee, and it aligns with today's topic, it was really useful. If anyone else on the call is thinking, oh, I'd like to present, feel free to reach out to me, and we can have our steering committee talk to you.
+
+143
+00:30:05.970 --> 00:30:18.770
+Michael Schnuerle (OMF): talk to you about, or talk to me about it, and then bring it to the steering committee to see if it could be on a future agenda. We're always looking for presentations, whether you're a city or a company using CDS, we want to present them in this sort of
+
+144
+00:30:18.850 --> 00:30:29.510
+Michael Schnuerle (OMF): format and get the information out to people. So, members have priority, but if you're a non-member, you can also present as we have time.
+
+145
+00:30:30.310 --> 00:30:38.359
+Michael Schnuerle (OMF): Chris Shelley from Billy asks, was the half mile from City Hall just a normalization fairness thing? Is that how you just decided to get started?
+
+146
+00:30:39.380 --> 00:30:56.220
+Michael Schwartz, INRIX: Yeah, we basically just were trying to figure out, like, it's actually a little bit just a byproduct of where we've collected data. Like, some places, I think we showed you Seattle, we have the whole city collected. Some places, you know, it doesn't make sense to collect the whole city, we just have, like, a small downtown. And so, in order to normalize and say what is, you know.
+
+147
+00:30:56.220 --> 00:31:07.510
+Michael Schwartz, INRIX: what is a apples to apples for pricing and availability? This seemed to be relatively similar. Not every city has a financial district, not every city has a,
+
+148
+00:31:07.580 --> 00:31:25.830
+Michael Schwartz, INRIX: you know, a quote-unquote downtown neighborhood that we could tag. So we just said, City Hall seems like a pretty good place that's likely to be close to the center of a city, and if we do that half mile, then we're able to say, you know, this is fairly similar. Imperfect for sure, but kind of work to be able to, you know, have this normalized data.
+
+149
+00:31:28.710 --> 00:31:43.739
+Michael Schnuerle (OMF): Right, yeah, I think that seems like a fine place to start. Alright, if anyone has other questions, leave them in the chat, and I'll go back to talking more about this concept to frame up a discussion in more detail here. Thank you, Michael, for presenting.
+
+150
+00:31:46.530 --> 00:31:55.219
+Michael Schnuerle (OMF): Alright, so we're going to talk a little bit about CVS MVP, Minimal Viable Product, and a little bit about global adoption. So.
+
+151
+00:31:55.220 --> 00:32:13.570
+Michael Schnuerle (OMF): I just, for people that might be new or haven't thought about this in a while, I wanted to give just maybe two slides about CDS and the parts of CDS that are available to use, because it comes up in some of the examples. So, when you use the CDS Curbs API, the icon's up in the right here.
+
+152
+00:32:13.660 --> 00:32:24.909
+Michael Schnuerle (OMF): This is a way for you to define places across your city, including zones for parking, or not even parking, but even activity.
+
+153
+00:32:24.980 --> 00:32:39.900
+Michael Schnuerle (OMF): vehicle activity at locations. So a zone can be a lot of different things, and that's in orange there, that's sort of the center of CDS, and it's the only thing that's really required, but on top of that, you can add on
+
+154
+00:32:39.900 --> 00:32:46.499
+Michael Schnuerle (OMF): A larger area, like a neighborhood, to track activity, conflicts, approaches, etc.
+
+155
+00:32:46.680 --> 00:33:02.949
+Michael Schnuerle (OMF): You can add spaces within the zone, so individual parking spaces if they're defined, or it could be flexible. They don't have to be defined. And then objects are also important in CDS, so this is assets located near or adjacent or connected
+
+156
+00:33:02.950 --> 00:33:17.210
+Michael Schnuerle (OMF): in some way to a curb zone. They can be defined in different ways, and you can track activity with those objects. Those objects could be parking meters, or trees, or storage lockers, all sorts of things that might be at your curb.
+
+157
+00:33:17.990 --> 00:33:31.860
+Michael Schnuerle (OMF): So this is, like, when we talk about coding the Curb or digitizing your city, this is some of what INRIX has done, like, they've defined the zones, locations of zones, and some details about the zones.
+
+158
+00:33:32.060 --> 00:33:34.619
+Michael Schnuerle (OMF): Globally in many cities.
+
+159
+00:33:35.290 --> 00:33:38.800
+Michael Schnuerle (OMF): And then, Michael, I don't know if you can share if you've done any…
+
+160
+00:33:39.230 --> 00:33:42.119
+Michael Schnuerle (OMF): Space definitions or object definitions as well.
+
+161
+00:33:42.220 --> 00:33:54.219
+Michael Schnuerle (OMF): You can put that in the chat. And then the monitoring the Curb use, we have our CDS events, which is up in the right here. And this is a standard way to track activity of parking or curb use.
+
+162
+00:33:54.470 --> 00:34:05.559
+Michael Schnuerle (OMF): Regardless of what your hardware is. So, your hardware can be a meter, or a sensor, or a camera, or something else, a pay station, and even at the top right here.
+
+163
+00:34:05.670 --> 00:34:12.450
+Michael Schnuerle (OMF): Activity of monitoring can come directly from the vehicles themselves, from taxis.
+
+164
+00:34:12.590 --> 00:34:23.879
+Michael Schnuerle (OMF): delivery companies, DoorDash, whatever, that… you could actually ask them to send events to you, and so… either to complement the hardware that you might have, or in place of the hardware.
+
+165
+00:34:25.650 --> 00:34:35.899
+Michael Schnuerle (OMF): And so, just to start thinking about some CDS MVPs, so what are some examples? And these are ones I came up with, and we can talk about each one.
+
+166
+00:34:36.090 --> 00:34:40.019
+Michael Schnuerle (OMF): But what is sort of a minimal CDS
+
+167
+00:34:40.620 --> 00:34:43.219
+Michael Schnuerle (OMF): thing you could create, a city can create.
+
+168
+00:34:43.600 --> 00:34:56.640
+Michael Schnuerle (OMF): that you can undertake that has some sort of impact, like, that has value to doing it in CDS, where you don't have to code the curb in your entire city. You don't have to define every single Curb zone.
+
+169
+00:34:56.830 --> 00:35:15.429
+Michael Schnuerle (OMF): So, that's a fine use case, and many cities have done that, and that's a bit of what INRIX is doing, and San Francisco has done that for the whole city in CDS, and that's great, but there are other options available to sort of get you up and running that could also have a pretty big impact. So.
+
+170
+00:35:15.480 --> 00:35:20.100
+Michael Schnuerle (OMF): to point out here, like, what is minimal in CDS,
+
+171
+00:35:20.650 --> 00:35:28.219
+Michael Schnuerle (OMF): The minimal thing you need to define to use CDS is a location of a curve, so wherever that
+
+172
+00:35:28.610 --> 00:35:37.669
+Michael Schnuerle (OMF): Curb is, just geographic location. And then you really only have to have one rule attached to that. So you can just say, this is a
+
+173
+00:35:38.170 --> 00:35:51.629
+Michael Schnuerle (OMF): Pick-up drop-off zone. That's a rule at this location, and that's all you have to do to define a curb zone. That's the minimum. You can add a bunch of other stuff onto that. And then, the reason you need to define a location and a rule
+
+174
+00:35:51.630 --> 00:36:05.000
+Michael Schnuerle (OMF): is that's how you can attach events or activity to that curb zone. So that, if you want to get to tracking events, you need to have the location of these curb zones defined in CDS.
+
+175
+00:36:05.000 --> 00:36:22.029
+Michael Schnuerle (OMF): So there's a little bit of a, do the minimum, like, geographically, where are these things, and then what are the rules? And you don't have to define every rule, because maybe you're only interested in the event, and you can just say, okay, in general, it's a pickup, drop-off zone. You don't have to get into all the different
+
+176
+00:36:22.180 --> 00:36:38.410
+Michael Schnuerle (OMF): policy rules, like which type of vehicles, or the costs, you don't even really have to define that, especially if you're interested in tracking activity or events there. So, there are four examples here that sort of give it… give an explanation of
+
+177
+00:36:38.520 --> 00:36:40.750
+Michael Schnuerle (OMF): what this MVP could look like.
+
+178
+00:36:41.410 --> 00:36:53.770
+Michael Schnuerle (OMF): The first one is the use… like, let's say you're, wanting to define the location and use of storage lockers on the curb that assist in delivery, for
+
+179
+00:36:54.030 --> 00:36:56.060
+Michael Schnuerle (OMF): for delivery companies.
+
+180
+00:36:56.260 --> 00:37:11.150
+Michael Schnuerle (OMF): You can define those curb zones, and then define the location of those objects, the actual storage lockers, and then as the operators, UPS, FedEx, come up to those and drop off packages, or as customers get packages, whoever's operating that
+
+181
+00:37:11.180 --> 00:37:20.700
+Michael Schnuerle (OMF): storage locker could send that as a CDS event to your city, and the example here is… or an example here is Go Locker in New York City.
+
+182
+00:37:20.700 --> 00:37:21.720
+Michael Schnuerle (OMF): Where…
+
+183
+00:37:21.720 --> 00:37:43.999
+Michael Schnuerle (OMF): you know, this could be, for instance, a curb zone that's defined, and then you've got an object defined, and then maybe they have a number of slots and properties defined, and whenever something happens there, you could track it in CDS, so when you're permitting GoLocker, you can just say, send us activity in CDS events for the Curb zones, and here's the Curb zones where you'll be operating.
+
+184
+00:37:44.180 --> 00:37:56.960
+Michael Schnuerle (OMF): So, pretty lightweight, and the city gets a lot of valuable data without any extra cost up front, because the company knows the activity happening, and they can just send it to you in a CDSF
+
+185
+00:37:57.270 --> 00:37:58.640
+Michael Schnuerle (OMF): event format
+
+186
+00:37:59.230 --> 00:38:06.969
+Michael Schnuerle (OMF): I'll pause there and see if anyone has a question, or an idea, or a similar example around some sort of
+
+187
+00:38:07.880 --> 00:38:13.710
+Michael Schnuerle (OMF): object at the curb that could be defined easily, and CDS could be used for.
+
+188
+00:38:19.050 --> 00:38:20.790
+Michael Schnuerle (OMF): I'll check the chat as well.
+
+189
+00:38:27.680 --> 00:38:34.709
+Michael Schnuerle (OMF): If not, maybe that's a clear example, but some… some… well, number one example of MVP.
+
+190
+00:38:35.190 --> 00:38:49.729
+Michael Schnuerle (OMF): I'll move on to the next one. So let's say you have a pickup drop-off zone in your city for autonomous vehicles, or for taxis. You can… you have a permit for use of that pickup drop-off zone, and so in that permit.
+
+191
+00:38:49.940 --> 00:39:03.450
+Michael Schnuerle (OMF): You can say permit operate… or permit for the operator who's using that zone. Use our CDS location definitions. This is where the curbs are, where these pickup drop-off zones are. Maybe there's one, maybe there's a dozen.
+
+192
+00:39:03.480 --> 00:39:20.470
+Michael Schnuerle (OMF): Maybe there's more, but pretty easy to define those. And then ask, as part of the permit from the mobility operators to send you data in CDS format as an event. So as a taxi pulls over to a curb, they say, okay, I was at this curb zone for
+
+193
+00:39:20.490 --> 00:39:26.989
+Michael Schnuerle (OMF): 3 minutes, and, I let off 2 passengers, and all that can come through in the CDS event digitally.
+
+194
+00:39:27.130 --> 00:39:33.260
+Michael Schnuerle (OMF): So there's no hardware infrastructure here, and it's really lightweight, and you already have a permit process for it.
+
+195
+00:39:33.490 --> 00:39:35.360
+Michael Schnuerle (OMF): So it's another example of…
+
+196
+00:39:35.740 --> 00:39:43.369
+Michael Schnuerle (OMF): Something really lightweight that most cities could do if they're having some sort of… if they have any permitted pickup drop-off zones.
+
+197
+00:39:44.180 --> 00:39:48.010
+Michael Schnuerle (OMF): Any questions about that? I'll just pause, let people think about that one.
+
+198
+00:39:56.070 --> 00:40:12.320
+Michael Schnuerle (OMF): Yeah, Boston… I'll take the Boston question. Folks use CDS to define outdoor dining areas. It'd be cool to see how seasonal patios impact commercial learning activity. I don't… that's a good question. If anyone wants to reply and see if they've done that. CDS certainly could support that. You could define
+
+199
+00:40:12.770 --> 00:40:27.850
+Michael Schnuerle (OMF): parking area, whether it's on the sidewalk or in a parking space with CDS, and you could say, here's the location of even the barriers and the tables, that's all objects in CDS, and you could set up rules, like, obviously no parking.
+
+200
+00:40:27.850 --> 00:40:33.940
+Michael Schnuerle (OMF): No, travel through this area, because it's for this other purpose, and you could say what the purpose is.
+
+201
+00:40:34.000 --> 00:40:43.299
+Michael Schnuerle (OMF): So it's certainly possible in CVS, and then you could communicate that out to anyone who's interested to see where all of your outdoor dining areas are.
+
+202
+00:40:45.800 --> 00:40:59.020
+Michael Schwartz, INRIX: Yeah, I'll… I can just speak up. Kenya, I think, is on the call. We definitely coded that, as part of our SFMTA project with them. You know, they're… in CDS, they show up as no parking zones, because, right, the curb is…
+
+203
+00:40:59.020 --> 00:41:12.649
+Michael Schwartz, INRIX: can't be used there, but the user class, you can put, you know, we put parklets in there, and then we did, we did, also put them as objects, so you could have them that way. So it is a way to kind of, again.
+
+204
+00:41:12.650 --> 00:41:25.790
+Michael Schwartz, INRIX: And I think this is… this is part of, I think, where the discussion's going. Like, I think CDS actually is, like, a really great, standard and format for coding these things. What's interesting is thinking about, yeah, like.
+
+205
+00:41:26.350 --> 00:41:49.009
+Michael Schwartz, INRIX: sharing that out or getting it in the API itself is sort of like a different… is sort of a different animal, right? Of, like, well, does the person who's making a delivery need to know that it's a outdoor dining versus just… it's just no parking and they can't go there, or why it is, in that moment is an interesting, like, how… and what level of detail to… to put in there. But it's definitely…
+
+206
+00:41:49.010 --> 00:41:52.360
+Michael Schwartz, INRIX: It definitely can be accommodated by CDS, and is,
+
+207
+00:41:52.360 --> 00:41:59.759
+Michael Schwartz, INRIX: I think something that we… yeah, we… it was interesting and part of the updates, that you could get from datasets, so as you're…
+
+208
+00:41:59.760 --> 00:42:13.359
+Michael Schwartz, INRIX: you know, it's got seasonal parking rules and regulations accommodated in CDS, so it's just for those certain months and weeks. And then, as those get updated, say, from an API, you could update the Curb policy, to… to have those change.
+
+209
+00:42:14.250 --> 00:42:17.169
+Michael Schnuerle (OMF): Yeah, that's a great example from San Francisco.
+
+210
+00:42:18.110 --> 00:42:29.340
+Michael Schnuerle (OMF): Let's go on to the third example here. So, require CDS output in every parking hardware contract. So, let's say you're a city and you have meters, you have a permit for that, maybe annual renewals.
+
+211
+00:42:29.340 --> 00:42:38.639
+Michael Schnuerle (OMF): an app that people or residents can use to pay for parking on streets, sensors that are there, cameras. You can write CDS into that
+
+212
+00:42:38.640 --> 00:42:53.920
+Michael Schnuerle (OMF): hardware contracts so that anytime anyone has a transaction, that can come through in an event from all these different vendors, but in a single CDS format. So that's a little bit about this picture here. So regardless of
+
+213
+00:42:54.020 --> 00:43:13.820
+Michael Schnuerle (OMF): what your sensors are, it all comes through as a CDS event. Easy to cross-compare across, you know, your 8 different vendors that are doing some version of this, or the actual vehicles themselves. So, that's an easy thing to write into permits, and we're seeing more of that as well. And then lastly,
+
+214
+00:43:14.330 --> 00:43:20.370
+Michael Schnuerle (OMF): CDS actually can be used to do some off-street parking definition and activity tracking.
+
+215
+00:43:20.490 --> 00:43:22.929
+Michael Schnuerle (OMF): Parking garages are… are not…
+
+216
+00:43:23.080 --> 00:43:34.780
+Michael Schnuerle (OMF): doable in CDS, but let's say you had a surface parking lot, and maybe it's, you want it… it's a municipal lot, you could define that in CDS, or maybe it's an area that has multiple uses.
+
+217
+00:43:34.780 --> 00:43:43.579
+Michael Schnuerle (OMF): You can publish real-time availability, if you're able to track that, and who can park where, what types of vehicles, where your EV charging stations are at, etc.
+
+218
+00:43:43.670 --> 00:43:59.209
+Michael Schnuerle (OMF): And then anyone who's using that facility, and whatever hardware you have there, you can get events for that activity when they pay for parking for that whole facility off-street. And I'll have an example of here, of that here from Montreal.
+
+219
+00:43:59.640 --> 00:44:03.440
+Michael Schnuerle (OMF): Oops, let me go back, it's a little too big.
+
+220
+00:44:04.110 --> 00:44:13.420
+Michael Schnuerle (OMF): We'll do this. So in Montreal, again, you've seen this picture, they have this. This is just an example, but there's a…
+
+221
+00:44:13.470 --> 00:44:26.709
+Michael Schnuerle (OMF): city-owned parking area here, and it has an address, of course, but it has a lot of different parking spaces, bike areas, picnic benches, EV charging.
+
+222
+00:44:26.800 --> 00:44:42.249
+Michael Schnuerle (OMF): all sorts of different uses here. And so, this is a visual of defining all of that in CDS, where in orange you have your zones defined with certain policies, and individual spaces were applicable in there, and then in blue.
+
+223
+00:44:42.250 --> 00:44:59.640
+Michael Schnuerle (OMF): objects that are there, like bike racks, or benches, or EV charging stations, and then the large area in green around it that says, okay, this is sort of the area we're interested in, let's tile these together, maybe get some activity of some other off-street parking nearby.
+
+224
+00:44:59.730 --> 00:45:19.159
+Michael Schnuerle (OMF): And so this can all be defined in CVS, and so you're left with the CDS definition of these, and then the activity tracking. Whenever anyone uses any of these objects for parking, you can get that at CDS events. So, just an example of how CS could be used for off-street parking, as well as on-street parking.
+
+225
+00:45:21.040 --> 00:45:23.489
+Michael Schnuerle (OMF): Alright, I'll leave it there.
+
+226
+00:45:23.670 --> 00:45:25.710
+Michael Schnuerle (OMF): For those examples…
+
+227
+00:45:25.890 --> 00:45:33.319
+Michael Schnuerle (OMF): And then, now we're just going to open it up for discussion. So, this discussion, I don't have any formal questions here, but…
+
+228
+00:45:33.560 --> 00:45:48.180
+Michael Schnuerle (OMF): If you… if anyone wants to share, sort of, what they're using CDS for, or a concept for an easy deployment of CDS, or a question about how to do it, and how… with the goal of… of a discussion of
+
+229
+00:45:48.710 --> 00:45:50.969
+Michael Schnuerle (OMF): how do we get CDS to…
+
+230
+00:45:51.260 --> 00:46:08.020
+Michael Schnuerle (OMF): be adopted more widely. We have, you know, maybe, not including INRIX, which is very widely adopted, but other than INRIX, we probably have a couple dozen cities using CDS, whereas with MDS, we have a thousand, and I think it's…
+
+231
+00:46:08.080 --> 00:46:24.470
+Michael Schnuerle (OMF): partially because many of those cities are starting with the concept of coding their entire city. There are examples in other places, like Portland, that did some nice low-emission zone drop-off pickup areas, and I think that was easier for them than doing the whole city.
+
+232
+00:46:24.750 --> 00:46:30.870
+Michael Schnuerle (OMF): Anyway, I just want to open it up for… Discussion, examples, sharing out of
+
+233
+00:46:31.140 --> 00:46:38.899
+Michael Schnuerle (OMF): ways that CDS could be more easily deployed, or how it's been deployed for you and your scenarios.
+
+234
+00:46:47.850 --> 00:46:48.690
+Michael Schnuerle (OMF): Jacob?
+
+235
+00:46:52.520 --> 00:46:58.100
+Jacob Malleau (CurbIQ): Yeah, I just wanted to add that I think a lot of those use cases, too, were…
+
+236
+00:46:58.400 --> 00:47:01.319
+Jacob Malleau (CurbIQ): For sharing this information externally.
+
+237
+00:47:01.450 --> 00:47:05.269
+Jacob Malleau (CurbIQ): But CDS can also be used to help
+
+238
+00:47:05.510 --> 00:47:16.729
+Jacob Malleau (CurbIQ): coordinate even within a city. So, whether it's, a work order system or an asset management system, if you…
+
+239
+00:47:17.230 --> 00:47:20.650
+Jacob Malleau (CurbIQ): Have objects or assets you're updating,
+
+240
+00:47:20.850 --> 00:47:27.030
+Jacob Malleau (CurbIQ): It's much easier to communicate that into an equivalent update in a Curb inventory if you're storing
+
+241
+00:47:27.380 --> 00:47:45.120
+Jacob Malleau (CurbIQ): the relevant attributes to match CDS. It doesn't mean you have to, like, revamp your whole asset management system to do that, but it makes it easier to make that translation so that you don't have different data sources in different silos that aren't easily translatable.
+
+242
+00:47:47.020 --> 00:47:48.220
+Michael Schnuerle (OMF): Yeah, I think that's…
+
+243
+00:47:48.360 --> 00:48:07.910
+Michael Schnuerle (OMF): It's sort of… the CDS in many ways, for the cities, like, years that have deployed it, it becomes a forcing function to get your internal house in order. Like, you can't get to CDS if you want to code your curb until you have everything in place, like, you sort of need to know, your parking and sign vendor.
+
+244
+00:48:08.270 --> 00:48:22.909
+Michael Schnuerle (OMF): companies or departments, they have to know that if they make a change, there's maybe a different process to record that, or vice versa, and so it's really good for getting everything aligned internally and sharing that internally as well.
+
+245
+00:48:24.480 --> 00:48:33.350
+Jacob Malleau (CurbIQ): Yeah, and even a similar example, which related to your one about payment vendors, like, sending in event data.
+
+246
+00:48:33.630 --> 00:48:52.429
+Jacob Malleau (CurbIQ): A lot of cities now are going multi-vendor in terms of mobile payment options. So, if you're dealing with multiple vendors that have multiple standards on how they share, or how they accept policies and parking rates, if you use CDS, then all a city has to do is publish their CDS
+
+247
+00:48:53.740 --> 00:49:12.899
+Jacob Malleau (CurbIQ): policy… like, Curb Zone Policy… or Curb Zones API and policy API, and then it's on the mobile payment vendors to be able to accommodate that. So instead of sending different rates to different cities, or different vendors, or different structures, at least, you can just have one structure, it makes it that much easier.
+
+248
+00:49:14.800 --> 00:49:21.129
+Michael Schnuerle (OMF): Yeah, and I… Chris Shelley from Philly has a comment related to what you're talking about too, Jacob.
+
+249
+00:49:21.740 --> 00:49:26.670
+Michael Schnuerle (OMF): So this is about if you're scanning for an asset inventory in your city,
+
+250
+00:49:26.820 --> 00:49:41.530
+Michael Schnuerle (OMF): You don't have the occasion resources to separately generate CDS data. Just generating CDS data when you're doing the inventory scans, even if it's not the ultimate purpose, ultimate purpose of CDS is not an asset inventory. Chris, do you want to talk about that anymore?
+
+251
+00:49:41.710 --> 00:49:46.379
+Michael Schnuerle (OMF): Or, how it relates to, Jacob's…
+
+252
+00:49:47.060 --> 00:49:48.979
+Chris Shelley | City of Philadelphia: I think,
+
+253
+00:49:50.010 --> 00:49:56.269
+Chris Shelley | City of Philadelphia: Well, I'm not sure there's that much more to say about it, it's really just, like, a constraints thing, right? I mean, like, we've…
+
+254
+00:49:56.700 --> 00:49:58.269
+Chris Shelley | City of Philadelphia: We've used…
+
+255
+00:49:58.580 --> 00:50:07.889
+Chris Shelley | City of Philadelphia: Cyclimedia, for example, for stuff that, but not actually, like, streets department asset inventory. We've used it for other stuff.
+
+256
+00:50:09.870 --> 00:50:17.779
+Chris Shelley | City of Philadelphia: we could use it for streets department asset inventory, but that by itself, like, wouldn't necessarily guarantee, like, the CDSification of all that.
+
+257
+00:50:17.940 --> 00:50:22.490
+Chris Shelley | City of Philadelphia: If we, like, got there, right?
+
+258
+00:50:22.610 --> 00:50:28.010
+Chris Shelley | City of Philadelphia: We would want to make sure that we had a seat at the table to be like, please, please just generate this into some kind of…
+
+259
+00:50:29.460 --> 00:50:34.260
+Chris Shelley | City of Philadelphia: Data specification while you're out there doing inventory information generation.
+
+260
+00:50:34.550 --> 00:50:37.770
+Michael Schnuerle (OMF): Right, yeah, it's like a… Two birds.
+
+261
+00:50:37.770 --> 00:50:41.540
+Chris Shelley | City of Philadelphia: with one stone, or 1.5 birds with one stone.
+
+262
+00:50:42.490 --> 00:50:44.260
+Michael Schnuerle (OMF): Good, yeah, thanks for that.
+
+263
+00:50:44.380 --> 00:51:00.830
+Michael Schnuerle (OMF): Elias from San Jose has a comment. We need to encourage our member cities to include CDS as a requirement in their RFPs, and that's a great comment, and I'll share a resource here. The OMF has a resource for how to write CDS into your RFPs.
+
+264
+00:51:00.950 --> 00:51:05.629
+Michael Schnuerle (OMF): I think Elias here is saying… If you're a member city.
+
+265
+00:51:05.870 --> 00:51:18.289
+Michael Schnuerle (OMF): of the OMF, and it's free for cities to join, go… why don't… why not go ahead and write CDS in there, in your RFPs? And many cities have done that, so I don't know if there are any cities on the call
+
+266
+00:51:18.470 --> 00:51:21.539
+Michael Schnuerle (OMF): that I want to share about how they did that, or an example.
+
+267
+00:51:22.210 --> 00:51:23.919
+Michael Schnuerle (OMF): Or Elias, if you have one.
+
+268
+00:51:28.430 --> 00:51:35.639
+Elias Khoury - San Jose DOT: No, I was just thinking of my upcoming RFPs I'm expecting to start working on in the…
+
+269
+00:51:35.980 --> 00:51:39.280
+Elias Khoury - San Jose DOT: Thanks. You know, starting now, but within 2 years.
+
+270
+00:51:39.420 --> 00:51:46.710
+Elias Khoury - San Jose DOT: So, that is one thing in my mind… on my mind, is to make sure that… to highlight the CDSUs.
+
+271
+00:51:47.020 --> 00:51:59.560
+Elias Khoury - San Jose DOT: with an understanding that sometimes the CDS is not complete for everything that we need, but it needs to be part of the basic,
+
+272
+00:52:01.820 --> 00:52:04.250
+Elias Khoury - San Jose DOT: Design of the data.
+
+273
+00:52:04.710 --> 00:52:06.689
+Elias Khoury - San Jose DOT: Or any system we're gonna build.
+
+274
+00:52:09.550 --> 00:52:12.269
+Michael Schnuerle (OMF): Yeah, I think that's really important, and sort of…
+
+275
+00:52:12.460 --> 00:52:15.620
+Michael Schnuerle (OMF): An easy thing, in a way, to do.
+
+276
+00:52:16.870 --> 00:52:29.119
+Michael Schnuerle (OMF): For cities, and so, yeah, we'd love to see more of that, and it could be, part of our OMF Academy, which we talk about in those classes for members, which is write it into your permits.
+
+277
+00:52:31.460 --> 00:52:39.790
+Michael Schnuerle (OMF): Before, Rick, you got your hand up, there was a comment there from Daniel. Curious to hear if anyone has seen or considered piloting CDS via events management, like.
+
+278
+00:52:39.980 --> 00:52:42.930
+Michael Schnuerle (OMF): Snow, storm management, sporting events, etc.
+
+279
+00:52:43.100 --> 00:53:01.570
+Michael Schnuerle (OMF): Yeah, if anyone on the call has done that, feel free to share. Cds can support that, like, you can say, this is a snow route, or you could flag or change parking spots to be, okay, no parking now, because now we have to plow this area. Sporting events. I know that,
 
-00:00:11.000 --> 00:00:19.000
-Happy to have you here. Today we'll be talking about what I'm sharing on my screen, which is evolving AV policy
+280
+00:53:02.320 --> 00:53:03.640
+Michael Schnuerle (OMF): Philly…
 
-00:00:19.000 --> 00:00:26.000
-In states and cities and a presentation from the California DMV
+281
+00:53:03.920 --> 00:53:16.420
+Michael Schnuerle (OMF): tried… was thinking about doing this for the World Cup, and I don't think they were able to pull it off with CDS, but it was something they wanted to do to manage Uber and Lyft for the events there.
 
-00:00:26.000 --> 00:00:41.000
-So, some housekeeping before we get started in the participant list, make sure you add your organization name, your company, your city after your name by editing your name and adding that so we know who you're representing
+282
+00:53:16.480 --> 00:53:24.040
+Michael Schnuerle (OMF): And MDS is also really, in some ways, a complement to CDS for this as well, where you can define a bunch of other,
 
-00:00:41.000 --> 00:00:49.000
-That's really helpful for conversations, for transcribing the meeting, and to know who you're representing
+283
+00:53:24.250 --> 00:53:26.780
+Michael Schnuerle (OMF): Zones and other things.
 
-00:00:49.000 --> 00:00:55.000
-Mute yourself if you aren't already, but feel free to
+284
+00:53:26.910 --> 00:53:32.830
+Michael Schnuerle (OMF): In a large area, like, this is a big event, and so don't drive here, or…
 
-00:00:55.000 --> 00:01:11.000
-introduce yourself in the chat now. Harold just introduced himself. Thank you, Harold. About you know who you are, who you represent, why you're here, things like that. Feel free to share links to relevant information if you'd like
+285
+00:53:33.130 --> 00:53:40.190
+Michael Schnuerle (OMF): park in this area. Those are all possible with MDS in sort of broad strokes, and then CDS, you get into some of the details.
 
-00:01:11.000 --> 00:01:27.000
-Use the chat to leave questions as we go. This meeting will have some Q&A and discussion time, so you can put things in the chat and then we can come back to you and you can talk about them, or you can just hold them for the discussion. Use the raise hand feature if you really want to speak
+286
+00:53:41.490 --> 00:53:46.039
+Michael Schnuerle (OMF): But if anyone has done that, for events, please share in the chat.
 
-00:01:27.000 --> 00:01:35.000
-This meeting is being recorded and will be published with notes to the MDS working group mailing list.
+287
+00:53:46.660 --> 00:53:47.530
+Michael Schnuerle (OMF): Rick?
 
-00:01:35.000 --> 00:01:48.000
-So today we'll do a little announcements and I'll give some background on MDS real-time policy and autonomous vehicles in the realm of our realm. And then the California DMV is going to do a presentation
+288
+00:53:48.050 --> 00:54:02.110
+Rick Neubauer (Umojo): Two things. One is, I was gonna say, I think, on what Elias was saying, the more cities that require it, the more we can vet the situat… the scenarios. We have a new city we're gonna do a pilot with, that has some interesting
 
-00:01:48.000 --> 00:02:01.000
-about past present and future state of AV policy, and we'll have some Q&A there. We were going to have some examples from cities, but
+289
+00:54:02.110 --> 00:54:20.080
+Rick Neubauer (Umojo): ways that they, define zones that they say won't work in CDS, so I'm very excited, interested to see about that, and submit some of those changes. There's a new one in there, by the way, I submitted yesterday to, Michael. And then, the other thing is on the winter events, like, we're just now doing this in Buffalo.
 
-00:02:01.000 --> 00:02:17.000
-One city backed out the last minute because of an emergency. Another city is actually has their whole team talking about AAV policy right now. At the same time as this meeting in another context, so they couldn't join
+290
+00:54:20.080 --> 00:54:36.270
+Rick Neubauer (Umojo): So, one of the interesting things they do, if it's a snow route, or it snows a lot, and the snowplow routes, when they… if you left your car out there, because you can't get it out, because it's snowed in, then they'll tow your car, but tow it to a parking lot close by, so that you can go pick it up.
 
-00:02:17.000 --> 00:02:37.000
-And Lilla City is also working on something at the same time. So, nonetheless, if you are a city or another state, or another jurisdiction, or even a company, and later want to share your… what you're working on, or your perspectives, keep that in mind, and we can talk about that during the discussion time.
+291
+00:54:36.270 --> 00:54:50.110
+Rick Neubauer (Umojo): And, and so what we're working on is with our digital signage that's out on the on-street and through the buff alerts, then you'll be able to understand where your car might have been towed to in those areas where cars were towed.
 
-00:02:37.000 --> 00:02:50.000
-So we'd love to hear from you. California DMV is the main presenter, but we want to have a bigger conversation about MDS real-time digital policy
+292
+00:54:50.110 --> 00:55:06.619
+Rick Neubauer (Umojo): And we're gonna… we're trying to figure that out inside of CDS, but there's a little bit of MDS that gets sprinkled in there, too, to some degree, so it's been kind of interesting to figure that out, but yes, that's definitely something that we're working on, and just waiting for the first few snow events to happen in Buffalo, which I think is coming pretty soon.
 
-00:02:50.000 --> 00:02:58.000
-And AAV policy as well from different levels.
+293
+00:55:10.050 --> 00:55:16.190
+Michael Schnuerle (OMF): Yeah, thanks, Rick. That'll be interesting to, I think, pull off in CDS, maybe, for the first time.
 
-00:02:58.000 --> 00:03:18.000
-So I'm Michael Schnirla. I work for the OMF. I'm the director of open source operations, open Mobility Foundation. You probably know a lot of this, but was created in 2019. City founded and city-led, and we help cities and companies work together to get to yes, and we provide forums like this one for cities and technology companies to work together
+294
+00:55:16.950 --> 00:55:27.029
+Michael Schnuerle (OMF): I also put in the chat a link to, Rick mentioned issues, he opened an issue, so he has, for instance, this, example.
 
-00:03:18.000 --> 00:03:22.000
-to solve problems and identify solutions.
+295
+00:55:27.940 --> 00:55:31.199
+Michael Schnuerle (OMF): We wanted to ensure that CVS supported
 
-00:03:22.000 --> 00:03:39.000
-Everything we build is in the open. We use GitHub as a public way to track everything we do. We record these meetings, have at least two public meetings a month. Lots of participation from people and agencies, operators, curb users, tech companies, etc.
+296
+00:55:35.230 --> 00:55:44.849
+Michael Schnuerle (OMF): reported this… these examples, and so it's an improvement to CDS. So if it does… if it's not doing something that you want, you can always, suggest for a future update.
 
-00:03:39.000 --> 00:03:52.000
-And this has created a nice ecosystem of local government curb users, operators in the space, technology and service providers, all using MDS and CDS
+297
+00:55:45.470 --> 00:55:50.510
+Michael Schnuerle (OMF): Alright, I am… we'll probably end it there. We're at time.
 
-00:03:52.000 --> 00:03:56.000
-To work together to improve the public realm
+298
+00:55:51.250 --> 00:55:53.630
+Michael Schnuerle (OMF): But I do want to share…
 
-00:03:56.000 --> 00:04:17.000
-The mobility data specification, it's a data standard. It enables right-of-way regulation, digital policy, geofencing, and two-way digital communication between mobility companies and public agencies worldwide. On the right there is our steering committee, their OMF member organizations, and these are people who volunteer their time to
+299
+00:55:54.600 --> 00:56:10.929
+Michael Schnuerle (OMF): resources for you. Our next meeting is going to be, December 8th. It would have been December 1st, but we have a pull-less conflict, so it's moved a week later. We'll send an email about that. And then, of course, we have all the resources from today's meeting and other resources for you.
 
-00:04:17.000 --> 00:04:24.000
-Be on the steering committee and set the agendas, like the, the one agenda we have today.
+300
+00:56:11.100 --> 00:56:14.989
+Michael Schnuerle (OMF): about CDS, how to participate, and how to join the OMF.
 
-00:04:24.000 --> 00:04:38.000
-Many of them are on this call, so I just want to shout them out in general and say thank you for being on the steering committee. And if you are on the steering committee, feel free to introduce yourself to everyone else. Thank you very much.
+301
+00:56:15.430 --> 00:56:23.260
+Michael Schnuerle (OMF): So thanks a lot for today's meeting. Thank you to INRIX for presenting. Katelyn, thanks for being a new
 
-00:04:38.000 --> 00:04:53.000
-MDS is global. We know of over 200 commercial mobility service providers that send MDS to cities or receive it from cities, and these companies operate in over 1,200 cities across the world
+302
+00:56:23.460 --> 00:56:27.810
+Michael Schnuerle (OMF): Employee of the OMF, and for everyone who chimed in today.
 
-00:04:53.000 --> 00:04:58.000
-But billions of trips taken
+303
+00:56:33.270 --> 00:56:36.519
+Michael Schnuerle (OMF): Have a great day, and I'll send out the recording later.
 
-00:04:58.000 --> 00:05:20.000
-MDS 2.1 was released recently. We might talk about, I'll just mention on this slide what's relevant, but basically MDS supports a lot of different types of mobility modes, options, and services in different jurisdictions. We started with micromobility, but for a few years now, we've already
-
-00:05:20.000 --> 00:05:35.000
-been supporting things like taxis, robotaxis, autonomous vehicles, car share, robots on the sidewalk, and then with 2.1, we've added and expanded that even more to things like buses
-
-00:05:35.000 --> 00:05:45.000
-Fixed route services, more support for AV, Robotaxis, or for hire taxis, robotaxis, like we're going to talk about today.
-
-00:05:45.000 --> 00:06:01.000
-Different sanitation and city fleets also, and then all types of delivery, not just sidewalk robots, but app delivery, packages, freight goods, food. A lot of our cities are using MDS to, wanted to use MDS
-
-00:06:01.000 --> 00:06:06.000
-To do this, and so it was added, and now some of them are
-
-00:06:06.000 --> 00:06:19.000
-We have a lot of resources. You can find this on our blog and our website and on the MDS repository page on GitHub. But lots of information to get you up to speed on what MDS is, what it does
-
-00:06:19.000 --> 00:06:22.000
-And how it works.
-
-00:06:22.000 --> 00:06:30.000
-And we have another data standard, CDS. It works together with MDS, so MDS is… which we'll talk about today a little bit
-
-00:06:30.000 --> 00:06:49.000
-It's about understanding vehicle locations, the status of those vehicles, incidents, trips, geofencing, things like that. And CDS is about defining physical infrastructure locations around your city, objects that that infrastructure, and tracking activity in and out and around that infrastructure.
-
-00:06:49.000 --> 00:06:54.000
-They could be used together or independently.
-
-00:06:54.000 --> 00:07:02.000
-We'd like to thank our commercial members who participate with the OMF, Premier members. You can see them listed here
-
-00:07:02.000 --> 00:07:08.000
-I'll ask Aileen if she wants to say anything about our Premier or Associate members
-
-00:07:08.000 --> 00:07:23.000
-that we want to thank them for their support. Blue Systems, CurbIQ, NREX, Passport, and Emojo invest significant energy and financial resources to the OMF, so we very much appreciate their investment. You can
-
-00:07:23.000 --> 00:07:39.000
-Turn it to the next page. These are our associate members. You can see we have members big and small all over the world. Thank you to all of you that are joining today. I will also tease that we've got a couple new members
-
-00:07:39.000 --> 00:07:49.000
-That should be showing up on these slides next month, and we're excited to share them with you when everything gets finalized.
-
-00:07:49.000 --> 00:07:51.000
-Stay tuned
-
-00:07:51.000 --> 00:07:53.000
-Great. Thank you.
-
-00:07:53.000 --> 00:08:11.000
-We're excited, to have all these great companies support the work of the cities and the OMF. We have an OMF calendar, so if you want to know what we're doing, our conferences, meetings like this one, member meetings, things like that, you could see it and subscribe to it. I'll put
-
-00:08:11.000 --> 00:08:19.000
-I'll copy the link and put it in the chat. But it's really useful for keeping up with us.
-
-00:08:19.000 --> 00:08:32.000
-And then where will the OMF be through 2026? A lot of September and October is behind us, but coming up in November, we will be have staff members at Tomorrow Mobility in Barcelona
-
-00:08:32.000 --> 00:08:47.000
-The big OMF summit at Co-Motion in Los Angeles is coming up, and then Polis in Europe in Brussels in December. If any staff members want to share links or say anything about these events
-
-00:08:47.000 --> 00:08:48.000
-Please do.
-
-00:08:48.000 --> 00:09:08.000
-Yeah, Michael, real quick, I'll mention tomorrow mobility for those of you, especially of the European audience who will be in Barcelona, we are hosting a workshop on Thursday, the 5th of that week, focusing on the work we've been doing in partnership with the city of Amsterdam and the Dutch National Ministry
-
-00:09:08.000 --> 00:09:24.000
-Around defining MDS as a crash data standard for bicycles and light electric vehicles. This is an exciting opportunity to partner with additional cities, bring more stakeholders into the conversation
-
-00:09:24.000 --> 00:09:41.000
-With the goal of being able to use MDS as a crash data standard across Europe and beyond. So it's kind of building from the work we've been doing focused around the Netherlands and Amsterdam, taking it to a larger audience and actually being able to show a proof of concept, real data
-
-00:09:41.000 --> 00:10:00.000
-Coming from micromobility services related to crash and incidences. So stay tuned for more on that. Join us at the workshop in Barcelona if you will be there. If you don't have the details yet, feel free to message anyone on the OMF team and we'll help get you connected.
-
-00:10:00.000 --> 00:10:10.000
-Thanks, Andrew. And yes, crash data can be sent through MDS. I know that might be part of the discussion today. Many cities get
-
-00:10:10.000 --> 00:10:29.000
-crash reports or a monthly reports. Some cities are getting it in near real time when it's available, or with a short few-day turnaround. DC helped us add this because DC has multiple modes that are sending or will be sending crash data
-
-00:10:29.000 --> 00:10:35.000
-through MDS to them. So, it's relevant for today as well
-
-00:10:35.000 --> 00:10:41.000
-So I'm going to talk just a little bit about MDS policy and AVs
-
-00:10:41.000 --> 00:10:58.000
-And give some background and some resources for you if you want to follow up later. So, we've talked about this a lot over the years, but even more recently, our last working group meeting was with Waymo Blue Systems in three cities, talking about
-
-00:10:58.000 --> 00:11:06.000
-Emergency, real-time data standards and notifications using MDS. So this is a
-
-00:11:06.000 --> 00:11:22.000
-This is the last month's meeting. We had a lot of people attend over 100, but you can see the recording and the slides here. So I'm going to put this in the chat and you can look at this later because it's relevant to today's conversation
-
-00:11:22.000 --> 00:11:40.000
-And then we also have a great blog post that summarizes some of what we talked about last month at a high level about how information about emergencies can get from first responders to autonomous vehicles and really all road users in near real time
-
-00:11:40.000 --> 00:11:54.000
-with the new solution and using MDS 2.1. So I'll put that in the in the chat as well.
-
-00:11:54.000 --> 00:12:03.000
-And you can see some great examples here. There's a video, there's also a recording of this from our working group.
-
-00:12:03.000 --> 00:12:08.000
-So lots of this has been talked about on some levels at prior meetings.
-
-00:12:08.000 --> 00:12:27.000
-And the kinds that I want to share the kinds of data that MDS can provide to cities from operators like autonomous vehicles. Many cities obviously get this for different types of other modes, but cities can write data sharing requirements into operating permits for
-
-00:12:27.000 --> 00:12:37.000
-mobility services and get information about the vehicle location, the status of the vehicle, either real time or historically
-
-00:12:37.000 --> 00:12:48.000
-vehicle information, like propulsion types, is it electric hybrid attributes of the vehicle, fuel capacity, accessibility attributes, which might be relevant to today's conversation.
-
-00:12:48.000 --> 00:12:58.000
-Trip details, so, like, the kinds of trip taken, the distance duration, any fares, costs, fees, the different kind of payload, like if you're talking about a delivery
-
-00:12:58.000 --> 00:13:14.000
-And then what Andrew was talking about, incidents, and they're all different types of incidents that can be sent over, crashes are one of them, but a lot of these other incidents, cities are asking for from different types of mobility services.
-
-00:13:14.000 --> 00:13:31.000
-Automatic driving, disengagement, near-miss information, which is actually also coming through in Amsterdam and the Netherlands through MDS. That's a big part of their work, is not only understanding when a crash happened, but getting data and MDS about near misses to improve infrastructure.
-
-00:13:31.000 --> 00:13:39.000
-Obstructions, violations, theft, vandalism, harsh braking or acceleration, that's all part of incidents and can be sent
-
-00:13:39.000 --> 00:13:48.000
-chip breadcrumbs, after rides are complete, those could be sent. And then stop details at pre-designated places
-
-00:13:48.000 --> 00:14:05.000
-I'll answer the question real quick in the chat. Yes, it does take into account state privacy laws and in Europe, GDPR, which is a big data privacy framework. All of this is dependent on the jurisdiction, city, county, MPO, state, or even country
-
-00:14:05.000 --> 00:14:21.000
-And what they're allowed to collect, what they have use cases for, how they store the data, and we have a lot of resources about this on our website at privacyguideforcities, understanding of the fields in MDS that could be sensitive, GDPR
-
-00:14:21.000 --> 00:14:28.000
-guide and legal framework. So a lot of that's on our website.
-
-00:14:28.000 --> 00:14:32.000
-And then the other side of MDS since it's two-way.
-
-00:14:32.000 --> 00:14:43.000
-Cities can also digitize the data sharing requirements and the use cases that they need and what they don't need for privacy
-
-00:14:43.000 --> 00:14:59.000
-through MDS so that can actually be digit digitally described to make it really clear what you do want and what you don't want, and then also information about policies, geofencing, emergencies and events that also can be communicated
-
-00:14:59.000 --> 00:15:15.000
-in MDS and all of this falls under the part of MDS we call policy. MDS policy, that's the graphic, the icon up here. So it includes digital policy fields, information, and geofencing.
-
-00:15:15.000 --> 00:15:23.000
-And so with 2.1, we enhanced how policy worked. It's been there from the beginning, but before 2.1,
-
-00:15:23.000 --> 00:15:38.000
-MDS policy was what we call a get method. So the way MDS worked is the operators would have to check in with the city to see, is there something new? And it's like looking at a book. So every time they'd have to like look through the book
-
-00:15:38.000 --> 00:15:53.000
-digital book and say, oh, is it in here? Is something different? Okay, know that I don't have to do anything. Yes, there's a new chapter, I have to go do something. And so it made it hard to get near real time, because you'd have to check all the time
-
-00:15:53.000 --> 00:16:10.000
-With 2.1 MDS policy is both a get method where you get the information from the city, or a push method where the city pushes it directly to the operators, kind of like a notification on your phone. So the the company is just listening, and when there's
-
-00:16:10.000 --> 00:16:27.000
-New change, or something new, the city will push it. And so then the book is still available. You can still check on the operating rules at any time, and the emergencies. But now you can be notified when there is something new and get just that bit of information that's new
-
-00:16:27.000 --> 00:16:43.000
-And this allows for actual real-time, easier MDS policy communication and confirmation of receipt of this information. That's something that's part of this California conversation that MDS can… through MDS you can confirm that an operator received
-
-00:16:43.000 --> 00:16:48.000
-your emergency notification
-
-00:16:48.000 --> 00:17:04.000
-And then just to describe a little bit, this is before we get into the California presentation, I think this is most relevant to this. But MDS policy. These are the types of things that can be digitally pushed from
-
-00:17:04.000 --> 00:17:22.000
-public agency to an operator, either in real time, future events, past events, per mode, per operator. There's a lot of different ways to slice it, so you can say, okay, for autonomous vehicles, here's information that's relevant for scooters, here's information that's relevant
-
-00:17:22.000 --> 00:17:45.000
-And so you can define and send things like the… out the whole operating area of where these vehicles should be operating, caps citywide or localized exclusion zones, allowances for caps with other operators, speed limit restrictions, idle time limitations, parking areas, or curb data specific
-
-00:17:45.000 --> 00:18:01.000
-zones, tryptase subsidies, and then maybe for today's conversation, real-time emergency notifications get sent through MDS or maybe, like, events that are happening, you can send policies around that.
-
-00:18:01.000 --> 00:18:15.000
-All right, so maybe I'll… before I kick it over to California DMV, a few minutes ahead here. Does anyone have questions about MDS the scope of it? We had a privacy question. Are there other questions before we
-
-00:18:15.000 --> 00:18:25.000
-talk about it from a state example.
-
-00:18:25.000 --> 00:18:40.000
-All right, if you think of something, feel free to leave it in the chat, or unless… and and then we will make sure that we answer that. I'll make sure to monitor the chat, and I'll go back and look and see if there are prior questions.
-
-00:18:40.000 --> 00:18:53.000
-All right, so now we have, thankfully with us the California DMV, Miguel Acosta is here to present on the past, present and future policies for AVs in California
-
-00:18:53.000 --> 00:19:09.000
-So Miguel, welcome, and thank you for presenting today, and feel free to share your slides and introduce yourself, and you can spend as much time as you want, maybe 20 min if you'd like.
-
-00:19:09.000 --> 00:19:26.000
-Well, hey, thanks, Mike. Thanks, Andrew and the OMF team. Appreciate the opportunity to be here and share with the group about what we're doing here in California on the regulations that we have set in place here in April, our fourth set of regulations
-
-00:19:26.000 --> 00:19:32.000
-And they're the most comprehensive set of rules for autonomous vehicles in the nation.
-
-00:19:32.000 --> 00:19:40.000
-And this is really a body of work that has resulted from many years and received a lot of stakeholder input
-
-00:19:40.000 --> 00:20:10.000
-And today I'm just going to give a overview. There's a lot to cover, but I'd like to give an overview of kind of where we were, and then what the new rules cover.
-
-00:20:25.000 --> 00:20:41.000
-Okay, as I mentioned, just want to give a brief overview of our regulatory framework here in California. And I think one of the ways where I want to start is really the federal government's role versus the state's role in regulating autonomous vehicles here in the United States. So the federal government's role
-
-00:20:41.000 --> 00:20:55.000
-Through the National Highway Traffic Safety Administration for NHTSA, they're responsible for ensuring the safety of vehicles. They do this for overseeing the equipment of vehicles, and they promulgate Federal Motor Vehicle Safety Standards
-
-00:20:55.000 --> 00:21:12.000
-Here in the States, like in California, we're responsible for ensuring the safe operation of those vehicles, and we do so through licensing and permitting, registration, insurance requirements, and we do that through the California Vehicle Code
-
-00:21:12.000 --> 00:21:27.000
-And of course, many of you have seen this before, but I think it's really important to start here and talk about what is an autonomous vehicle and what is not, and we've actually codified this in California Vehicle Code 38750 as to what exactly is an autonomous vehicle
-
-00:21:27.000 --> 00:21:46.000
-An autonomous vehicle essentially is one that is capable of performing all of the driving tasks without any expectation of the human driver. So we use the Society of Automotive Engineers. We have here the taxonomy, levels 3 through 5. Of course, 5 is aspirational at this point
-
-00:21:46.000 --> 00:22:07.000
-But the light of demarcation for an autonomous vehicle or an automated driving system is level three. Of course, many automakers have advanced driver assistance systems. Those are as capable as they are and whether an OEM wants to put a plus on the
-
-00:22:07.000 --> 00:22:19.000
-Those are ADAS and those are not autonomous systems. They are the human driver is responsible for the driving task at levels two and below.
-
-00:22:19.000 --> 00:22:27.000
-So when we're talking about autonomous vehicles, we're referring to levels three and levels four
-
-00:22:27.000 --> 00:22:42.000
-And as I mentioned, we've had rules here in California for over a decade and starting back in 2012, the California legislature authorized the DMV to start regulating autonomous vehicles
-
-00:22:42.000 --> 00:22:58.000
-And in 2014, we issued our first set of regulations governing AV testing, and those were really focused with building safety driver requirements. So in 2014, we set rules associated with testing with safety driver on public roads
-
-00:22:58.000 --> 00:23:15.000
-And in 2018, we issued the next set of regulations, which allowed for testing without a safety driver and what we call here in California, commercial deployment. Now, deployment, the difference between deployment and testing here in California
-
-00:23:15.000 --> 00:23:31.000
-is whether a manufacturer is able to receive compensation for either providing Robotaxi services or providing delivery services, or even selling an autonomous vehicle to members of the public. We actually have one manufacturer that does that
-
-00:23:31.000 --> 00:23:41.000
-Today, in California, members of the public can actually purchase an autonomous vehicle with an automated driving system feature.
-
-00:23:41.000 --> 00:23:57.000
-And then in 2019, we issued another set of regulations allowing light duty vehicles to do commercial delivery services. And again, here, what we're going to talk about today is effective April of this year, we issued the next set of regulations
-
-00:23:57.000 --> 00:24:09.000
-Which again are really comprehensive and build upon California's long history of regulating AVs
-
-00:24:09.000 --> 00:24:26.000
-And just a quick overview of our program here in California. We have 26 companies that are authorized to test with a safety drug. We have 3 levels of permits here in California. Testing with a safety driver, testing without a safety driver, and then, as I mentioned, commercial deployment. Many of the companies, most of the companies, are in the first
-
-00:24:26.000 --> 00:24:43.000
-leg, so to speak, of the testing permits. There's 26 manufacturers, 6 companies are authorized to test on California public roads without the presence of a safety driver, and three have authorization to deploy
-
-00:24:43.000 --> 00:24:59.000
-Or to provide commercial services, as I mentioned, those 3 companies are Waymo, many of you guys know Waymo is a robotaxi company. They're operating in San Francisco, in the peninsula here in California, Los Angeles area, San Diego
-
-00:24:59.000 --> 00:25:18.000
-They have a comprehensive ODD in California, covering large parts of California. The second company is a company called Neuro, operating out of Mountain View. And the third company is Mercedes-Benz. Mercedes-Benz was the company I was referring to that sells
-
-00:25:18.000 --> 00:25:24.000
-on an automated driving feature to members of the public.
-
-00:25:24.000 --> 00:25:39.000
-Okay, so let's get into the new regulations that we have here in California. I think this is the kind of the big topic that is the use case that we're adding here to our regulations, and that is heavy duty autonomous trucks. Since 2014
-
-00:25:39.000 --> 00:25:54.000
-California has prohibited vehicles with that weigh over 10,001 gross vehicular weight rating from testing or deploying automated driving systems on California roads. We wanted to start with light duty vehicles, and we wanted the companies to focus on
-
-00:25:54.000 --> 00:26:11.000
-The testing of those smaller vehicles on public roads, but what we've seen in other jurisdictions, such as Texas and Arizona and some of the other Sun Belt states, that this use case has emerged. And so this year, we have
-
-00:26:11.000 --> 00:26:27.000
-folded those vehicles into our program. Some of the highlights here for testing and deployment, these trucks, number one, they have to provide us with a safety case before they can actually apply for a permit. They're only authorized to
-
-00:26:27.000 --> 00:26:45.000
-operate on roads that are approved for freight corridors, and they're limited to accessing roads that are 25 miles per hour, unless those roads are between major freight facilities. And again, all commercial vehicle rules apply to these trucks
-
-00:26:45.000 --> 00:27:03.000
-They can't carry hazardous materials or oversized loads. They're not allowed to carry bulk or tanks, and they're not allowed to provide passenger service in these larger types of vehicles.
-
-00:27:03.000 --> 00:27:18.000
-And as I mentioned, we have three permits here in the state of California. We have safety driver, driverless and deployment. One of the new things that's in our regulations is a required progression. Now we require manufacturers to actually move through these stages of
-
-00:27:18.000 --> 00:27:34.000
-permits before they can actually move to deployment. As, again, they start with safety driver testing, and they move to driverless testing, and then finally on to deployment. And one of the things we've put in the regulations is an evidence-based progression
-
-00:27:34.000 --> 00:27:49.000
-The companies have to provide us with mileage, operational data, and safety performance along with their safety case before they can actually move into these and progress throughout these permits. So if they start with a safety driver
-
-00:27:49.000 --> 00:28:03.000
-They have to provide this level of data and mileage to the department in their application before they can progress to removing the safety driver from the vehicle and before they can actually progress to deployment
-
-00:28:03.000 --> 00:28:14.000
-For light duty vehicles, the minimum miles that they have to test in an intended operational design domain is 50,000 miles for the heavy duty companies, it's 500,000.
-
-00:28:14.000 --> 00:28:31.000
-I'll couch this by saying that the heavy-duty vehicles, many of them are operating long-haul trucking in other states, such as, again, as I mentioned, Arizona and Texas, and so in our rules, we are allowing up to 400,000 of those miles to come from other jurisdictions
-
-00:28:31.000 --> 00:28:40.000
-But at least 100,000 miles must be conducted here in the state of California
-
-00:28:40.000 --> 00:29:00.000
-Another big item for our regulations is enhanced data reporting. Previously in our regulations, we focused on just crash reporting and collecting disengagements. And what we noticed is that while crash reporting is important, it's really a lagging indicator of safety
-
-00:29:00.000 --> 00:29:20.000
-And so what we wanted to provide for our oversight is more leading indicators of safety. And so, in addition to collisions, we're actually aligning now with NHTSA's SGO framework. We actually get all the full reports, not the redacted, but the unredacted reports that are sent to
-
-00:29:20.000 --> 00:29:26.000
-to the USDOT, we now receive those in the same timeframe as the USDOT
-
-00:29:26.000 --> 00:29:40.000
-But also we get leading indicators of safety that may provide us with information on perhaps near misses or indications of safety that we need to investigate.
-
-00:29:40.000 --> 00:29:42.000
-And those are
-
-00:29:42.000 --> 00:29:57.000
-System failures. So we see here on the screen dynamic driving task performance relevant system failures. This is where there's an issue with the software or hardware that prevents the automated driving system from performing the driving task
-
-00:29:57.000 --> 00:30:12.000
-We get vehicle miles traveled. We collect braking events. These are situations where there is a hard braking event of over 0.5 G's occurring on the public roads and also vehicle immobilizations
-
-00:30:12.000 --> 00:30:27.000
-So under a testing permit, the companies have to provide this information to the department on a monthly basis. So we get near real-time information on these leading indicators. And when a company moves into deployment
-
-00:30:27.000 --> 00:30:31.000
-They have to provide this information to us quarterly
-
-00:30:31.000 --> 00:30:42.000
-Okay, so we have, again, much greater visibility into the safety and performance of these automated driving systems as they're operating on California public roads.
-
-00:30:42.000 --> 00:31:02.000
-And in addition to the data, we have expanded our enforcement tools. And I can't stress this enough that, of course, here in the United States, we operate under a self-certification model. Our colleagues in Europe have the type approval, but we're here in the United States, we have a self-certification model
-
-00:31:02.000 --> 00:31:19.000
-And it's very important under a self-certification model to have strong post-permitting controls. And so here in California, we have expanded our abilities, our enforcement tools, which gives us greater authority to monitor risk and to impose operational controls and to step in
-
-00:31:19.000 --> 00:31:36.000
-If we need to, to enforce compliance. And part of those tools include, you know, again, identifying these risks, as I mentioned, with the data. We have the ability to provide… to send information requests to the manufacturers.
-
-00:31:36.000 --> 00:31:42.000
-And something that's new here in our regulations is the ability to
-
-00:31:42.000 --> 00:31:56.000
-to provide operational controls in the form of restrictions. So our previous enforcement mechanism was either a suspension or revocation where we would cease all operations with the manufacturer
-
-00:31:56.000 --> 00:32:13.000
-And what has changed here in these new regulations is we can be much more precise and we can restrict either the fleet size, the ODD, the hours of operation, perhaps the weather, the speed. And again, this gives us a much more
-
-00:32:13.000 --> 00:32:20.000
-precise tool to use when we are looking at specific infants that are occurring on public roads.
-
-00:32:20.000 --> 00:32:38.000
-Something else that's new here in the state of California that was recently effective July 1st of 2026 this year, our AV moving violations. Prior to July 1st, 2026, peace officers could not issue a traffic citation to an autonomous vehicle
-
-00:32:38.000 --> 00:32:59.000
-that was operating without a safety driver. Why is that? Well, here in California, we do not issue a driver license to artificial intelligence. We don't issue… we issue driver licenses to human drivers. And so, prior to this law being 38752 of the vehicle code
-
-00:32:59.000 --> 00:33:18.000
-There was no mechanism to provide a citation to an autonomous vehicle. So 38752 vehicle code now allows for a peace officer to issue what is a notice of noncompliance to the manufacturer of the technology as well as to the department
-
-00:33:18.000 --> 00:33:35.000
-And why are we issuing it to the manufacturer? Well, when we were determining how best to structure this program, who or what entity is most responsible for improving or correcting the driving behavior of the automated driving system
-
-00:33:35.000 --> 00:33:37.000
-It's the manufacturer
-
-00:33:37.000 --> 00:33:55.000
-And so again, law enforcement now can conduct a traffic stop and issue these notices directly to the manufacturer and directly to the department. We receive these notices. We have received eight so far since July 1st for
-
-00:33:55.000 --> 00:34:06.000
-Various incidents, we review those incidents, and then determine whether or not any enforcement action is needed.
-
-00:34:06.000 --> 00:34:23.000
-Again, another topic that's very important here in California, because we are seeing many of these robotaxis and also Level 4 driverless vehicles, is remote operations. This is something that I think all jurisdictions, not only in the United States, but all of our colleagues across
-
-00:34:23.000 --> 00:34:53.000
-that are regulating this space across the globe is a very important topic, and that is how do we create requirements associated with remote operators? And there's really two remote operator roles that we have provided rules for here in California, and that's one is the remote driver, and one is the remote assistant
-
-00:35:05.000 --> 00:35:06.000
-And I think it's really important to understand the distinction between both of these roles. And here in California, we have actually created requirements associated with both of these roles because they are distinct.
-
-00:35:06.000 --> 00:35:09.000
-So for a remote driver, these are individuals that actually have the ability to drive the vehicle to perform the driving task of the vehicle from a remote location, from an office or from somewhere else.
-
-00:35:09.000 --> 00:35:15.000
-A remote assistant is one that is able to provide guidance and support, but they're not performing the dynamic driving task.
-
-00:35:15.000 --> 00:35:31.000
-So we have specific requirements associated with both of those roles to ensure that number one, we are understanding incidents that occur on the roads and ensure that manufacturers are supporting these ADS as they operate.
-
-00:35:31.000 --> 00:35:48.000
-And I think most important to our discussion today is emergency geofencing requirements. Again, this is codified in Vehicle Code 38751 here in California. And again, we have also folded this into our regulations
-
-00:35:48.000 --> 00:36:03.000
-And this is regarding emergency geofence messages. Emergency response officials in our cities here throughout California can now issue an emergency geofencing message to manufacturers
-
-00:36:03.000 --> 00:36:19.000
-And once a manufacturer receives that, they have 2 minutes to direct their fleet to leave or and avoid a particular area. Now, I will say that these are for emergency situations, and emergencies we define here in California
-
-00:36:19.000 --> 00:36:33.000
-Are sudden or unexpected occurrences that require immediate action to prevent loss or damage of life, health, property, or essential public services. So these are for emergency-type situations.
-
-00:36:33.000 --> 00:36:49.000
-And there are specific officials that can actually perform this, and those are emergency dispatch, first responders, or peace officers. And so I think this is a really key to our discussion here with the OMF. We're really excited that there's
-
-00:36:49.000 --> 00:37:05.000
-a project that is going on between the OMF and some of our jurisdictions here in California. I will say also, we are in close discussions, not only with those just those jurisdictions, but also with the manufacturers
-
-00:37:05.000 --> 00:37:21.000
-To see how these new regulations are going to be implemented, especially with the OMF solution that we will be discussing later today. So again, I know I covered a lot of information here. Again, these are very comprehensive rules
-
-00:37:21.000 --> 00:37:28.000
-Happy to take any questions and continue the discussion today.
-
-00:37:28.000 --> 00:37:33.000
-I'm a brilliant presentation. Thank you so much for that.
-
-00:37:33.000 --> 00:37:43.000
-Lots of great details. I appreciate it. There are some questions in the chat. You can take a glance and then we'll call them out individually.
-
-00:37:43.000 --> 00:37:54.000
-I'll take moderator prerogative and just point out, like you sort of did at the end there. But MDS as it stands now
-
-00:37:54.000 --> 00:38:01.000
-can support a lot of the different things you talked about, like the expanded data reporting even
-
-00:38:01.000 --> 00:38:08.000
-All of that can come in MDS and you're currently using a CSV format, MDS would be JSON
-
-00:38:08.000 --> 00:38:18.000
-And then the operational restrictions could also be sent in a digital way, similar to the geofencing requirements, like you talked about
-
-00:38:18.000 --> 00:38:23.000
-So I guess I could… I guess I'll ask
-
-00:38:23.000 --> 00:38:35.000
-beyond the geofencing requirements, is there any discussions about potentially using MDS as a standard way to do that? So other states or cities could maybe do the same thing?
-
-00:38:35.000 --> 00:38:52.000
-I think that's a great question. I think that our rules right now are not prescriptive. The California Vehicle Code talks about a common communication mechanism to do so. I think we're here discussing right now, this is a avenue that
-
-00:38:52.000 --> 00:39:10.000
-That it appears that there's jurisdictions here on the call that are using this already, and I think this is a tool that can be used, Michael, as you mentioned, to support what we're talking about. But at this point, we haven't prescribed a particular mechanism
-
-00:39:10.000 --> 00:39:26.000
-But I think that what we're discussing today shows great promise to providing a solution that can be used by not only the cities and locals, but also the manufacturers. I think in the last meeting we had in Waymo participant
-
-00:39:26.000 --> 00:39:42.000
-mentioned creating some kind of standardized way to receive these messages, to be able to communicate. I think that that's what's really important, is you take a look at AV manufacturers that are operating in multiple local jurisdictions throughout California
-
-00:39:42.000 --> 00:39:48.000
-And I think that that is what an OMF solution can provide.
-
-00:39:48.000 --> 00:40:05.000
-Great, yeah, thank you for that answer. And thinking about it from a broader adoptability concept. And yeah, if people want to look back at last month's meeting, like Miguel just mentioned, Waymo and Henry from Waymo presented about how they
-
-00:40:05.000 --> 00:40:24.000
-are interested in having some standard way to get these emergency notifications across jurisdictions, because it helps them versus getting it by email or other methods. So, let's go to the chat and just sort of take the questions as they came in
-
-00:40:24.000 --> 00:40:33.000
-And you, Miguel, might want to read this, so I don't have to read the whole thing, but the first one's from Cormac McKay
-
-00:40:33.000 --> 00:40:38.000
-And it's basically talking about the accountability
-
-00:40:38.000 --> 00:40:43.000
-For responsible integration and AV deployment
-
-00:40:43.000 --> 00:40:59.000
-And maybe this might be a question for you as a state authority, but also city authorities. How are they taking authority and responsibility for effective communications, etc. I don't know if Cormac, you want to express that verbally or we could
-
-00:40:59.000 --> 00:41:03.000
-Let me go all try to answer that
-
-00:41:03.000 --> 00:41:14.000
-Hi, yes. Thanks. I did mention it last month at the meeting, and I do think too much responsibility has been put on the operators
-
-00:41:14.000 --> 00:41:19.000
-And because of that, there's a lot of negativity in the media
-
-00:41:19.000 --> 00:41:34.000
-And this is doing real damage to public perception when city authorities aren't really taking responsibility for that effective communication. Now, this new communications for emergencies is a small step along the way
-
-00:41:34.000 --> 00:41:43.000
-But there has to be more effective communications and responsibility taken from the city authorities.
-
-00:41:43.000 --> 00:41:45.000
-And I'll leave it at that.
-
-00:41:45.000 --> 00:41:51.000
-Okay, Miguel, do you have thoughts on that?
-
-00:41:51.000 --> 00:42:09.000
-Yeah, I mean, I'll probably, you know, leave it up to the cities here on the call, but you know, I think that the cities are actively working on this. I mean, I think you see Salvador here and also our San Francisco colleagues as well, they're actively working on these efforts right now, so I think that
-
-00:42:09.000 --> 00:42:25.000
-I mean, I don't know, Cormac, if there's a specific incident or those kinds of things, but I can share that here, at least here in California, the cities are actively working on developing these solutions.
-
-00:42:25.000 --> 00:42:26.000
-Salvador? Yeah.
-
-00:42:26.000 --> 00:42:27.000
-Thank you. Thanks.
-
-00:42:27.000 --> 00:42:40.000
-Thank you, Miguel. Yeah, just to speak, I just wanted to add, so my name is Salvador Gutierrez. I'm a supervising transportation planner with the Los Angeles Department of Transportation. So the commercial rideshare mobility team, the great and mighty team, small and mighty team, I should say
-
-00:42:40.000 --> 00:42:55.000
-You're at LADOT is that we're working, we're trying to do our best, you know? So we're working with the operators. We're having conversations with them. We are in communication with them, and we're also working with the state regulatory agencies. So the California DMV, the CPUC
-
-00:42:55.000 --> 00:43:01.000
-And currently, cities don't have any authority per the regulations to
-
-00:43:01.000 --> 00:43:18.000
-To permit and to regulate these autonomous vehicles, but we're, you know, we're using the existing regulations, and they're advancing, as you can see, as Miguel was speaking to the emergency geofencing. So we're very excited, to work with the DMV, work with the OMF
-
-00:43:18.000 --> 00:43:28.000
-Also work with other cities in California, like San Francisco, and really build upon what Seattle has piloted, working with the OMF Foundation. So
-
-00:43:28.000 --> 00:43:44.000
-We, we're doing our best and we're also learning from our friends in Austin, so we're trying to do the best of what we can, and I think some cities are at the table, and again, a lot of it is dependent on resources. So cities manage the public right of way, so autonomous vehicles is
-
-00:43:44.000 --> 00:44:02.000
-One, one mode that we manage, or that are trying to get a sense of, but we're really managing the whole transportation ecosystem. And so we're trying to, you know, do the best that we can to manage private vehicles, our regular ledot. We manage public buses. So we have. We're like the second largest
-
-00:44:02.000 --> 00:44:10.000
-municipal, bus operator in LA County. So that's like we have 52 business lands. So we're trying to
-
-00:44:10.000 --> 00:44:23.000
-We're trying to do the best we can, but we are, I think it's… we're going to figure this out together, and so it's not going to just be the operators. We're not trying to put the onus just on the operators, but we're trying to work with
-
-00:44:23.000 --> 00:44:36.000
-But DMV, our friends at the DMV, Cpuc, and other cities so that we can try to figure this out and how to Cavs operate safely on our public roads.
-
-00:44:36.000 --> 00:44:43.000
-Any other city folks want to chime in
-
-00:44:43.000 --> 00:44:46.000
-Yeah, so from Austin, I'll add like
-
-00:44:46.000 --> 00:45:03.000
-Vita X, our digital infrastructure is great, but like mostly what AVs need is really good hard infrastructure of, you know, striping signs, stuff like that. And it's hard for us to justify spending a huge amount of money on AV infrastructure when these are like
-
-00:45:03.000 --> 00:45:11.000
-In Austin, at least, the three richest companies in the world, and we have to, like, bond out building a pool, you know? Like
-
-00:45:11.000 --> 00:45:25.000
-Spending money for specifically AVs is just not going to fly with voters. So, like, we're doing everything we can. Hard infrastructure helps drivers as well, and a lot of V2X solutions is going to help drivers as well. So, like, that's what we've got to pursue. And I think MDS
-
-00:45:25.000 --> 00:45:46.000
-Because it, you know, will help our emergency services, but it will also help, you know, possibly like TNC drivers, micro mobility, things like that. Like, we need solutions that aren't just to support Waymo, Tesla, and Zoox, but to support all the users of the right of way
-
-00:45:46.000 --> 00:45:48.000
-Thank you, Rachel. Alex
-
-00:45:48.000 --> 00:46:09.000
-Yeah, basically echoing a lot of what Rachel said. I mean, like you saw my colleague Mui present on San Francisco is kind of like ideal goal to digitize a lot of the temporary, I guess, incidents and closures happening on the street. Certainly an AV benefit, I think it's motivating a lot of efforts now, but a lot of
-
-00:46:09.000 --> 00:46:22.000
-If the information is important and good enough for AVs, then I think it's also important, good enough for everyone else, kind of connected fleets and everyone else is using mapping services like Google Maps. So, MDS can provide that pathway
-
-00:46:22.000 --> 00:46:25.000
-Which is
-
-00:46:25.000 --> 00:46:39.000
-Great. Thanks for that feedback from California and Texas cities. Let's move to the next question so we can hit them all. Ellen asks, does your ability at California DMV
-
-00:46:39.000 --> 00:46:42.000
-to request information exceed that of
-
-00:46:42.000 --> 00:46:46.000
-NHTSA
-
-00:46:46.000 --> 00:46:50.000
-We have the ability to
-
-00:46:50.000 --> 00:47:04.000
-to ask for a variety of information, whether that's sensor data, that's information regarding specific incidents, we have a very comprehensive ability to ask for information.
-
-00:47:04.000 --> 00:47:22.000
-And so I say it would probably be along the lines of something similar to what the USDOT can ask for. Of course, we have different charges, right? The USDOT, ODI is looking for defect investigation. They're looking at various types of engineering type of questions
-
-00:47:22.000 --> 00:47:37.000
-And we're looking for more in terms of the incidence and relative, the safe operation of those vehicles. So, we do have a very comprehensive authority to investigate.
-
-00:47:37.000 --> 00:47:46.000
-Great. Thank you for that answer. I'm going to jump to a quick response here from Henry from Waymo
-
-00:47:46.000 --> 00:48:01.000
-It's not a question, but just I think Henry's saying, as a product manager at Waymo, who's formerly responsible for regulatory reporting across all markets, we generally would love to use APIs to submit regulatory reports. So
-
-00:48:01.000 --> 00:48:06.000
-Henry from Waymo's a favor. Henry, would you like to say anything about that?
-
-00:48:06.000 --> 00:48:09.000
-Yeah, sure.
-
-00:48:09.000 --> 00:48:24.000
-We, like, different jurisdictions, we submit regulatory reports in different ways. Oftentimes it's CSVs, sometimes it's via email. We've discussed at various points, potentially building a portal internally where different regulators can log in
-
-00:48:24.000 --> 00:48:41.000
-And extract their data, but like, you know, an API also would be beneficial for us as well. We're essentially trying to automate as much of this as possible. And so, yeah, APIs, like be it for NHTSA or different city
-
-00:48:41.000 --> 00:48:47.000
-regulators or international markets is definitely our preferred way of doing this.
-
-00:48:47.000 --> 00:48:55.000
-That's great. As a proponent of APIs, it's nice to hear you say that. And
-
-00:48:55.000 --> 00:49:02.000
-Part of alphabet, I feel like APIs are a great way to go to facilitate data communication.
-
-00:49:02.000 --> 00:49:08.000
-I've got another question here. This one might be a quick answer, Miguel, but
-
-00:49:08.000 --> 00:49:23.000
-Curious as to what basically about Tesla FSD software and customers requires customers to pay attention. Do you get safety data from Tesla when FSD mode is being used?
-
-00:49:23.000 --> 00:49:40.000
-So I think the question was regarding the FSD supervised. That is a level two ADAS. And so again, as I mentioned in the slide deck, we don't regulate. We regulate ADS or automated driving systems. So Tesla is a permit holder
-
-00:49:40.000 --> 00:49:57.000
-For AVs and as such, all permit holders have to provide us with the data that I mentioned in the slide deck. So, but in terms of the specific product that I think the person's referencing, we don't regulate ADAS
-
-00:49:57.000 --> 00:50:01.000
-Here in California
-
-00:50:01.000 --> 00:50:05.000
-Yeah, thanks. The next question is
-
-00:50:05.000 --> 00:50:15.000
-Our faded street sign something that AVs can identify and communicate to cities via MDS so this might be an OMF question more than for you
-
-00:50:15.000 --> 00:50:18.000
-Are there dedicated fields?
-
-00:50:18.000 --> 00:50:30.000
-There's not specifically for reporting faded signs, but there is through MDS 2.1 the ability to report an incident and the incident can be
-
-00:50:30.000 --> 00:50:39.000
-an issue or an obstruction, and that that information has like a name and description that could be open-ended
-
-00:50:39.000 --> 00:50:44.000
-Or you could provide, actually, custom fields through MDS so it's not
-
-00:50:44.000 --> 00:50:57.000
-explicitly in there, but there is certainly a way to send that information if, for instance, you like, let's say you have a sanitation truck with a camera on it, and it has some
-
-00:50:57.000 --> 00:51:09.000
-machine learning, you could send that via MDS back to a central location if you'd like to sort of get a sense of where there are signs that need repairs or clarifications.
-
-00:51:09.000 --> 00:51:14.000
-All right, let's see.
-
-00:51:14.000 --> 00:51:30.000
-There is a discussion here from Philadelphia with a few comments about fleets being directed to leave or avoid areas, which is something that you have in there. But is there a way to say a fleet needs to stay put and or
-
-00:51:30.000 --> 00:51:40.000
-With a follow-up question, stay at the curb for some reason. Is that… do you… do you have that particular level of detail in your geofencing and emergency?
-
-00:51:40.000 --> 00:51:44.000
-Response.
-
-00:51:44.000 --> 00:51:47.000
-Sorry, is this a question for me on the layman?
-
-00:51:47.000 --> 00:51:50.000
-I think it's a wild question, I think
-
-00:51:50.000 --> 00:51:51.000
-Isaac.
-
-00:51:51.000 --> 00:51:57.000
-Like, do you… is that… do you have that ability, I guess, for that type of emergency request
-
-00:51:57.000 --> 00:52:13.000
-That's bringing up a really interesting point. And again, that's something that, you know, again, we're learning that we're very early on here, but I think these emergency geofence messages, I think as this is the first set of regulations associated with them, but I think you're bringing up a really interesting point
-
-00:52:13.000 --> 00:52:30.000
-And that is, can we have the ability, and we've talked to the cities about this as well, to have more of a dynamic ability to send messages, like, for example, what we're just talking about here, not just to avoid, but is there an ability to send a specific message about to stay
-
-00:52:30.000 --> 00:52:45.000
-or to move off the travel lane, something a little bit more granular. And I think that that's a really good point, and something that we're actually continuing to explore as we launch these new set of regulations.
-
-00:52:45.000 --> 00:52:50.000
-Henry has his hand up and had left a comment as well. Henry
-
-00:52:50.000 --> 00:53:06.000
-Yeah, just to, this is something we're very much working on right now. And so our default for a lot of these messages right now is we call it, don't be here. It essentially tries to keep AVs out, and if they're in, tries to send them out
-
-00:53:06.000 --> 00:53:20.000
-That being said, from what we've seen, a lot of the times is that can potentially be overkill. A lot of these can just be, hey, don't do pickups or drop-offs in these areas, but it's totally safe to drive through
-
-00:53:20.000 --> 00:53:36.000
-And it definitely has, you know, user impact. People get very frustrated because they have to walk, you know, multiple blocks, right, to get, you know, or their routes are very severely impacted, especially if there are multiple of these. So, yeah, we would be very
-
-00:53:36.000 --> 00:53:38.000
-the more granular
-
-00:53:38.000 --> 00:53:48.000
-bits of information we get, the better we can respond to these sorts of events. So yeah, a lot of interest at least this AV company.
-
-00:53:48.000 --> 00:54:00.000
-That's great. Thank you, Henry. And Andrew mentioned this, but MDS, based on the conversations happening in chat, MDS supports, let's say 90% of these types of
-
-00:54:00.000 --> 00:54:16.000
-incidents that if we need to clarify it or add new types of things, rules to MDS that's we have a process for that. So if you want to use MDS and it looks like it's not supporting it, let us know and we can work through this working group
-
-00:54:16.000 --> 00:54:22.000
-I'll take… I'll do one more question, and the rest we might have to do via
-
-00:54:22.000 --> 00:54:29.000
-Chat or follow up later. The last question on here is from Tony
-
-00:54:29.000 --> 00:54:43.000
-How closely do you coordinate and align with the company's McQuell? What mechanism do you use? I think
-
-00:54:43.000 --> 00:54:44.000
-Yeah.
-
-00:54:44.000 --> 00:54:45.000
-Do you have direct communications, any insight how to do it well for other cities? So I think your presentation covers a lot of this, but maybe if you want to speak to it in summary.
-
-00:54:45.000 --> 00:55:02.000
-Absolutely. I think that that, you know, collaboration communication is essential. And I saw our colleague, there's a Waymo representative here. You know, we have direct communication with all the companies and, you know, companies that are
-
-00:55:02.000 --> 00:55:17.000
-Operating here on California public roads, some we meet on a with a monthly basis or even more frequently than that quarterly basis, but absolutely we meet very frequently. And in fact, we even visit with them
-
-00:55:17.000 --> 00:55:33.000
-Face-to-face, we do it online. So, I think that that's really important. We have that direct interface, but also we'll mention that we also have created working groups with our local and city partners as well. And I think tackling this particular
-
-00:55:33.000 --> 00:55:49.000
-challenge and I think… I don't know Michael or Andrew, if there's an opportunity to talk about this in a future meeting, but the work we're doing here in California from a state and local collaborative perspective to tackle this particular issue
-
-00:55:49.000 --> 00:56:05.000
-I think is also important. So, I think here we have very strong state regulations, of course, the authority here is at the state level, but we work very… we're working very closely with our city partners as well. You saw LADOT here
-
-00:56:05.000 --> 00:56:21.000
-There's SFMTA, and there's other cities here, San Jose. We're working with many other cities as well. So I think, and there are regular meetings going on with each one of those. So I think it's all of that together. And so, Andrew or Mike, I just want to say, maybe for a future meeting
-
-00:56:21.000 --> 00:56:36.000
-It'd be great to have a discussion about how we're collaborating. And I don't know, I'd love to hear how Texas and Arizona and the other states and cities are doing that as well, but collaboration is the key.
-
-00:56:36.000 --> 00:56:53.000
-I'll say we'll bring that back to the steering committee, which sets the agendas for these meetings and many of those cities are on the are here and on the steering committee, Los Angeles, San Francisco, San Jose. So there's a lot of them on there. So it is probably
-
-00:56:53.000 --> 00:57:02.000
-A great discussion topic for a future meeting that that city perspective. Would anyone like to share anything about that now? If you are a city
-
-00:57:02.000 --> 00:57:05.000
-And how you're collaborating
-
-00:57:05.000 --> 00:57:08.000
-With the state and with the companies
-
-00:57:08.000 --> 00:57:11.000
-Rachel has something there, but Henry?
-
-00:57:11.000 --> 00:57:26.000
-Yeah, I will say, like, we definitely… for regulatory reporting, like, we consult with regulators, we also have meetings when we submit reports before we submit reports, but also, you know, I've been in multiple meetings with, for example, SF
-
-00:57:26.000 --> 00:57:43.000
-Department of Emergency Management and other folks to think about, you know, what are we going to do for our different types of operational response? So, yeah, the… I think the best answer is yes, all of the above. The more collaboration, the better.
-
-00:57:43.000 --> 00:57:50.000
-Great, and I see Rachel's comment as well that they've started
-
-00:57:50.000 --> 00:57:56.000
-AV, Texas AV Task Force subcommittee, so I think that might be connected to this
-
-00:57:56.000 --> 00:58:12.000
-And Aileen's comment about in response to, can we get some of this positive energy out to the media and highlighted there, because I would agree, it would be nice. And she points out that UMF is just tired of communications and engagement manager, so that's something we can
-
-00:58:12.000 --> 00:58:15.000
-We can work on. But
-
-00:58:15.000 --> 00:58:21.000
-That's that. Okay, I think since we're at time, I'll go ahead and wrap up the meeting.
-
-00:58:21.000 --> 00:58:39.000
-Thank you all for the great discussion today, and feel free to email us with follow up questions. The recording will be shared. The slides that you saw will be shared and we will definitely talk about something related to this at a future meeting
-
-00:58:39.000 --> 00:58:45.000
-The next meeting is in, let me get the date right…
-
-00:58:45.000 --> 00:59:04.000
-December 17th, so look for a message about that, and we'll talk to our steering committee about the agenda. So, thanks everyone. Thank you, Miguel, for the great presentation and the details and the work that you're doing in California.
-
-00:59:04.000 --> 00:59:13.000
-Bye, everybody.
-
-00:59:13.000 --> 00:59:19.000
-Thanks, everybody.
 
 
 
