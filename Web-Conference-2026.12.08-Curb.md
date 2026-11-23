@@ -7,6 +7,8 @@
 
 ## **Agenda**
 
+‼️ _**moved one week later from December 1 to December 8!**_ 🗓️
+
 **San Francisco's CDS Digital Curbs Launch**
 
 - Welcome & Announcements (10 mins)
