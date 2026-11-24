@@ -12,7 +12,7 @@
 **San Francisco's CDS Digital Curbs Launch**
 
 - Welcome & Announcements (10 mins)
-- SFMTA Digital Curbs (45 mins)
+- [SFMTA Digital Curbs (45 mins)](https://www.sfmta.com/digital-curb)
 
 ## Minutes
 
