@@ -12,7 +12,14 @@
 **San Francisco's CDS Digital Curbs Launch**
 
 - Welcome & Announcements (10 mins)
-- [SFMTA Digital Curbs (45 mins)](https://www.sfmta.com/digital-curb)
+- SFMTA Digital Curbs (45 mins)
+
+**Pre-work**
+
+San Francisco's Digital Inventory of Curb Spaces
+- [Digital Curb main page](https://www.sfmta.com/digital-curb)
+- [CDS API documentation](https://sfmta.com/DigitalCurb/API)
+- [Interactive Map](https://sfmta.com/DigitalCurbMap)
 
 ## Minutes
 
