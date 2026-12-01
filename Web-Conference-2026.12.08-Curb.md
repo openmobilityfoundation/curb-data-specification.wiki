@@ -14,7 +14,7 @@
 - Welcome & Announcements (10 mins)
 - SFMTA Digital Curbs (25 mins)
    - Q&A (5 mins)
-- Turnstone Data CDS for Cities (15 mins)
+- Turnstone Data: CDS for Cities (15 mins)
    - Q&A (5 mins)
 
 **Pre-work**
@@ -26,7 +26,7 @@ San Francisco's Digital Inventory of Curb Spaces
 
 ## Minutes
 
-- [OMF Slides]()
+- [OMF Slides](https://docs.google.com/presentation/d/1jb5SRsqXsEFJnRPi-D98eLd_U4hkOrgjb7tl9NWJSWE/edit?usp=sharing)
 - X Attendees
 - [Recording]() - Password ``
 
