@@ -13,9 +13,9 @@
 
 - Welcome & Announcements (10 mins)
 - SFMTA Digital Curbs (25 mins)
-- Q&A (5 mins)
+   - Q&A (5 mins)
 - Turnstone Data CDS for Cities (15 mins)
-- Q&A (5 mins)
+   - Q&A (5 mins)
 
 **Pre-work**
 
