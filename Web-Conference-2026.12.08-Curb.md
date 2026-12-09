@@ -28,7 +28,7 @@ San Francisco's Digital Inventory of Curb Spaces
 
 - [OMF Slides](https://docs.google.com/presentation/d/1jb5SRsqXsEFJnRPi-D98eLd_U4hkOrgjb7tl9NWJSWE/edit?usp=sharing)
 - X Attendees
-- [Recording]() - Password ``
+- [Recording](https://us02web.zoom.us/rec/share/YE9P9EACqLw-8Yo4gWYGnyDOUMuURbhU3wcJP_YlCubQFmulu4kGdizMemn87VGu.GYxQmezsuDmhUEAd) - Password `T$gy.&Z1`
 
 ## Action Items
 
