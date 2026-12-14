@@ -32,11 +32,14 @@ San Francisco's Digital Inventory of Curb Spaces
 
 ## Action Items
 
-1. ...
+1. N/A
 
 ## Notes
 
-See recording, chat, and transcript.
+1. SFMTA Digital Curb Project: Project overview, CDS APIs, and web map: https://www.sfmta.com/digital-curb
+2. Hoboken Public Curb Regulations Map (Populus): Public map of Hoboken's curb regulations: https://app.populus.ai/hoboken/public/regulations
+3. The Curb Reimagined: Hoboken curb regulations: https://engagekh.mysocialpinpoint.com/thecurbreimagined
+4. CDS Policy Language Guidance for Permits, Tenders, and RFPs: Guidance and sample language for incorporating CDS requirements into procurement documents: [OMF-CDS-Policy-Language-Guidance.md](https://github.com/openmobilityfoundation/governance/blob/main/technical/OMF-CDS-Policy-Language-Guidance.md)
 
 ## Chat
 
